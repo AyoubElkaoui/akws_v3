@@ -25,6 +25,10 @@ const nextConfig: NextConfig = {
       { source: '/website-laten-maken/', destination: '/website-laten-maken', permanent: true },
       { source: '/privacy/', destination: '/privacy', permanent: true },
 
+      // ─── Prijzenpagina verwijderd (30-11-2026: geen prijzen meer op de site) ───
+      { source: '/prijzen', destination: '/contact', permanent: true },
+      { source: '/prijzen/', destination: '/contact', permanent: true },
+
       // ─── Over pagina (oude URL /over-ons) ──────────────────────────
       { source: '/over-ons', destination: '/over', permanent: true },
       { source: '/over-ons/', destination: '/over', permanent: true },

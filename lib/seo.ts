@@ -73,7 +73,6 @@ export function localBusinessSchema() {
     knowsAbout: ['Webdesign', 'Lokale SEO', 'Google Ads', 'Maatwerk software', 'Next.js'],
     telephone: '+31685738444',
     email: 'info@akwebsolutions.nl',
-    priceRange: '€1.495 - €8.000',
     address: {
       '@type': 'PostalAddress',
       addressLocality: 'Baarn',

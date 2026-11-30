@@ -32,7 +32,7 @@ export const STEDEN: Stad[] = [
     naam: 'Baarn',
     metaTitle: 'Website laten maken in Baarn | Webdesign, webshop & SEO | AKWS',
     metaDescription:
-      'Website laten maken in Baarn? AK Web Solutions zit zelf in Baarn. Snelle websites, lokale SEO en maatwerk software voor vakmensen en MKB. Vanaf €1.495.',
+      'Website laten maken in Baarn? AK Web Solutions zit zelf in Baarn. Snelle websites, lokale SEO en maatwerk software voor vakmensen en MKB. Vaste prijs vooraf.',
     subtitel: 'Door een webbureau dat zelf in Baarn zit.',
     lead: 'AK Web Solutions is gevestigd in Baarn. Zoek je iemand in het dorp die je website bouwt, vindbaar maakt en daarna bereikbaar blijft, dan hoef je niet naar een bureau in Utrecht of Amsterdam. We spreken gewoon af, bij jou op de zaak of aan de keukentafel.',
     lokaal: [
@@ -45,7 +45,7 @@ export const STEDEN: Stad[] = [
     buurt: ['eemnes', 'soest', 'hilversum', 'amersfoort'],
     faq: [
       { q: 'Kunnen we in Baarn persoonlijk afspreken?', a: 'Ja. We zitten in Baarn, dus langskomen op je bedrijf of ergens koffie drinken kan altijd. Het eerste gesprek duurt ongeveer een half uur en is vrijblijvend.' },
-      { q: 'Wat kost een website laten maken in Baarn?', a: 'Dat hangt af van wat je nodig hebt: een compacte site voor een eenmanszaak is iets anders dan een site met offertemodule en koppelingen. Een compacte site begint bij €1.495, een uitgebreide site zit meestal tussen €2.000 en €3.500. Je krijgt vooraf een vaste prijs, zodat je weet waar je aan toe bent.' },
+      { q: 'Wat kost een website laten maken in Baarn?', a: 'Elk bedrijf is anders, dus we noemen geen bedrag uit de lucht. Na een gratis kennismaking van 30 minuten krijg je binnen drie werkdagen een vaste prijs op papier. Wat we afspreken is wat je betaalt, geen verrassingen achteraf.' },
       { q: 'Hoe snel staat mijn website live?', a: 'Reken op drie tot vier weken van akkoord tot livegang, met elke week een demo. Dat lukt als we je teksten en foto\'s op tijd hebben. Maatwerk software gaat in fases en duurt langer.' },
       { q: 'Kan ik in Baarn ook een webshop laten maken?', a: 'Ja. Voor winkels en ondernemers die online verkopen bouwen we webshops met betalen via iDEAL, voorraad en verzendopties. Hoeveel producten je hebt en welke koppelingen je nodig hebt bepaalt de prijs; die hoor je vooraf in een vaste offerte.' },
       { q: 'Doen jullie ook SEO voor bedrijven in Baarn?', a: 'Ja. Elke site die we bouwen is technisch klaar voor Google. Daarnaast kunnen we je Google Bedrijfsprofiel inrichten, pagina’s per dienst en plaats schrijven en je helpen aan reviews. In Baarn is de concurrentie in Google klein, dus dat werkt hier sneller dan in een stad.' },
@@ -127,7 +127,7 @@ export const STEDEN: Stad[] = [
     naam: 'Bussum',
     metaTitle: 'Website laten maken in Bussum en Naarden | AKWS',
     metaDescription:
-      'Website laten maken in Bussum of Naarden? Snelle, nette website met lokale SEO voor vakmensen en MKB in Gooise Meren. Vanaf €1.495, vaste prijs vooraf.',
+      'Website laten maken in Bussum of Naarden? Snelle, nette website met lokale SEO voor vakmensen en MKB in Gooise Meren. Vaste prijs vooraf.',
     subtitel: 'Een site die past bij klanten die kritisch kijken.',
     lead: 'In Bussum en Naarden vergelijken klanten voor ze bellen. Ze bekijken je site, je foto\'s en je reviews. Een verouderde website kost je dan werk, hoe goed je ook bent. We bouwen sites die er verzorgd uitzien, snel laden en duidelijk maken waarom iemand jou moet bellen.',
     lokaal: [
@@ -163,7 +163,7 @@ export const STEDEN: Stad[] = [
       { q: 'Kunnen jullie een vacaturepagina met sollicitatieformulier bouwen?', a: 'Ja. Dat hebben we voor een transportbedrijf in Amersfoort gedaan: vacatures die ze zelf beheren en sollicitaties met cv die direct in de mailbox komen.' },
       { q: 'Werken jullie ook voor bedrijven in Hoevelaken en Nijkerkerveen?', a: 'Ja, de hele gemeente Nijkerk en de plaatsen eromheen. Voor een gesprek komen we langs of bellen we, wat jou het beste uitkomt.' },
       { q: 'Hebben jullie al klanten in Nijkerk?', a: 'Nog niet. De dichtstbijzijnde klanten zitten in Amersfoort en Soest. Nijkerk ligt op ongeveer vijfentwintig minuten van Baarn.' },
-      { q: 'Wat kost een website?', a: 'Vanaf €1.495 voor een compacte site; met meer pagina\'s of een vacaturemodule meestal €2.000 tot €3.500. Na het eerste gesprek krijg je een vaste prijs, zonder meerwerk achteraf.' },
+      { q: 'Wat kost een website?', a: 'Dat hangt af van wat je nodig hebt. Na een gratis kennismaking van 30 minuten krijg je binnen drie werkdagen een vast bod op papier, met planning en wat er wel en niet in zit. Wat we afspreken is wat je betaalt.' },
     ],
   },
   {
@@ -195,7 +195,7 @@ export const STEDEN: Stad[] = [
     naam: 'Eemnes',
     metaTitle: 'Website laten maken in Eemnes | Webbureau uit buurdorp Baarn | AKWS',
     metaDescription:
-      'Website laten maken in Eemnes? Webbureau uit Baarn, vijf minuten verderop. Snelle website, lokale SEO en Google Bedrijfsprofiel voor vakmensen en MKB. Vanaf €1.495.',
+      'Website laten maken in Eemnes? Webbureau uit Baarn, vijf minuten verderop. Snelle website, lokale SEO en Google Bedrijfsprofiel voor vakmensen en MKB. Vaste prijs vooraf.',
     subtitel: 'Vijf minuten van Baarn, dus gewoon even langs.',
     lead: 'Eemnes ligt direct naast Baarn. Veel ondernemers hier werken in het hele Gooi en Eemland, maar worden online alleen gevonden door wie hun naam al kent. We bouwen sites die laten zien wat je doet en waar je werkt, zodat ook nieuwe klanten je vinden.',
     lokaal: [
@@ -208,7 +208,7 @@ export const STEDEN: Stad[] = [
     faq: [
       { q: 'Komen jullie langs in Eemnes?', a: 'Ja, het is vijf minuten rijden. Een eerste gesprek van een half uur bij jou op de zaak is geen enkele moeite.' },
       { q: 'Heeft een website in een klein dorp zin?', a: 'Juist wel. Mensen zoeken ook in een dorp eerst in Google voordat ze bellen. Omdat er minder concurrentie is, kom je met een goede site en een compleet bedrijfsprofiel sneller in beeld dan in een stad.' },
-      { q: 'Wat kost een website?', a: 'Een compacte site begint bij €1.495, met meer pagina\'s of een CMS zit je meestal tussen €2.000 en €3.500. Hosting en onderhoud kost €49 per maand. Je krijgt vooraf een vaste prijs.' },
+      { q: 'Wat kost een website?', a: 'Elke site is anders, dus eerst praten we 30 minuten vrijblijvend over wat je nodig hebt. Daarna krijg je binnen drie werkdagen een vaste prijs op papier. Geen uurtje-factuurtje, geen verrassingen achteraf.' },
       { q: 'Hebben jullie al klanten in Eemnes?', a: 'Nog niet. Onze klanten zitten in Soest, Amersfoort, de regio Utrecht en Amsterdam. De cases op deze site laten zien wat je kunt verwachten.' },
     ],
   },
@@ -217,7 +217,7 @@ export const STEDEN: Stad[] = [
     naam: 'Bunschoten-Spakenburg',
     metaTitle: 'Website laten maken in Bunschoten-Spakenburg | AKWS',
     metaDescription:
-      'Website laten maken in Bunschoten of Spakenburg? Snelle website met lokale SEO voor ondernemers, bouw en installatie. Webbureau uit Baarn, vaste prijs vanaf €1.495.',
+      'Website laten maken in Bunschoten of Spakenburg? Snelle website met lokale SEO voor ondernemers, bouw en installatie. Webbureau uit Baarn, vaste prijs vooraf.',
     subtitel: 'Voor ondernemers die het meeste werk via via krijgen.',
     lead: 'In Bunschoten-Spakenburg kent iedereen elkaar en gaat veel werk via de kerk, de club of de buren. Dat is een sterke basis. Maar wie personeel zoekt, buiten de gemeente wil werken of een nieuwe dienst begint, heeft een website nodig die het verhaal net zo goed vertelt als je klanten.',
     lokaal: [
@@ -230,7 +230,7 @@ export const STEDEN: Stad[] = [
     faq: [
       { q: 'Kunnen jullie ook een vacaturepagina bouwen?', a: 'Ja. Voor een transportbedrijf in Amersfoort bouwden we vacatures die ze zelf beheren, met een sollicitatieformulier waar het cv direct in de mailbox binnenkomt.' },
       { q: 'Moet ik dan zelf teksten schrijven?', a: 'Nee. Wij schrijven de teksten op basis van een gesprek met jou. Jij leest mee en past aan waar het niet klopt.' },
-      { q: 'Wat kost een website?', a: 'Vanaf €1.495 voor een compacte site, meestal €2.000 tot €3.500 met meer pagina\'s of een vacaturemodule. Je krijgt vooraf een vaste prijs.' },
+      { q: 'Wat kost een website?', a: 'Elk bedrijf is anders, dus we noemen geen bedrag uit de lucht. Na een gratis kennismaking van 30 minuten krijg je binnen drie werkdagen een vaste prijs op papier. Wat we afspreken is wat je betaalt, geen verrassingen achteraf.' },
       { q: 'Hebben jullie al klanten in Bunschoten-Spakenburg?', a: 'Nog niet. De dichtstbijzijnde klanten zitten in Amersfoort en Soest.' },
     ],
   },
@@ -239,7 +239,7 @@ export const STEDEN: Stad[] = [
     naam: 'Zeist',
     metaTitle: 'Website laten maken in Zeist | Voor vakmensen en MKB | AKWS',
     metaDescription:
-      'Website laten maken in Zeist, Den Dolder of Huis ter Heide? Snelle website, lokale SEO en maatwerk software voor vakmensen en MKB. Vaste prijs vanaf €1.495.',
+      'Website laten maken in Zeist, Den Dolder of Huis ter Heide? Snelle website, lokale SEO en maatwerk software voor vakmensen en MKB. Vaste prijs vooraf.',
     subtitel: 'Een nette site voor klanten die eerst rondkijken.',
     lead: 'Zeist heeft veel grotere en oudere woningen, en klanten die eerst rondkijken voordat ze iemand bellen. Ze vergelijken sites, foto\'s en reviews. We bouwen een website die er verzorgd uitziet, snel laadt en in één oogopslag laat zien waarom ze jou moeten hebben.',
     lokaal: [
@@ -252,7 +252,7 @@ export const STEDEN: Stad[] = [
     faq: [
       { q: 'Maken jullie ook pagina\'s voor Den Dolder en Huis ter Heide?', a: 'Ja, als je daar werkt. Elke kern krijgt een eigen pagina met eigen tekst. Alleen de plaatsnaam wisselen in dezelfde tekst doen we niet, dat helpt in Google niet en overtuigt ook je klant niet.' },
       { q: 'Kan ik mijn eigen projectfoto\'s gebruiken?', a: 'Graag. Echte foto\'s van eigen werk doen het beter dan stockbeeld. We verkleinen ze zodat de site snel blijft.' },
-      { q: 'Wat kost een website in Zeist?', a: 'Een compacte site begint bij €1.495, een site met pagina\'s per dienst en kern meestal €2.000 tot €3.500. Je weet vooraf wat je betaalt.' },
+      { q: 'Wat kost een website in Zeist?', a: 'Dat hangt af van wat je nodig hebt. Na een gratis kennismaking van 30 minuten krijg je binnen drie werkdagen een vast bod op papier, met planning en wat er wel en niet in zit. Wat we afspreken is wat je betaalt.' },
       { q: 'Hebben jullie al klanten in Zeist?', a: 'Nog niet. We werken vanuit Baarn en hebben klanten in Soest, Amersfoort, de regio Utrecht en Amsterdam.' },
     ],
   },
@@ -261,7 +261,7 @@ export const STEDEN: Stad[] = [
     naam: 'Leusden',
     metaTitle: 'Website laten maken in Leusden en Achterveld | AKWS',
     metaDescription:
-      'Website laten maken in Leusden of Achterveld? Snelle website met lokale SEO voor vakmensen en MKB, naast Amersfoort. Webbureau uit Baarn, vanaf €1.495.',
+      'Website laten maken in Leusden of Achterveld? Snelle website met lokale SEO voor vakmensen en MKB, naast Amersfoort. Webbureau uit Baarn. Vaste prijs vooraf.',
     subtitel: 'Naast Amersfoort, maar met eigen zoekers.',
     lead: 'Leusden ligt tegen Amersfoort aan, en veel bedrijven hier werken in beide plaatsen. Online lopen ze daardoor vaak klanten mis: hun site noemt Amersfoort, maar niet Leusden, of andersom. We bouwen een site die je hele werkgebied dekt.',
     lokaal: [
@@ -276,7 +276,7 @@ export const STEDEN: Stad[] = [
     faq: [
       { q: 'Word ik met één site in Leusden én Amersfoort gevonden?', a: 'Ja, als beide plaatsen op je site een eigen pagina hebben en je bedrijfsprofiel het goede werkgebied heeft. Eén pagina die beide plaatsen noemt werkt meestal minder goed.' },
       { q: 'Werken jullie ook voor bedrijven in het buitengebied?', a: 'Ja. Achterveld, Stoutenburg en de rest van de gemeente horen er gewoon bij. Voor een gesprek komen we langs of bellen we.' },
-      { q: 'Wat kost een website?', a: 'Vanaf €1.495 voor een compacte site, meestal €2.000 tot €3.500 met meer pagina\'s. Hosting en onderhoud €49 per maand.' },
+      { q: 'Wat kost een website?', a: 'Elke site is anders, dus eerst praten we 30 minuten vrijblijvend over wat je nodig hebt. Daarna krijg je binnen drie werkdagen een vaste prijs op papier. Geen uurtje-factuurtje, geen verrassingen achteraf.' },
       { q: 'Hebben jullie al klanten in de buurt van Leusden?', a: 'Ja, in Amersfoort: R.I.N. B.V. In Leusden zelf nog niet.' },
     ],
   },
@@ -285,7 +285,7 @@ export const STEDEN: Stad[] = [
     naam: 'Huizen',
     metaTitle: 'Website laten maken in Huizen | Voor vakmensen in het Gooi | AKWS',
     metaDescription:
-      'Website laten maken in Huizen? Snelle website, lokale SEO en Google Bedrijfsprofiel voor vakmensen en MKB in Huizen, Blaricum en Laren. Vanaf €1.495.',
+      'Website laten maken in Huizen? Snelle website, lokale SEO en Google Bedrijfsprofiel voor vakmensen en MKB in Huizen, Blaricum en Laren. Vaste prijs vooraf.',
     subtitel: 'Lokaal vindbaar in het noorden van het Gooi.',
     lead: 'Huizen is een van de grootste plaatsen in het Gooi, met veel woningen uit de jaren zeventig en tachtig waar nu onderhoud, verduurzaming en verbouwing aan zit te komen. Er is werk genoeg. De vraag is of de mensen die zoeken bij jou uitkomen.',
     lokaal: [
@@ -297,8 +297,8 @@ export const STEDEN: Stad[] = [
     buurt: ['eemnes', 'bussum', 'hilversum'],
     faq: [
       { q: 'Wat levert een pagina per dienst op?', a: 'Iemand die zoekt op "dakgoot vervangen Huizen" komt dan op een pagina over precies dat, met een belknop. Dat converteert beter dan een homepage waar hij zelf moet zoeken.' },
-      { q: 'Richten jullie ook mijn Google Bedrijfsprofiel in?', a: 'Ja. Categorieën, diensten, werkgebied, foto\'s en een simpele link om reviews te vragen. Los kost dat €195, bij een website zit het erin.' },
-      { q: 'Wat kost een website?', a: 'Een compacte site begint bij €1.495, met pagina\'s per dienst en plaats meestal €2.000 tot €3.500. Je krijgt vooraf een vaste prijs.' },
+      { q: 'Richten jullie ook mijn Google Bedrijfsprofiel in?', a: 'Ja. Categorieën, diensten, werkgebied, foto\'s en een simpele link om reviews te vragen. Bij een website zit het erin, en het kan ook los.' },
+      { q: 'Wat kost een website?', a: 'Elk bedrijf is anders, dus we noemen geen bedrag uit de lucht. Na een gratis kennismaking van 30 minuten krijg je binnen drie werkdagen een vaste prijs op papier. Wat we afspreken is wat je betaalt, geen verrassingen achteraf.' },
       { q: 'Hebben jullie al klanten in Huizen?', a: 'Nog niet. Huizen ligt op twintig minuten van Baarn en valt in ons werkgebied.' },
     ],
   },
@@ -307,7 +307,7 @@ export const STEDEN: Stad[] = [
     naam: 'De Bilt',
     metaTitle: 'Website laten maken in De Bilt en Bilthoven | AKWS',
     metaDescription:
-      'Website laten maken in De Bilt, Bilthoven of Maartensdijk? Snelle website en lokale SEO per kern voor vakmensen en MKB. Webbureau uit Baarn, vanaf €1.495.',
+      'Website laten maken in De Bilt, Bilthoven of Maartensdijk? Snelle website en lokale SEO per kern voor vakmensen en MKB. Webbureau uit Baarn. Vaste prijs vooraf.',
     subtitel: 'Eén gemeente, zes kernen, zes soorten zoekers.',
     lead: 'De gemeente De Bilt bestaat uit Bilthoven, De Bilt, Maartensdijk, Groenekan, Westbroek en Hollandsche Rading. Niemand zoekt op de gemeentenaam als hij Bilthoven bedoelt. Een website die dat begrijpt, wordt beter gevonden.',
     lokaal: [
@@ -320,7 +320,7 @@ export const STEDEN: Stad[] = [
     faq: [
       { q: 'Moet ik voor elke kern een pagina hebben?', a: 'Alleen voor de kernen waar je echt werkt. Een pagina voor een plek waar je nooit komt levert niets op en maakt je site minder geloofwaardig.' },
       { q: 'Hebben jullie ervaring met lokale SEO in deze regio?', a: 'Ja. Voor AD Loodgietersbedrijf uit Maarssen bouwden we pagina\'s per dienst en per plaats in de regio Utrecht. Die site staat inmiddels op pagina 1 voor meerdere plaatsen.' },
-      { q: 'Wat kost een website?', a: 'Vanaf €1.495 voor een compacte site, meestal €2.000 tot €3.500 met pagina\'s per kern. Hosting en onderhoud €49 per maand.' },
+      { q: 'Wat kost een website?', a: 'Dat hangt af van wat je nodig hebt. Na een gratis kennismaking van 30 minuten krijg je binnen drie werkdagen een vast bod op papier, met planning en wat er wel en niet in zit. Wat we afspreken is wat je betaalt.' },
       { q: 'Hebben jullie al klanten in De Bilt?', a: 'Nog niet in de gemeente zelf. Wel in Maarssen en de rest van de regio Utrecht.' },
     ],
   },
@@ -329,7 +329,7 @@ export const STEDEN: Stad[] = [
     naam: 'Maarssen',
     metaTitle: 'Website laten maken in Maarssen | Lokale SEO met bewezen resultaat | AKWS',
     metaDescription:
-      'Website laten maken in Maarssen of Breukelen? Wij bouwden de site van AD Loodgietersbedrijf uit Maarssen: nu op pagina 1 voor "loodgieter Maarssen". Vanaf €1.495.',
+      'Website laten maken in Maarssen of Breukelen? Wij bouwden de site van AD Loodgietersbedrijf uit Maarssen: nu op pagina 1 voor "loodgieter Maarssen". Vaste prijs vooraf.',
     subtitel: 'Waar onze eerste lokale SEO-case vandaan komt.',
     lead: 'Voor AD Loodgietersbedrijf uit Maarssen bouwden we een nieuwe website met lokale SEO voor Maarssen, Utrecht en omgeving. Inmiddels staan ze op pagina 1 voor onder meer "loodgieter Maarssen". Zo\'n opbouw werkt voor elk bedrijf in de gemeente Stichtse Vecht dat op locatie werkt.',
     lokaal: [
@@ -344,7 +344,7 @@ export const STEDEN: Stad[] = [
     faq: [
       { q: 'Wat hebben jullie precies voor AD Loodgieters gedaan?', a: 'Een volledig nieuwe site met een pagina per dienst en per plaats, structured data, een klachtenkiezer op de homepage, doorverwijzingen van oude URL\'s en een opgeschoond Google Bedrijfsprofiel. De hele case staat met screenshots op deze site.' },
       { q: 'Kunnen jullie dat ook voor mijn bedrijf doen?', a: 'Ja, voor elk bedrijf dat op locatie werkt: installatie, bouw, schilderwerk, hoveniers. In het eerste gesprek kijken we welke diensten en plaatsen voor jou het meeste opleveren.' },
-      { q: 'Wat kost dat?', a: 'Een site met pagina\'s per dienst en plaats zit meestal tussen €2.000 en €3.500. Extra plaatspagina\'s later kosten €149 per stuk. Hosting en onderhoud €49 per maand.' },
+      { q: 'Wat kost dat?', a: 'Elke site is anders, dus eerst praten we 30 minuten vrijblijvend over wat je nodig hebt. Daarna krijg je binnen drie werkdagen een vaste prijs op papier. Geen uurtje-factuurtje, geen verrassingen achteraf.' },
       { q: 'Hoe snel zie je resultaat in Google?', a: 'Bij AD ging de site in oktober live en waren de vertoningen in november al ruim 13 keer zo hoog, maar dat verschilt per branche en concurrentie. We beloven geen posities, wel een opbouw die daar de beste kans op geeft.' },
     ],
   },
@@ -353,7 +353,7 @@ export const STEDEN: Stad[] = [
     naam: 'Laren',
     metaTitle: 'Website laten maken in Laren | Verzorgde site voor vakmensen | AKWS',
     metaDescription:
-      'Website laten maken in Laren? Een verzorgde, snelle site met lokale SEO voor vakmensen en MKB in Laren en het Gooi. Webbureau uit Baarn, vanaf €1.495.',
+      'Website laten maken in Laren? Een verzorgde, snelle site met lokale SEO voor vakmensen en MKB in Laren en het Gooi. Webbureau uit Baarn. Vaste prijs vooraf.',
     subtitel: 'Een site die past bij klanten die kwaliteit verwachten.',
     lead: 'In Laren staan veel villa\'s en karakteristieke woningen, en de klanten weten wat ze willen. Ze kiezen niet de goedkoopste, maar de vakman die vertrouwen wekt. Je website is vaak het eerste wat ze van je zien, dus die moet net zo verzorgd zijn als je werk.',
     lokaal: [
@@ -365,7 +365,7 @@ export const STEDEN: Stad[] = [
     buurt: ['blaricum', 'eemnes', 'hilversum'],
     faq: [
       { q: 'Kunnen jullie mijn projectfoto\'s mooi in beeld brengen?', a: 'Ja. Echte foto\'s van eigen werk zijn in Laren je beste verkoper. We zetten ze in een projectoverzicht met korte uitleg en zorgen dat ze snel laden.' },
-      { q: 'Wat kost een website?', a: 'Een compacte site begint bij €1.495, een uitgebreide site met projectpagina\'s meestal €2.000 tot €3.500. Je krijgt vooraf een vaste prijs.' },
+      { q: 'Wat kost een website?', a: 'Elk bedrijf is anders, dus we noemen geen bedrag uit de lucht. Na een gratis kennismaking van 30 minuten krijg je binnen drie werkdagen een vaste prijs op papier. Wat we afspreken is wat je betaalt, geen verrassingen achteraf.' },
       { q: 'Hebben jullie al klanten in Laren?', a: 'Nog niet. Laren ligt op een kwartier van Baarn en valt in ons werkgebied. De cases op deze site laten zien wat je kunt verwachten.' },
     ],
   },
@@ -374,7 +374,7 @@ export const STEDEN: Stad[] = [
     naam: 'Blaricum',
     metaTitle: 'Website laten maken in Blaricum | Voor vakmensen en MKB | AKWS',
     metaDescription:
-      'Website laten maken in Blaricum of de Blaricummermeent? Snelle website met lokale SEO voor vakmensen en MKB. Webbureau uit Baarn, vaste prijs vanaf €1.495.',
+      'Website laten maken in Blaricum of de Blaricummermeent? Snelle website met lokale SEO voor vakmensen en MKB. Webbureau uit Baarn, vaste prijs vooraf.',
     subtitel: 'Van het oude dorp tot de nieuwe Meent.',
     lead: 'Blaricum heeft twee gezichten: het oude dorp met vrijstaande huizen en de Bijvanck en Blaricummermeent met veel jonge gezinnen. Beide groepen zoeken een vakman via Google, maar met andere vragen. Een site die dat snapt, wordt vaker gebeld.',
     lokaal: [
@@ -386,7 +386,7 @@ export const STEDEN: Stad[] = [
     buurt: ['laren', 'huizen', 'eemnes'],
     faq: [
       { q: 'Heeft een site voor zo\'n kleine plaats zin?', a: 'Ja. Juist omdat er weinig bedrijven goed vindbaar zijn op Blaricum, kom je met een goede site en een compleet bedrijfsprofiel relatief snel in beeld.' },
-      { q: 'Wat kost een website?', a: 'Vanaf €1.495 voor een compacte site, meestal €2.000 tot €3.500 met meer pagina\'s. Hosting en onderhoud €49 per maand.' },
+      { q: 'Wat kost een website?', a: 'Dat hangt af van wat je nodig hebt. Na een gratis kennismaking van 30 minuten krijg je binnen drie werkdagen een vast bod op papier, met planning en wat er wel en niet in zit. Wat we afspreken is wat je betaalt.' },
       { q: 'Hebben jullie al klanten in Blaricum?', a: 'Nog niet. Blaricum ligt op twintig minuten van Baarn.' },
     ],
   },
@@ -395,7 +395,7 @@ export const STEDEN: Stad[] = [
     naam: 'Nieuwegein',
     metaTitle: 'Website laten maken in Nieuwegein | Lokale SEO per wijk | AKWS',
     metaDescription:
-      'Website laten maken in Nieuwegein? Snelle website met lokale SEO voor vakmensen en MKB in Nieuwegein, Vreeswijk en omgeving. Ervaring in de regio Utrecht, vanaf €1.495.',
+      'Website laten maken in Nieuwegein? Snelle website met lokale SEO voor vakmensen en MKB in Nieuwegein, Vreeswijk en omgeving. Ervaring in de regio Utrecht. Vaste prijs vooraf.',
     subtitel: 'Veel woningen, veel bedrijven, veel zoekers.',
     lead: 'Nieuwegein is gebouwd in de jaren zeventig en tachtig. Die woningen zijn nu toe aan nieuwe badkamers, cv-ketels, kozijnen en daken. Er wordt hier dus veel gezocht naar vakmensen. We bouwen sites die op die zoekopdrachten gevonden worden.',
     lokaal: [
@@ -409,7 +409,7 @@ export const STEDEN: Stad[] = [
     buurt: ['utrecht', 'houten', 'ijsselstein'],
     faq: [
       { q: 'Werkt lokale SEO in Nieuwegein?', a: 'Ja. Bij AD Loodgieters verschijnt de site al honderden keren per week op zoekopdrachten met Nieuwegein, zoals "loodgieter Nieuwegein" en "sanitair aanleggen Nieuwegein". Dat komt door pagina\'s per dienst en plaats.' },
-      { q: 'Wat kost een website?', a: 'Een compacte site begint bij €1.495, met pagina\'s per dienst en plaats meestal €2.000 tot €3.500. Je krijgt vooraf een vaste prijs.' },
+      { q: 'Wat kost een website?', a: 'Elke site is anders, dus eerst praten we 30 minuten vrijblijvend over wat je nodig hebt. Daarna krijg je binnen drie werkdagen een vaste prijs op papier. Geen uurtje-factuurtje, geen verrassingen achteraf.' },
       { q: 'Komen jullie langs in Nieuwegein?', a: 'Voor een kennismaking komen we langs; daarna gaat het meeste via telefoon, mail en WhatsApp.' },
     ],
   },
@@ -418,7 +418,7 @@ export const STEDEN: Stad[] = [
     naam: 'Houten',
     metaTitle: 'Website laten maken in Houten | Voor vakmensen en MKB | AKWS',
     metaDescription:
-      'Website laten maken in Houten, Schalkwijk of \'t Goy? Snelle website met lokale SEO voor vakmensen en MKB. Ervaring in de regio Utrecht, vaste prijs vanaf €1.495.',
+      'Website laten maken in Houten, Schalkwijk of \'t Goy? Snelle website met lokale SEO voor vakmensen en MKB. Ervaring in de regio Utrecht, vaste prijs vooraf.',
     subtitel: 'Een groeiende plaats met eigen zoekers.',
     lead: 'Houten is in korte tijd flink gegroeid, met veel gezinnen in woningen die nu tien tot dertig jaar oud zijn. Badkamers, keukens, tuinen en installaties zijn aan vernieuwing toe. Wie dan zoekt, zoekt op Houten. Wij zorgen dat je daar gevonden wordt.',
     lokaal: [
@@ -430,7 +430,7 @@ export const STEDEN: Stad[] = [
     buurt: ['nieuwegein', 'utrecht', 'zeist'],
     faq: [
       { q: 'Maken jullie ook pagina\'s voor Schalkwijk en \'t Goy?', a: 'Ja, als je daar werkt. Elke kern krijgt dan een eigen pagina met eigen tekst.' },
-      { q: 'Wat kost een website?', a: 'Vanaf €1.495 voor een compacte site, meestal €2.000 tot €3.500 met meer pagina\'s of een vacaturemodule.' },
+      { q: 'Wat kost een website?', a: 'Elk bedrijf is anders, dus we noemen geen bedrag uit de lucht. Na een gratis kennismaking van 30 minuten krijg je binnen drie werkdagen een vaste prijs op papier. Wat we afspreken is wat je betaalt, geen verrassingen achteraf.' },
       { q: 'Hebben jullie al klanten in Houten?', a: 'Nog niet in Houten zelf. Wel in de regio Utrecht: AD Loodgieters uit Maarssen, die ook in Houten werkt.' },
     ],
   },
@@ -439,7 +439,7 @@ export const STEDEN: Stad[] = [
     naam: 'IJsselstein',
     metaTitle: 'Website laten maken in IJsselstein | Lokaal gevonden worden | AKWS',
     metaDescription:
-      'Website laten maken in IJsselstein? Snelle website met lokale SEO voor vakmensen en MKB in IJsselstein en Lopik. Ervaring in de regio Utrecht, vanaf €1.495.',
+      'Website laten maken in IJsselstein? Snelle website met lokale SEO voor vakmensen en MKB in IJsselstein en Lopik. Ervaring in de regio Utrecht. Vaste prijs vooraf.',
     subtitel: 'Lokaal gevonden in een stad die vaak wordt overgeslagen.',
     lead: 'IJsselstein ligt in de schaduw van Utrecht en Nieuwegein, en veel bedrijven richten zich alleen op die grote plaatsen. Daardoor is er op zoekopdrachten met IJsselstein vaak minder concurrentie dan je zou denken.',
     lokaal: [
@@ -453,7 +453,7 @@ export const STEDEN: Stad[] = [
     buurt: ['nieuwegein', 'utrecht', 'woerden'],
     faq: [
       { q: 'Is er in IJsselstein genoeg zoekvolume?', a: 'Ja. Bij AD Loodgieters verschijnt de site op zo\'n twintig verschillende zoekopdrachten met IJsselstein, vooral rond badkamers en sanitair. Voor andere vakken is dat vergelijkbaar.' },
-      { q: 'Wat kost een website?', a: 'Een compacte site begint bij €1.495, met pagina\'s per dienst en plaats meestal €2.000 tot €3.500.' },
+      { q: 'Wat kost een website?', a: 'Dat hangt af van wat je nodig hebt. Na een gratis kennismaking van 30 minuten krijg je binnen drie werkdagen een vast bod op papier, met planning en wat er wel en niet in zit. Wat we afspreken is wat je betaalt.' },
       { q: 'Werken jullie op afstand?', a: 'Voor een kennismaking komen we langs, daarna gaat het meeste via telefoon, mail en WhatsApp.' },
     ],
   },
@@ -462,7 +462,7 @@ export const STEDEN: Stad[] = [
     naam: 'Woerden',
     metaTitle: 'Website laten maken in Woerden en Harmelen | AKWS',
     metaDescription:
-      'Website laten maken in Woerden, Harmelen of Kamerik? Snelle website met lokale SEO. AD Loodgieters staat dankzij onze opbouw op positie 2 voor "loodgieter Harmelen". Vanaf €1.495.',
+      'Website laten maken in Woerden, Harmelen of Kamerik? Snelle website met lokale SEO. AD Loodgieters staat dankzij onze opbouw op positie 2 voor "loodgieter Harmelen". Vaste prijs vooraf.',
     subtitel: 'Waar een van onze klanten al op positie 2 staat.',
     lead: 'Harmelen hoort bij de gemeente Woerden, en daar staat AD Loodgieters met de site die wij bouwden gemiddeld op positie 2 voor "loodgieter Harmelen". Dezelfde aanpak werkt voor andere vakmensen en bedrijven in Woerden en de dorpen eromheen.',
     lokaal: [
@@ -476,7 +476,7 @@ export const STEDEN: Stad[] = [
     buurt: ['ijsselstein', 'utrecht', 'maarssen'],
     faq: [
       { q: 'Hoe kwam AD zo hoog voor Harmelen?', a: 'Door een eigen pagina voor Harmelen met tekst die over die plaats gaat, een pagina per dienst, structured data en een opgeschoond Google Bedrijfsprofiel. Geen trucjes, wel een nette opbouw.' },
-      { q: 'Wat kost een website?', a: 'Vanaf €1.495 voor een compacte site, meestal €2.000 tot €3.500 met pagina\'s per dienst en kern.' },
+      { q: 'Wat kost een website?', a: 'Elke site is anders, dus eerst praten we 30 minuten vrijblijvend over wat je nodig hebt. Daarna krijg je binnen drie werkdagen een vaste prijs op papier. Geen uurtje-factuurtje, geen verrassingen achteraf.' },
       { q: 'Kan dat ook voor mijn vak?', a: 'Ja. De aanpak werkt voor elk bedrijf dat op locatie werkt: installatie, bouw, schilderwerk, hoveniers, schoonmaak.' },
     ],
   },
@@ -485,7 +485,7 @@ export const STEDEN: Stad[] = [
     naam: 'Veenendaal',
     metaTitle: 'Website laten maken in Veenendaal | Voor vakmensen en MKB | AKWS',
     metaDescription:
-      'Website laten maken in Veenendaal? Snelle website, lokale SEO en maatwerk software voor vakmensen en MKB in Veenendaal en de Gelderse Vallei. Vanaf €1.495.',
+      'Website laten maken in Veenendaal? Snelle website, lokale SEO en maatwerk software voor vakmensen en MKB in Veenendaal en de Gelderse Vallei. Vaste prijs vooraf.',
     subtitel: 'Een ondernemersstad in de Gelderse Vallei.',
     lead: 'Veenendaal heeft veel MKB, van installatie en bouw tot techniek en handel. Veel bedrijven hebben werk genoeg via hun netwerk, tot ze willen groeien of personeel zoeken. Dan moet de website ineens wel kloppen.',
     lokaal: [
@@ -497,7 +497,7 @@ export const STEDEN: Stad[] = [
     buurt: ['leusden', 'amersfoort', 'barneveld'],
     faq: [
       { q: 'Werken jullie ook voor bedrijven in de Gelderse Vallei?', a: 'Ja. Veenendaal, Rhenen, Scherpenzeel en Ede liggen allemaal in ons werkgebied. Voor een gesprek komen we langs of bellen we.' },
-      { q: 'Wat kost een website?', a: 'Een compacte site begint bij €1.495, met meer pagina\'s of een vacaturemodule meestal €2.000 tot €3.500.' },
+      { q: 'Wat kost een website?', a: 'Elk bedrijf is anders, dus we noemen geen bedrag uit de lucht. Na een gratis kennismaking van 30 minuten krijg je binnen drie werkdagen een vaste prijs op papier. Wat we afspreken is wat je betaalt, geen verrassingen achteraf.' },
       { q: 'Hebben jullie al klanten in Veenendaal?', a: 'Nog niet. De dichtstbijzijnde klanten zitten in Amersfoort en Soest.' },
     ],
   },
@@ -506,7 +506,7 @@ export const STEDEN: Stad[] = [
     naam: 'Barneveld',
     metaTitle: 'Website laten maken in Barneveld en Voorthuizen | AKWS',
     metaDescription:
-      'Website laten maken in Barneveld, Voorthuizen of Kootwijkerbroek? Snelle website met lokale SEO voor ondernemers, bouw en techniek. Webbureau uit Baarn, vanaf €1.495.',
+      'Website laten maken in Barneveld, Voorthuizen of Kootwijkerbroek? Snelle website met lokale SEO voor ondernemers, bouw en techniek. Webbureau uit Baarn. Vaste prijs vooraf.',
     subtitel: 'Voor ondernemers die liever werken dan online zitten.',
     lead: 'Barneveld is een ondernemersgemeente met veel familiebedrijven in bouw, techniek, transport en agrarische dienstverlening. Ze hebben het druk en willen een website die gewoon werkt: duidelijk, snel en zonder gedoe.',
     lokaal: [
@@ -518,7 +518,7 @@ export const STEDEN: Stad[] = [
     buurt: ['nijkerk', 'veenendaal', 'amersfoort'],
     faq: [
       { q: 'Maken jullie pagina\'s voor Voorthuizen en Kootwijkerbroek?', a: 'Ja, als je daar werkt. Elke kern krijgt een eigen pagina met eigen tekst.' },
-      { q: 'Wat kost een website?', a: 'Vanaf €1.495 voor een compacte site, meestal €2.000 tot €3.500 met meer pagina\'s of vacatures.' },
+      { q: 'Wat kost een website?', a: 'Dat hangt af van wat je nodig hebt. Na een gratis kennismaking van 30 minuten krijg je binnen drie werkdagen een vast bod op papier, met planning en wat er wel en niet in zit. Wat we afspreken is wat je betaalt.' },
       { q: 'Hebben jullie al klanten in Barneveld?', a: 'Nog niet. De dichtstbijzijnde klanten zitten in Amersfoort.' },
     ],
   },
@@ -527,7 +527,7 @@ export const STEDEN: Stad[] = [
     naam: 'Loosdrecht',
     metaTitle: 'Website laten maken in Loosdrecht en Wijdemeren | AKWS',
     metaDescription:
-      'Website laten maken in Loosdrecht, Kortenhoef of Nederhorst den Berg? Snelle website met lokale SEO voor vakmensen, watersport en MKB in Wijdemeren. Vanaf €1.495.',
+      'Website laten maken in Loosdrecht, Kortenhoef of Nederhorst den Berg? Snelle website met lokale SEO voor vakmensen, watersport en MKB in Wijdemeren. Vaste prijs vooraf.',
     subtitel: 'Vindbaar in de dorpen van Wijdemeren.',
     lead: 'Loosdrecht en de andere dorpen van Wijdemeren hebben veel vrijstaande huizen, recreatiewoningen en watersportbedrijven. Bewoners zoeken een vakman in de buurt en typen hun dorp in. Wie daar een goede pagina heeft, krijgt het telefoontje.',
     lokaal: [
@@ -539,7 +539,7 @@ export const STEDEN: Stad[] = [
     buurt: ['hilversum', 'bussum', 'baarn'],
     faq: [
       { q: 'Heeft een website voor een dorp als Loosdrecht zin?', a: 'Ja. Er zijn weinig bedrijven goed vindbaar op deze dorpsnamen, dus met een goede site en een compleet bedrijfsprofiel scoor je relatief snel.' },
-      { q: 'Wat kost een website?', a: 'Een compacte site begint bij €1.495, met pagina\'s per dorp meestal €2.000 tot €3.500.' },
+      { q: 'Wat kost een website?', a: 'Elke site is anders, dus eerst praten we 30 minuten vrijblijvend over wat je nodig hebt. Daarna krijg je binnen drie werkdagen een vaste prijs op papier. Geen uurtje-factuurtje, geen verrassingen achteraf.' },
       { q: 'Komen jullie langs?', a: 'Ja, Loosdrecht ligt op twintig minuten van Baarn.' },
     ],
   },
@@ -548,7 +548,7 @@ export const STEDEN: Stad[] = [
     naam: 'Driebergen',
     metaTitle: 'Website laten maken in Driebergen en de Heuvelrug | AKWS',
     metaDescription:
-      'Website laten maken in Driebergen, Doorn, Leersum of Maarn? Snelle website met lokale SEO voor vakmensen en MKB op de Utrechtse Heuvelrug. Vanaf €1.495.',
+      'Website laten maken in Driebergen, Doorn, Leersum of Maarn? Snelle website met lokale SEO voor vakmensen en MKB op de Utrechtse Heuvelrug. Vaste prijs vooraf.',
     subtitel: 'Lokaal vindbaar op de hele Heuvelrug.',
     lead: 'De Utrechtse Heuvelrug heeft veel grotere woningen in het groen en klanten die vergelijken voordat ze kiezen. Een verzorgde site met echte projecten en duidelijke informatie helpt je om in die vergelijking te winnen.',
     lokaal: [
@@ -560,7 +560,7 @@ export const STEDEN: Stad[] = [
     buurt: ['zeist', 'leusden', 'de-bilt'],
     faq: [
       { q: 'Maken jullie pagina\'s voor alle kernen?', a: 'Alleen voor de kernen waar je echt werkt. Elke pagina krijgt eigen tekst.' },
-      { q: 'Wat kost een website?', a: 'Vanaf €1.495 voor een compacte site, meestal €2.000 tot €3.500 met pagina\'s per kern.' },
+      { q: 'Wat kost een website?', a: 'Elk bedrijf is anders, dus we noemen geen bedrag uit de lucht. Na een gratis kennismaking van 30 minuten krijg je binnen drie werkdagen een vaste prijs op papier. Wat we afspreken is wat je betaalt, geen verrassingen achteraf.' },
       { q: 'Hebben jullie ervaring met deze regio?', a: 'De site van AD Loodgieters verschijnt al in Google op zoekopdrachten uit de Heuvelrug. Klanten in Driebergen zelf hebben we nog niet.' },
     ],
   },

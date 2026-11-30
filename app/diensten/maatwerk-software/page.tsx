@@ -14,27 +14,27 @@ const FAQ_SOFTWARE = [
   { q: 'Wanneer is maatwerk software slimmer dan een bestaand pakket?', a: 'Als je huidige tools niet aansluiten op hoe jij werkt en je daardoor veel handmatig werk of dubbele invoer hebt. Voor standaardprocessen is een bestaand pakket vaak prima; maatwerk loont zodra je maand na maand tijd verliest aan iets wat geautomatiseerd zou kunnen. In de intake bekijken we eerlijk welke kant voor jou beter is.' },
   { q: 'Kan de software koppelen met mijn administratie?', a: 'Ja. We koppelen met pakketten als Snelstart, Exact en Moneybird, mits die een koppeling toelaten. Zo hoef je gegevens niet dubbel in te voeren en komt bijvoorbeeld een werkbon of urenregistratie direct in je administratie terecht.' },
   { q: 'Hoe lang duurt een softwareproject?', a: 'We werken in afgebakende fases van doorgaans 4 tot 8 weken, elk met een vaste prijs. Zo leveren we snel iets werkends op en breiden we uit op basis van gebruik, in plaats van maandenlang aan één groot systeem te bouwen zonder tussenresultaat.' },
-  { q: 'Wat kost software laten maken?', a: 'Een klikbaar prototype begint bij €750, een kleine tool of koppeling kost €500 tot €1.500 en een eerste werkende fase van een web-app met login en database ligt meestal tussen €3.500 en €8.000. Grotere platforms bouwen we in fases met elk een vaste prijs. Hosting en onderhoud vanaf €49 per maand, uitbreidingen €85 per uur of per blok.' },
+  { q: 'Wat kost software laten maken?', a: 'Elk bedrijf werkt anders, dus we noemen geen bedrag uit de lucht. Na een gratis intake van 30 minuten en een procesanalyse krijg je binnen 5 werkdagen een voorstel met een vaste prijs per fase. Grotere platforms bouwen we in fases, zodat je na elke fase kunt kiezen of je doorgaat. Uitbreidingen schatten we altijd vooraf.' },
   { q: 'Werkt de software ook op de bouwplaats, zonder goed bereik?', a: 'Ja. We bouwen mobiel-first en waar nodig als Progressive Web App die offline werkt en synct zodra er weer verbinding is. Zo kan een monteur uren of een werkbon ter plekke registreren, ook in een kruipruimte zonder bereik.' },
   { q: 'Wat als maatwerk toch niet de juiste oplossing blijkt?', a: 'Dan zeggen we dat. Soms is een bestaand pakket of een slimme koppeling goedkoper en beter dan iets nieuws bouwen. We verdienen liever je vertrouwen met eerlijk advies dan een project dat je niet nodig had.' },
 ];
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Software laten maken | Maatwerk vanaf €3.500 per fase | AKWS',
+  title: 'Software op maat laten maken | Vaste prijs per fase | AKWS',
   description:
-    'Software laten maken door een webbureau uit Baarn: urenregistratie, voorraad, dashboards en koppelingen met je ERP of boekhouding. Prototype vanaf €750, eerste fase vanaf €3.500. Bekijk 6 echte projecten.',
+    'Software laten maken door een webbureau uit Baarn: urenregistratie, voorraad, dashboards en koppelingen met je ERP of boekhouding. Eerst een klikbaar prototype, daarna een vaste prijs per fase. Bekijk 6 echte projecten.',
   path: '/diensten/maatwerk-software',
 });
 
-const PRIJSKLASSEN = {
-  prototype: { titel: 'Klikbaar prototype', prijs: 'vanaf €750', d: '1 tot 2 weken', tekst: 'Alle schermen om te proberen, met voorbeelddata. Je weet wat je krijgt voordat er gebouwd wordt.' },
-  tool: { titel: 'Kleine tool of koppeling', prijs: '€500 – €1.500', d: '1 tot 2 weken', tekst: 'Een export omzetten naar je ERP, een los hulpprogramma of een koppeling tussen twee pakketten.' },
-  module: { titel: 'Eerste fase web-app', prijs: '€3.500 – €8.000', d: '4 tot 8 weken', tekst: 'Eén afgebakende module met login en database: urenregistratie, voorraad, dashboard of werkbonnen.' },
-  platform: { titel: 'Platform in fases', prijs: 'vanaf €8.000', d: '2 tot 4 maanden', tekst: 'Meerdere gekoppelde modules, zoals tickets, voorraad en facturatie. Elke fase een eigen vaste prijs.' },
+const PROJECTVORMEN = {
+  prototype: { titel: 'Klikbaar prototype', d: '1 tot 2 weken', tekst: 'Alle schermen om te proberen, met voorbeelddata. Je weet wat je krijgt voordat er gebouwd wordt.' },
+  tool: { titel: 'Kleine tool of koppeling', d: '1 tot 2 weken', tekst: 'Een export omzetten naar je ERP, een los hulpprogramma of een koppeling tussen twee pakketten.' },
+  module: { titel: 'Eerste fase web-app', d: '4 tot 8 weken', tekst: 'Eén afgebakende module met login en database: urenregistratie, voorraad, dashboard of werkbonnen.' },
+  platform: { titel: 'Platform in fases', d: '2 tot 4 maanden', tekst: 'Meerdere gekoppelde modules, zoals tickets, voorraad en facturatie. Elke fase een eigen vaste prijs.' },
 };
 
-/** Welke prijsklasse past bij een vergelijkbaar project (indicatie, geen factuurbedrag van de klant). */
-const KLASSE_PER_CASE: Record<string, keyof typeof PRIJSKLASSEN> = {
+/** Welk soort traject past bij een vergelijkbaar project. */
+const KLASSE_PER_CASE: Record<string, keyof typeof PROJECTVORMEN> = {
   urenportaal: 'prototype',
   'financieel-dashboard': 'module',
   'voorraad-app': 'module',
@@ -65,18 +65,18 @@ export default function MaatwerkSoftwarePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([
           { name: 'Home', href: '/' },
           { name: 'Diensten', href: '/diensten' },
-          { name: 'Maatwerk software', href: '/diensten/maatwerk-software' },
+          { name: 'Software op maat', href: '/diensten/maatwerk-software' },
         ])) }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema('Software laten maken')) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema('Software laten maken', { name: 'Software op maat', url: '/diensten/maatwerk-software' })) }}
       />
 
       <PageHead
-        crumbs={[{ href: '/', label: 'Home' }, { href: '/diensten', label: 'Diensten' }, { label: 'Maatwerk software' }]}
+        crumbs={[{ href: '/', label: 'Home' }, { href: '/diensten', label: 'Diensten' }, { label: 'Software op maat' }]}
         chip="Urenregistratie · Koppelingen · Vaste prijs"
-        title="Software laten maken."
+        title="Software op maat laten maken."
         subtitle="Maatwerk dat past bij hoe jouw bedrijf werkt. Geen generieke SaaS met overbodige features."
       />
 
@@ -193,12 +193,12 @@ export default function MaatwerkSoftwarePage() {
             <h2>Wat we bouwden.<em>probleem, oplossing en wat het opleverde.</em></h2>
             <p className="lead">
               Geen vage beloftes: per project lees je wat er misging, wat de software doet en wat het
-              nu oplevert. De prijsklasse is wat een vergelijkbaar project bij ons kost.
+              nu oplevert, en wat voor soort traject het was.
             </p>
           </div>
           <div style={{ display: 'grid', gap: 20 }}>
             {softwareDetails.map((c) => {
-              const klasse = PRIJSKLASSEN[KLASSE_PER_CASE[c.slug] ?? 'module'];
+              const klasse = PROJECTVORMEN[KLASSE_PER_CASE[c.slug] ?? 'module'];
               return (
                 <article key={c.slug} style={{ background: '#fff', borderRadius: 16, border: '1px solid var(--rule)', padding: '28px 32px' }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', gap: 12, flexWrap: 'wrap', alignItems: 'baseline' }}>
@@ -209,8 +209,8 @@ export default function MaatwerkSoftwarePage() {
                       <h3 style={{ fontFamily: 'var(--cond)', fontWeight: 800, fontSize: 26, margin: '6px 0 0', color: 'var(--ink)' }}>{c.naam}</h3>
                     </div>
                     <div style={{ textAlign: 'right' }}>
-                      <div style={{ fontFamily: 'var(--mono)', fontSize: 10, letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--mute)' }}>Vergelijkbaar project</div>
-                      <div style={{ fontFamily: 'var(--cond)', fontWeight: 800, fontSize: 18, color: 'var(--ink)' }}>{klasse.prijs}</div>
+                      <div style={{ fontFamily: 'var(--mono)', fontSize: 10, letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--mute)' }}>Soort traject</div>
+                      <div style={{ fontFamily: 'var(--cond)', fontWeight: 800, fontSize: 18, color: 'var(--ink)' }}>{klasse.titel}</div>
                     </div>
                   </div>
                   <p style={{ fontSize: 17, lineHeight: 1.6, color: 'var(--ink-soft)', margin: '14px 0 20px' }}>{c.intro}</p>
@@ -245,31 +245,28 @@ export default function MaatwerkSoftwarePage() {
         </div>
       </section>
 
-      {/* Prijzen */}
+      {/* Aanpak */}
       <section className="section prijzen">
         <div className="wrap">
           <span className="eyebrow">
             <span className="num">→</span>
-            <span className="rule" /> Prijzen
+            <span className="rule" /> Aanpak
           </span>
           <div className="section-head" style={{ marginTop: 24, marginBottom: 32 }}>
-            <h2>Wat het kost.<em>normale prijzen, vooraf vast.</em></h2>
+            <h2>Zo bouwen we het.<em>klein beginnen, vaste prijs per fase.</em></h2>
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 20 }}>
-            {[
-              ...Object.values(PRIJSKLASSEN),
-            ].map((item) => (
+            {Object.values(PROJECTVORMEN).map((item) => (
               <div key={item.titel} style={{ background: '#fff', borderRadius: 16, padding: '28px 28px', border: '1px solid var(--rule)' }}>
                 <div style={{ fontFamily: 'var(--mono)', fontSize: 11, color: 'var(--p1)', letterSpacing: '.08em', textTransform: 'uppercase', marginBottom: 8 }}>{item.titel}</div>
-                <div style={{ fontFamily: 'var(--cond)', fontWeight: 800, fontSize: 24, marginBottom: 4 }}>{item.prijs}</div>
                 <div style={{ fontFamily: 'var(--mono)', fontSize: 11, color: 'var(--mute)', letterSpacing: '.06em', marginBottom: 16 }}>{item.d}</div>
                 <p style={{ fontSize: 14, color: 'var(--mute)', margin: 0, lineHeight: 1.55 }}>{item.tekst}</p>
               </div>
             ))}
           </div>
-          <p style={{ marginTop: 20, fontFamily: 'var(--mono)', fontSize: 11, color: 'var(--mute)', letterSpacing: '.06em' }}>
-            Alle prijzen exclusief 21% btw. Vaste prijs per fase; hosting en onderhoud vanaf €49 per maand, uitbreidingen €85 per uur.
-          </p>
+          <div style={{ marginTop: 28 }}>
+            <Link href="/contact" className="btn btn-primary">Vraag een vrijblijvende offerte <span className="arrow">→</span></Link>
+          </div>
         </div>
       </section>
 
@@ -278,7 +275,7 @@ export default function MaatwerkSoftwarePage() {
         <div className="wrap">
           <span className="eyebrow">
             <span className="num">→</span>
-            <span className="rule" /> Veelgestelde vragen over maatwerk software
+            <span className="rule" /> Veelgestelde vragen over software op maat
           </span>
           <div style={{ marginTop: 40, display: 'grid', gap: 14, maxWidth: 920 }}>
             {FAQ_SOFTWARE.map((f) => (

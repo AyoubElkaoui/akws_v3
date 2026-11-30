@@ -1,16 +1,13 @@
-import Link from 'next/link';
 import type { Metadata } from 'next';
 import { SiteNav } from '@/components/SiteNav';
 import { SiteFooter } from '@/components/SiteFooter';
 import { Cta } from '@/components/Cta';
 import { PageHead } from '@/components/PageHead';
-import { PRIJZEN } from '@/lib/data';
-import { TariefTabel } from '@/components/TariefTabel';
 import { buildMetadata, breadcrumbSchema, serviceSchema, faqSchema } from '@/lib/seo';
 
 const FAQ_WEBSITES = [
   { q: 'Hoe snel staat mijn website live?', a: 'Binnen 3–4 weken, van akkoord tot lancering. Dat is het uitgangspunt, geen uitzondering. Snelheid is voor ons een verkoopargument: elke week dat je site niet live is, laat je aanvragen liggen.' },
-  { q: 'Wat kost een website?', a: 'Een compacte website begint bij €1.495 eenmalig. Met meer dienst- en plaatspagina\'s of een CMS zit je meestal tussen €2.000 en €3.500. Hosting en onderhoud kost €49 per maand. Na een gratis kennismaking van 30 minuten krijg je een vaste prijs op papier, zonder verrassingen achteraf.' },
+  { q: 'Wat kost een website?', a: 'Elk bedrijf is anders, dus we noemen geen bedrag uit de lucht. Na een gratis kennismaking van 30 minuten krijg je binnen drie werkdagen een vaste prijs op papier. Wat we afspreken is wat je betaalt, geen verrassingen achteraf.' },
   { q: 'Kan ik de website daarna zelf bijhouden?', a: 'Ja. We leveren de site desgewenst met een eenvoudig CMS zodat je zelf teksten, foto’s en diensten aanpast, zonder code en zonder ons te hoeven bellen. Grotere wijzigingen pakken we voor je op.' },
   { q: 'Werkt dit ook voor mijn branche?', a: 'Ja. We bouwen voor installateurs en aannemers, maar net zo goed voor kappers, praktijken, administratiekantoren, IT-bedrijven, transport en winkels. De aanpak (snel, vindbaar, gericht op aanvragen) werkt voor elk bedrijf.' },
   { q: 'Ik heb al een website. Kan die verbeterd worden of moet het nieuw?', a: 'Dat hangt van je huidige site af. Soms is bijsturen op snelheid en vindbaarheid genoeg; soms is een frisse basis slimmer. We checken je bestaande site eerst en geven je daar eerlijk advies over, ook als dat "houden zo" is.' },
@@ -19,9 +16,9 @@ const FAQ_WEBSITES = [
 ];
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Website laten maken — Snel, vindbaar, vanaf €1.495 | AKWS',
+  title: 'Website laten maken — Snel, vindbaar, vaste prijs vooraf | AKWS',
   description:
-    'Website laten maken voor je bedrijf, gebouwd op Next.js. Snel, mobiel-first, lokale SEO ingebouwd. Vanaf €1.495, vaste prijs vooraf. Freelancer uit Baarn.',
+    'Website laten maken voor je bedrijf, gebouwd op Next.js. Snel, mobiel-first, lokale SEO ingebouwd. Vaste prijs vooraf, binnen 3–4 weken live. Webbureau uit Baarn.',
   path: '/diensten/websites',
 });
 
@@ -111,41 +108,6 @@ export default function WebsitesPage() {
               alleen techniek-gedoe: het is direct zichtbaar in je Google-rankings en in je
               conversie-percentage.
             </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Pakketten */}
-      <section className="section prijzen">
-        <div className="wrap">
-          <span className="eyebrow">
-            <span className="num">→</span>
-            <span className="rule" /> Pakketten
-          </span>
-          <div className="section-head" style={{ marginTop: 24 }}>
-            <h2>Kies een pakket.<em>of vraag een offerte op maat.</em></h2>
-            <p className="lead">Normale prijzen, vooraf vast. Alle bedragen exclusief 21% btw; hosting en onderhoud horen bij elk traject.</p>
-          </div>
-          <div className="prijs-grid">
-            {PRIJZEN.filter(p => p.naam !== 'Maatwerk software').map((p) => (
-              <div className={`prijs${p.feat ? ' feat' : ''}`} key={p.naam}>
-                {p.feat && <div className="prijs-tag">Aanrader</div>}
-                <div className="naam">{p.naam}</div>
-                <div className="sub">{p.sub}</div>
-                <div className="price">{p.prijs}</div>
-                <div className="eenh">{p.eenh}</div>
-                <div className="divider" />
-                <ul>
-                  {p.bullets.map((b) => (
-                    <li key={b}><span className="v">✓</span><span>{b}</span></li>
-                  ))}
-                </ul>
-                <Link href="/contact"><button type="button">{p.cta} →</button></Link>
-              </div>
-            ))}
-          </div>
-          <div style={{ marginTop: 40 }}>
-            <TariefTabel filter="website" />
           </div>
         </div>
       </section>

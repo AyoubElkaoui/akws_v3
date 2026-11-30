@@ -53,11 +53,11 @@ const STAPPEN = [
     n: '04',
     titel: 'Live',
     duur: 'opleverweek + nazorg',
-    tekst: 'In de opleverweek gaat de site of software live. Google Bedrijfsprofiel ingericht, Google Ads-campagne actief (Pro-pakket), training of demo voor jouw team (maatwerk software). De eerste maand zitten we er extra bovenop: snellere reactietijd, dagelijkse monitoring, kleine optimalisaties zonder extra kosten.',
+    tekst: 'In de opleverweek gaat de site of software live. Google Bedrijfsprofiel ingericht, Google Ads-campagne actief (als je die afneemt), training of demo voor jouw team (maatwerk software). De eerste maand zitten we er extra bovenop: snellere reactietijd, dagelijkse monitoring, kleine optimalisaties zonder extra kosten.',
     details: [
       'Live deployment',
       'Google Bedrijfsprofiel ingericht',
-      'Google Ads live (Pro-pakket)',
+      'Google Ads live (indien afgenomen)',
       'Eerste maand intensieve monitoring',
     ],
   },

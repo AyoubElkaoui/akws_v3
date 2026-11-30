@@ -24,7 +24,8 @@ type Props = {
   functies: { titel: string; tekst: string; href?: string }[];
   cases: string[];
   caseNoot?: string;
-  prijzen: { titel: string; prijs: string; tekst: string }[];
+  /** Hoe een traject verloopt (zonder bedragen) */
+  stappen: { titel: string; tekst: string }[];
   faq: { q: string; a: string }[];
   ctaBody: string;
 };
@@ -130,22 +131,21 @@ export function SoftwarePagina(p: Props) {
 
       <section className="section prijzen">
         <div className="wrap">
-          <Eyebrow n="04">Prijzen</Eyebrow>
+          <Eyebrow n="04">Aanpak</Eyebrow>
           <div className="section-head" style={{ marginTop: 24, marginBottom: 28 }}>
-            <h2>Wat het kost.<em>vaste prijs per fase, exclusief btw.</em></h2>
+            <h2>Zo bouwen we het.<em>in fases, met een vaste prijs per fase.</em></h2>
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 16 }}>
-            {p.prijzen.map((x) => (
+            {p.stappen.map((x) => (
               <div key={x.titel} style={kaart}>
                 <div style={{ ...label, color: 'var(--p1)' }}>{x.titel}</div>
-                <div style={{ fontFamily: 'var(--cond)', fontWeight: 800, fontSize: 26, margin: '8px 0' }}>{x.prijs}</div>
-                <p style={{ fontSize: 14, color: 'var(--mute)', margin: 0, lineHeight: 1.55 }}>{x.tekst}</p>
+                <p style={{ fontSize: 15, color: 'var(--ink-soft)', margin: '10px 0 0', lineHeight: 1.55 }}>{x.tekst}</p>
               </div>
             ))}
           </div>
-          <p style={{ marginTop: 20, fontSize: 15, color: 'var(--mute)' }}>
-            Alle tarieven op een rij: <Link href="/prijzen" style={{ color: 'var(--p1)' }}>bekijk de prijzen</Link>.
-          </p>
+          <div style={{ marginTop: 24 }}>
+            <Link href="/contact" className="btn btn-primary">Vraag een vrijblijvende offerte <span className="arrow">→</span></Link>
+          </div>
         </div>
       </section>
 

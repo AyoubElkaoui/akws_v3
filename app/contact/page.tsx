@@ -24,7 +24,7 @@ const FAQ = [
   { q: 'Voor wat voor bedrijven werken jullie?', a: 'Voor het MKB in de breedte: van installateur, aannemer en transporteur tot kapper, praktijk, administratiekantoor, IT-bedrijf en winkel. Websites, webshops en software op maat. Je praat altijd direct met wie het bouwt, niet met een accountmanager.', open: true },
   { q: 'Kan ik de website zelf bijhouden?', a: 'Ja. Tekst en foto\'s pas je zelf aan in het CMS. Voor structurele wijzigingen helpen wij. Kleine aanpassingen zijn inbegrepen in het onderhoudsbedrag.' },
   { q: 'Wat als ik al een boekhoudpakket heb?', a: 'Snelstart, Exact, Moneybird: we koppelen ermee. Liever houden wat werkt dan opnieuw beginnen.' },
-  { q: 'Wat kost een website?', a: 'Een compacte website begint bij €1.495, een uitgebreide site zit meestal tussen €2.000 en €3.500. Na een gratis kennismaking van 30 minuten krijg je een vaste prijs op papier, geen uurtje-factuurtje. Alle prijzen zijn excl. 21% btw.' },
+  { q: 'Wat kost een website?', a: 'Elk bedrijf is anders, dus we noemen geen bedrag uit de lucht. Na een gratis kennismaking van 30 minuten krijg je binnen drie werkdagen een vaste prijs op papier, geen uurtje-factuurtje. Wat we afspreken is wat je betaalt, geen verrassingen achteraf.' },
   { q: 'Hoe lang duurt een traject?', a: 'Een website staat binnen 3–4 weken live, van kennismaking tot lancering. Maatwerk software duurt langer (per fase); de planning krijg je vooraf op papier.' },
   { q: 'Wat als ik niet tevreden ben?', a: 'We werken met wekelijkse demo\'s en vaste mijlpalen. Bij elke mijlpaal kun je bijsturen. Als het echt niet klikt, stoppen we.' },
 ];

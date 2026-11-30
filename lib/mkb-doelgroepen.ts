@@ -333,7 +333,7 @@ export const MKB_DOELGROEPEN: MkbDoelgroep[] = [
     zoekwoorden: ['makelaar [stad]', 'verkoopmakelaar [stad]', 'aankoopmakelaar [stad]', 'woning verkopen [stad]', 'gratis waardebepaling', 'taxatie [stad]'],
     faq: [
       ['Kan ons aanbod automatisch op de site?', 'Vaak wel, via een koppeling of feed vanuit je aanbodsysteem. Dat checken we in de intake.'],
-      ['Wat kost een makelaarssite?', 'Een site met waardebepaling, diensten en reviews begint bij €1.495. Met een aanbodkoppeling erbij hangt het af van je systeem.'],
+      ['Wat kost een makelaarssite?', 'Dat hangt af van wat erin moet, zoals een waardebepaling of een aanbodkoppeling met je systeem. Na een gratis kennismaking van 30 minuten krijg je binnen drie werkdagen een vaste prijs op papier.'],
     ],
     plaatsIntro: 'Wie in {stad} zijn huis wil verkopen, vergelijkt makelaars op hun site: wat hebben ze in de buurt verkocht, wat kost het en wat zeggen anderen. Met een gratis waardebepaling als ingang en lokale resultaten win je die opdrachten.',
     opSite: ['Gratis waardebepaling aanvragen', 'Verkochte woningen in de buurt', 'Tarieven', 'Reviews van verkopers', 'Actueel aanbod'],
@@ -507,7 +507,7 @@ export const MKB_DOELGROEPEN: MkbDoelgroep[] = [
     ],
     zoekwoorden: ['webshop laten maken', 'winkel [stad]', 'webshop laten maken [stad]', 'online winkel starten', 'fietsenwinkel [stad]', 'cadeauwinkel [stad]'],
     faq: [
-      ['Wat kost een webshop?', 'Een compacte webshop met iDEAL begint rond €2.000 tot €3.500, afhankelijk van het aantal producten en koppelingen. Een etalage-site zonder bestellen begint bij €1.495.'],
+      ['Wat kost een webshop?', 'Dat hangt af van het aantal producten en koppelingen, en of je echt online wilt verkopen of een etalage-site zonder bestellen wilt. Na een gratis kennismaking van 30 minuten krijg je binnen drie werkdagen een vaste prijs op papier.'],
       ['Kan de voorraad koppelen met mijn kassa?', 'Als je kassasysteem een koppeling toelaat, ja. Anders kan een eigen voorraadbeheer met scannen de basis zijn.'],
     ],
     plaatsIntro: 'Wie in {stad} iets zoekt, kijkt eerst online of een winkel in de buurt het heeft. Met je assortiment, openingstijden en eventueel online bestellen of reserveren haal je die klanten naar binnen, ook als de winkel dicht is.',

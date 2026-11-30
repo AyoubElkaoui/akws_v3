@@ -5,21 +5,21 @@ import { SiteNav } from '@/components/SiteNav';
 import { SiteFooter } from '@/components/SiteFooter';
 import { PageHead } from '@/components/PageHead';
 import { Cta } from '@/components/Cta';
-import { DIENSTEN, PRIJZEN } from '@/lib/data';
+import { DIENSTEN } from '@/lib/data';
 import { buildMetadata, breadcrumbSchema, serviceSchema } from '@/lib/seo';
 
 // Unsplash foto's per dienst (royalty-free, credit in footer)
 const DIENST_IMAGES: Record<string, string> = {
-  '01': '/ad-loodgietersbedrijf/home-v4.jpg', // echte klantsite: AD Loodgieters
-  '02': 'https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=900&q=80',    // monitor met Google Analytics dashboard
-  '03': '/factuur-app/facturen.jpg', // echte software: facturatie-app
-  '04': 'https://images.unsplash.com/photo-1547658719-da2b51169166?w=900&q=80',    // clean werkruimte met monitor en devices
+  '/diensten/websites': '/ad-loodgietersbedrijf/home-v4.jpg', // echte klantsite: AD Loodgieters
+  '/diensten/onderhoud': 'https://images.unsplash.com/photo-1547658719-da2b51169166?w=900&q=80',    // clean werkruimte met monitor en devices
+  '/diensten/seo-en-google-ads': 'https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=900&q=80',    // monitor met Google Analytics dashboard
+  '/diensten/maatwerk-software': '/factuur-app/facturen.jpg', // echte software: facturatie-app
 };
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Diensten — Websites, webshops, SEO en software op maat | AKWS',
+  title: 'Diensten — Websites, hosting, online marketing en software op maat | AKWS',
   description:
-    'Vier diensten, één aanspreekpunt. Websites, Google Ads, software op maat en onderhoud voor het MKB. Vaste prijzen, geen verrassingen.',
+    'Vier diensten, één aanspreekpunt: websites, hosting & onderhoud, online marketing en software op maat voor het MKB. Vaste prijs vooraf, geen verrassingen.',
   path: '/diensten',
 });
 
@@ -38,33 +38,33 @@ export default function DienstenPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema('Website laten maken', {
-          name: 'Websites die leads opleveren',
+          name: 'Websites',
           url: '/diensten/websites',
           description: 'Snelle, mobiel-first websites en webshops gebouwd op Next.js voor het MKB. Lokale SEO, AVG-proof, vaste prijs.',
         })) }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema('SEO en Google Ads', {
-          name: 'SEO & Google Ads',
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema('Hosting en website-onderhoud', {
+          name: 'Hosting & onderhoud',
+          url: '/diensten/onderhoud',
+          description: 'Beheerde hosting, SSL, updates, monitoring en support. Eén aanspreekpunt voor alles wat na de livegang komt.',
+        })) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema('Online marketing', {
+          name: 'Online marketing: SEO & Google Ads',
           url: '/diensten/seo-en-google-ads',
-          description: 'Lokale SEO en Google Ads voor het MKB. Vindbaar in je werkgebied, leads meten, maandelijkse rapportage.',
+          description: 'Lokale SEO, Google Ads en Google Bedrijfsprofiel voor het MKB. Vindbaar in je werkgebied, leads meten, maandelijkse rapportage.',
         })) }}
       />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema('Software laten maken', {
-          name: 'Maatwerk software',
+          name: 'Software op maat',
           url: '/diensten/maatwerk-software',
           description: 'Op maat gemaakte software: urenregistratie, werkbonnen, koppelingen. Gebouwd rond hoe jouw bedrijf werkt.',
-        })) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema('Website onderhoud en support', {
-          name: 'Onderhoud & support',
-          url: '/diensten/onderhoud',
-          description: 'Maandelijks onderhoud, updates, hosting en support. Eén aanspreekpunt voor alles wat na de livegang komt.',
         })) }}
       />
 
@@ -131,24 +131,21 @@ export default function DienstenPage() {
                 </div>
                 <div className="price-strip">
                   <div>
+                    <div className="lbl">{d.meta.lbl}</div>
+                    <div className="v">{d.meta.v}</div>
+                  </div>
+                  <div>
                     <div className="lbl">Prijs</div>
-                    <div className="v">{d.price.v}</div>
+                    <div className="v">vast, vooraf op papier</div>
                   </div>
-                  <div>
-                    <div className="lbl">Maandelijks</div>
-                    <div className="v">{d.price.m}</div>
-                  </div>
-                  <div>
-                    <div className="lbl">Doorlooptijd</div>
-                    <div className="v">{d.price.d}</div>
-                  </div>
+                  <Link href={d.href} className="btn btn-ghost">Meer over {d.titel.toLowerCase()} →</Link>
                 </div>
               </div>
               <div className="visual" style={{ position: 'relative', overflow: 'hidden' }}>
-                {DIENST_IMAGES[d.n] ? (
+                {DIENST_IMAGES[d.href] ? (
                   <>
                     <Image
-                      src={DIENST_IMAGES[d.n]}
+                      src={DIENST_IMAGES[d.href]}
                       alt={d.titel}
                       fill
                       sizes="(max-width:768px) 100vw, 50vw"
@@ -165,47 +162,6 @@ export default function DienstenPage() {
           </div>
         </section>
       ))}
-
-      {/* Pakketten */}
-      <section className="section prijzen" style={{ borderTop: '1px solid var(--rule)' }}>
-        <div className="wrap">
-          <span className="eyebrow">
-            <span className="num">→</span>
-            <span className="rule" /> Pakketten
-          </span>
-          <div className="section-head" style={{ marginTop: 24 }}>
-            <h2>Of kies een pakket.<em>losse modules of alles-in-één.</em></h2>
-            <p className="lead">
-              Begin klein en breid uit, of pak meteen de complete digitale werkplaats. Beide zijn prima.
-              Website vanaf €1.495, met Google Ads vanaf €2.495, software vanaf €3.500 per fase. Na een gratis kennismaking krijg je een vaste prijs.
-            </p>
-          </div>
-          <div className="prijs-grid">
-            {PRIJZEN.map((p) => (
-              <div className={`prijs${p.feat ? ' feat' : ''}`} key={p.naam}>
-                {p.feat && <div className="prijs-tag">Aanrader</div>}
-                <div className="naam">{p.naam}</div>
-                <div className="sub">{p.sub}</div>
-                <div className="price">{p.prijs}</div>
-                <div className="eenh">{p.eenh}</div>
-                <div className="divider" />
-                <ul>
-                  {p.bullets.map((b) => (
-                    <li key={b}>
-                      <span className="v">✓</span>
-                      <span>{b}</span>
-                    </li>
-                  ))}
-                </ul>
-                <Link href="/contact"><button type="button">{p.cta} →</button></Link>
-              </div>
-            ))}
-          </div>
-          <p style={{ textAlign: 'center', marginTop: 24, fontFamily: 'var(--mono)', fontSize: 11, color: 'var(--mute)', letterSpacing: '.06em' }}>
-            Alle prijzen exclusief 21% btw. Hosting en onderhoud horen bij elk traject.
-          </p>
-        </div>
-      </section>
 
       <Cta
         title="Klaar om te starten?"

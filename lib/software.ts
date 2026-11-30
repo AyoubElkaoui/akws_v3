@@ -20,14 +20,15 @@ export type SoftwareSoort = {
   cases: string[];
   /** Eerlijke noot als er (nog) geen live case is */
   caseNoot?: string;
-  prijzen: { titel: string; prijs: string; tekst: string }[];
+  /** Hoe een traject verloopt (zonder bedragen) */
+  stappen: { titel: string; tekst: string }[];
   faq: { q: string; a: string }[];
 };
 
-const P_PROTO = { titel: 'Klikbaar prototype', prijs: 'vanaf €750', tekst: 'Alle schermen om te proberen met voorbeelddata, in 1 tot 2 weken. Je weet wat je krijgt voordat er gebouwd wordt.' };
-const P_TOOL = { titel: 'Kleine tool of koppeling', prijs: '€500 – €1.500', tekst: 'Een export omzetten, twee pakketten aan elkaar knopen of één los hulpprogramma.' };
-const P_FASE = { titel: 'Eerste werkende fase', prijs: '€3.500 – €8.000', tekst: 'Eén module met login en database, in 4 tot 8 weken live. Vaste prijs vooraf.' };
-const P_HOST = { titel: 'Hosting en onderhoud', prijs: 'vanaf €49 p/m', tekst: 'Servers, back-ups, updates en kleine aanpassingen. Uitbreidingen €85 per uur of per blok.' };
+const P_PROTO = { titel: 'Klikbaar prototype', tekst: 'Alle schermen om te proberen met voorbeelddata, in 1 tot 2 weken. Je weet wat je krijgt voordat er gebouwd wordt.' };
+const P_TOOL = { titel: 'Kleine tool of koppeling', tekst: 'Een export omzetten, twee pakketten aan elkaar knopen of één los hulpprogramma.' };
+const P_FASE = { titel: 'Eerste werkende fase', tekst: 'Eén module met login en database, in 4 tot 8 weken live. Vaste prijs vooraf.' };
+const P_HOST = { titel: 'Hosting en onderhoud', tekst: 'Servers, back-ups, updates en kleine aanpassingen. Uitbreidingen schatten we altijd vooraf.' };
 
 export const SOFTWARE_SOORTEN: SoftwareSoort[] = [
   {
@@ -36,7 +37,7 @@ export const SOFTWARE_SOORTEN: SoftwareSoort[] = [
     h1: 'Urenregistratie laten maken',
     subtitel: 'Op maat, gekoppeld aan je administratie.',
     metaTitle: 'Urenregistratie laten maken op maat | Koppeling met ERP | AKWS',
-    metaDescription: 'Urenregistratie op maat laten maken: uren per klant of project, goedkeuring door de planner en direct door naar je ERP of facturatie. Eerste fase vanaf €3.500.',
+    metaDescription: 'Urenregistratie op maat laten maken: uren per klant of project, goedkeuring door de planner en direct door naar je ERP of facturatie. Vaste prijs per fase.',
     intro: 'Uren worden op papier, in een app en daarna nog eens in Excel ingevoerd, en pas weken later gefactureerd. Een urenregistratie op maat laat monteurs of medewerkers één keer boeken, laat de planner goedkeuren en zet de uren zonder overtypen klaar in je administratie. Voor een installatiebedrijf bouwden we precies dat met Clockd, gekoppeld aan Syntess Atrium.',
     problemen: ['Dezelfde uren worden twee of drie keer ingevoerd', 'Fouten komen pas boven bij de factuur', 'Niemand ziet per week wie wat geboekt heeft', 'Het standaardpakket kent jouw projecten of uursoorten niet'],
     functies: [
@@ -46,9 +47,9 @@ export const SOFTWARE_SOORTEN: SoftwareSoort[] = [
       { titel: 'Direct naar je ERP', tekst: 'Goedgekeurde uren gaan rechtstreeks naar je ERP- of boekhoudpakket of worden factuurregels.' },
     ],
     cases: ['clockd', 'urenportaal', 'itflow'],
-    prijzen: [P_PROTO, P_FASE, P_HOST],
+    stappen: [P_PROTO, P_FASE, P_HOST],
     faq: [
-      { q: 'Wat kost een urenregistratie op maat?', a: 'Een klikbaar prototype begint bij €750. Een werkende eerste versie met login, goedkeuring en een export of koppeling ligt meestal tussen €3.500 en €8.000. Hosting en onderhoud vanaf €49 per maand.' },
+      { q: 'Wat kost een urenregistratie op maat?', a: 'Elk bedrijf werkt anders, dus we noemen geen bedrag uit de lucht. Na een gratis kennismaking van 30 minuten en een korte procesanalyse krijg je een vaste prijs per fase op papier. Wat we afspreken is wat je betaalt, geen uurtje-factuurtje.' },
       { q: 'Kan het koppelen met Syntess, Exact of Moneybird?', a: 'Met Syntess Atrium hebben we al een directe koppeling gebouwd. Exact, Moneybird en Snelstart hebben een API waar we op aansluiten. In de intake checken we wat jouw pakket toelaat.' },
       { q: 'Waarom niet gewoon een bestaande uren-app?', a: 'Als een bestaande app past, raden we die aan. Maatwerk loont als je uursoorten, goedkeuring of koppeling niet in een standaardpakket passen en je daardoor elke week handwerk hebt.' },
     ],
@@ -59,7 +60,7 @@ export const SOFTWARE_SOORTEN: SoftwareSoort[] = [
     h1: 'Voorraadbeheer software laten maken',
     subtitel: 'Scannen, afboeken en op tijd bestellen.',
     metaTitle: 'Voorraadbeheer software op maat laten maken | Scannen met QR | AKWS',
-    metaDescription: 'Voorraadbeheer op maat: scannen met telefoon of handscanner, minimumvoorraad, bestellijst per leverancier en materiaal koppelen aan projecten. Eerste fase vanaf €3.500.',
+    metaDescription: 'Voorraadbeheer op maat: scannen met telefoon of handscanner, minimumvoorraad, bestellijst per leverancier en materiaal koppelen aan projecten. Vaste prijs per fase.',
     intro: 'Een Excel-lijst voor het magazijn klopt na een week al niet meer. Met voorraadbeheer op maat scan je een artikel met je telefoon of een handscanner, boek je het direct af op een project en krijg je een seintje voordat iets op is. Voor een bedrijf dat groepenkasten bouwt maakten we zo’n app, waarin elke kast ook een eigen QR-paspoort heeft.',
     problemen: ['De voorraadlijst klopt niet met wat er in het magazijn ligt', 'Materiaal wordt niet aan het project toegerekend', 'Er wordt te laat of dubbel besteld', 'Niemand weet welk serienummer bij welke klant zit'],
     functies: [
@@ -69,9 +70,9 @@ export const SOFTWARE_SOORTEN: SoftwareSoort[] = [
       { titel: 'Labels printen', tekst: 'Labels met QR- en barcode direct uit de app.' },
     ],
     cases: ['voorraad-app', 'itflow'],
-    prijzen: [P_PROTO, P_FASE, P_HOST],
+    stappen: [P_PROTO, P_FASE, P_HOST],
     faq: [
-      { q: 'Wat kost voorraadbeheer op maat?', a: 'Een eerste werkende versie met scannen, afboeken en een bestellijst ligt meestal tussen €3.500 en €8.000. Een prototype om te proberen kan vanaf €750.' },
+      { q: 'Wat kost voorraadbeheer op maat?', a: 'Dat hangt af van wat het moet kunnen en waarmee het moet koppelen. Na een gratis kennismaking van 30 minuten krijg je een vaste prijs per fase op papier. Grotere systemen bouwen we in fases, zodat je na elke fase kunt kiezen of je doorgaat.' },
       { q: 'Heb ik speciale scanners nodig?', a: 'Nee. De camera van een telefoon werkt prima. Een USB- of bluetoothscanner kan erbij als je veel scant.' },
       { q: 'Kan de voorraad koppelen met mijn boekhouding?', a: 'Ja, als je pakket een koppeling toelaat. Kostprijzen per project kunnen dan doorgaan naar je administratie.' },
     ],
@@ -92,9 +93,9 @@ export const SOFTWARE_SOORTEN: SoftwareSoort[] = [
       { titel: 'Alleen lezen', tekst: 'Het dashboard schrijft nooit in je administratie. Veilig binnen je eigen netwerk als dat nodig is.' },
     ],
     cases: ['financieel-dashboard'],
-    prijzen: [P_PROTO, P_FASE, P_HOST],
+    stappen: [P_PROTO, P_FASE, P_HOST],
     faq: [
-      { q: 'Wat kost een dashboard op maat?', a: 'Een dashboard met een paar schermen uit één bron ligt meestal tussen €3.500 en €8.000. Een klikbaar ontwerp met voorbeeldcijfers kan vanaf €750.' },
+      { q: 'Wat kost een dashboard op maat?', a: 'Elk bedrijf werkt anders, dus we noemen geen bedrag uit de lucht. Na een gratis kennismaking van 30 minuten en een korte procesanalyse krijg je een vaste prijs per fase op papier. Wat we afspreken is wat je betaalt, geen uurtje-factuurtje.' },
       { q: 'Waarom geen Power BI?', a: 'Power BI is prima als je zelf rapporten wilt bouwen. Een dashboard op maat is handig als je vaste schermen wilt die iedereen zonder training snapt en die direct op je ERP aansluiten.' },
       { q: 'Uit welke pakketten kan het lezen?', a: 'Uit alles met een database of API: Syntess Atrium (Firebird), Exact, Moneybird, Snelstart, of je eigen database.' },
     ],
@@ -105,7 +106,7 @@ export const SOFTWARE_SOORTEN: SoftwareSoort[] = [
     h1: 'Koppeling laten maken',
     subtitel: 'Je pakketten laten samenwerken.',
     metaTitle: 'Koppeling laten maken tussen ERP, boekhouding en apps | AKWS',
-    metaDescription: 'Koppeling laten maken tussen je ERP, boekhouding, urenapp of webshop: geen dubbele invoer meer. Directe koppelingen met Syntess Atrium, Exact, Moneybird. Vanaf €500.',
+    metaDescription: 'Koppeling laten maken tussen je ERP, boekhouding, urenapp of webshop: geen dubbele invoer meer. Directe koppelingen met Syntess Atrium, Exact, Moneybird. Vaste prijs vooraf.',
     intro: 'Twee pakketten die niet met elkaar praten betekenen elke week overtypen. Een koppeling laat gegevens automatisch van het ene naar het andere systeem gaan: uren naar je ERP, werkbonnen naar je boekhouding, aanvragen van je site naar je planning. We bouwden onder meer een directe koppeling tussen Clockwise en Syntess Atrium, en een converter die urenexports omzet naar het importformaat van een ERP.',
     problemen: ['Gegevens worden met de hand overgezet', 'Fouten door overtypen', 'Pakketten hebben wel een API, maar niemand die hem aansluit', 'Een export moet elke keer bewerkt worden voor de import'],
     functies: [
@@ -115,11 +116,11 @@ export const SOFTWARE_SOORTEN: SoftwareSoort[] = [
       { titel: 'Draait vanzelf', tekst: 'Op een vast moment of direct bij een wijziging, zonder dat iemand iets hoeft te doen.' },
     ],
     cases: ['clockd', 'financieel-dashboard', 'facturatie-app'],
-    prijzen: [P_TOOL, P_FASE, P_HOST],
+    stappen: [P_TOOL, P_FASE, P_HOST],
     faq: [
-      { q: 'Wat kost een koppeling laten maken?', a: 'Een eenvoudige koppeling of exportconverter kost €500 tot €1.500. Een koppeling met goedkeuring, controle en een eigen scherm valt in een eerste fase van €3.500 tot €8.000.' },
+      { q: 'Wat kost een koppeling laten maken?', a: 'Dat hangt af van wat het moet kunnen en waarmee het moet koppelen. Na een gratis kennismaking van 30 minuten krijg je een vaste prijs per fase op papier. Grotere systemen bouwen we in fases, zodat je na elke fase kunt kiezen of je doorgaat.' },
       { q: 'Met welke pakketten koppelen jullie?', a: 'Syntess Atrium, Clockwise, Exact, Moneybird, Snelstart, Mollie en alles met een API. Heeft je pakket geen API, dan kijken we naar export en import of de database.' },
-      { q: 'Wat als een pakket een update krijgt?', a: 'Met onderhoud vanaf €49 per maand houden we de koppeling werkend als een pakket iets verandert.' },
+      { q: 'Wat als een pakket een update krijgt?', a: 'Met ons onderhoud houden we de koppeling werkend als een pakket iets verandert.' },
     ],
   },
   {
@@ -128,7 +129,7 @@ export const SOFTWARE_SOORTEN: SoftwareSoort[] = [
     h1: 'Ticketsysteem laten maken',
     subtitel: 'Meldingen, uren en voorraad in één.',
     metaTitle: 'Ticketsysteem op maat laten maken | Met uren en klantportaal | AKWS',
-    metaDescription: 'Ticketsysteem op maat: meldingen per klant, werktijd, voorraad, assets en een klantportaal in één systeem. Gebouwd ter vervanging van Zoho Desk. Vanaf €3.500 per fase.',
+    metaDescription: 'Ticketsysteem op maat: meldingen per klant, werktijd, voorraad, assets en een klantportaal in één systeem. Gebouwd ter vervanging van Zoho Desk. Vaste prijs per fase.',
     intro: 'Een standaard helpdesk regelt tickets, maar uren, voorraad en apparatuur staan dan ergens anders. Voor een IT-dienstverlener bouwden we ITflow, dat Zoho Desk verving: tickets per klant, werktijd, voorraad, assets, een kennisbank en een klantportaal in één systeem, met een dagafsluiting die de uren klaarzet voor facturatie.',
     problemen: ['Tickets, uren en voorraad staan in verschillende systemen', 'Niet terug te vinden wat er bij een klant geleverd is', 'Per gebruiker betalen voor features die je niet gebruikt', 'Uren worden na afloop nog eens overgetypt'],
     functies: [
@@ -138,9 +139,9 @@ export const SOFTWARE_SOORTEN: SoftwareSoort[] = [
       { titel: 'Uren naar facturatie', tekst: 'Een dagafsluiting zet gewerkte uren klaar in het formaat van je urensysteem.' },
     ],
     cases: ['itflow'],
-    prijzen: [P_PROTO, { titel: 'Platform in fases', prijs: 'vanaf €8.000', tekst: 'Tickets, voorraad en portaal in een paar fases, elk met een vaste prijs.' }, P_HOST],
+    stappen: [P_PROTO, { titel: 'Platform in fases', tekst: 'Tickets, voorraad en portaal in een paar fases, elk met een vaste prijs.' }, P_HOST],
     faq: [
-      { q: 'Wat kost een ticketsysteem op maat?', a: 'Een eerste fase met tickets per klant en uren ligt tussen €3.500 en €8.000. Met voorraad, assets en klantportaal erbij bouwen we het in fases, samen vanaf ongeveer €8.000.' },
+      { q: 'Wat kost een ticketsysteem op maat?', a: 'Elk bedrijf werkt anders, dus we noemen geen bedrag uit de lucht. Na een gratis kennismaking van 30 minuten en een korte procesanalyse krijg je een vaste prijs per fase op papier. Wat we afspreken is wat je betaalt, geen uurtje-factuurtje.' },
       { q: 'Kan ik mijn oude tickets meenemen?', a: 'Meestal wel, via een export uit je huidige systeem. Dat bekijken we in de intake.' },
       { q: 'Betaal ik per gebruiker?', a: 'Nee. Je betaalt voor de bouw en een vast bedrag voor hosting en onderhoud, ongeacht het aantal gebruikers.' },
     ],
@@ -161,10 +162,10 @@ export const SOFTWARE_SOORTEN: SoftwareSoort[] = [
       { titel: 'Export voor de boekhouding', tekst: 'Jaaroverzicht met btw en een export voor je boekhouder.' },
     ],
     cases: ['facturatie-app'],
-    prijzen: [P_PROTO, P_FASE, P_HOST],
+    stappen: [P_PROTO, P_FASE, P_HOST],
     faq: [
       { q: 'Waarom geen Moneybird of Exact?', a: 'Voor de meeste bedrijven zijn die prima, en dan raden we ze aan. Maatwerk loont als je facturatie uit eigen data komt (uren, projecten, abonnementen) en je anders elke maand handwerk hebt. Vaak is een koppeling met je bestaande pakket genoeg.' },
-      { q: 'Wat kost facturatiesoftware op maat?', a: 'Een eerste fase met facturen, PDF en mail ligt tussen €3.500 en €8.000. Een koppeling die uren omzet naar je bestaande pakket kan al vanaf €500.' },
+      { q: 'Wat kost facturatiesoftware op maat?', a: 'Dat hangt af van wat het moet kunnen en waarmee het moet koppelen. Na een gratis kennismaking van 30 minuten krijg je een vaste prijs per fase op papier. Grotere systemen bouwen we in fases, zodat je na elke fase kunt kiezen of je doorgaat.' },
       { q: 'Kan het met Mollie of een andere betaalprovider?', a: 'Ja. We hebben betaallinks gebouwd via een betaal-API; Mollie werkt op dezelfde manier.' },
     ],
   },
@@ -174,7 +175,7 @@ export const SOFTWARE_SOORTEN: SoftwareSoort[] = [
     h1: 'Klantportaal laten maken',
     subtitel: 'Klanten zien zelf hun status, documenten en meldingen.',
     metaTitle: 'Klantportaal laten maken | Meldingen, documenten en status | AKWS',
-    metaDescription: 'Klantportaal op maat laten maken: klanten melden zelf, volgen de status en zien hun installaties, documenten of cijfers. Minder telefoon en mail. Vanaf €3.500 per fase.',
+    metaDescription: 'Klantportaal op maat laten maken: klanten melden zelf, volgen de status en zien hun installaties, documenten of cijfers. Minder telefoon en mail. Vaste prijs per fase.',
     intro: 'Elke "hoe staat het ervoor?"-mail kost tijd. In een klantportaal loggen klanten in, doen ze zelf een melding en zien ze de status, hun apparatuur of documenten. In ITflow zit zo’n portaal voor de klanten van een IT-dienstverlener, en voor onze eigen klanten bouwden we een portaal waar ze in gewone taal zien hoe hun website presteert.',
     problemen: ['Klanten bellen en mailen voor de status', 'Documenten en rapporten gaan los per mail', 'Meldingen komen binnen via vijf kanalen', 'Klanten zien niet wat je voor ze doet'],
     functies: [
@@ -184,9 +185,9 @@ export const SOFTWARE_SOORTEN: SoftwareSoort[] = [
       { titel: 'Gekoppeld aan je systeem', tekst: 'Het portaal leest uit je eigen software of ERP, dus niets dubbel bijhouden.' },
     ],
     cases: ['itflow'],
-    prijzen: [P_PROTO, P_FASE, P_HOST],
+    stappen: [P_PROTO, P_FASE, P_HOST],
     faq: [
-      { q: 'Wat kost een klantportaal?', a: 'Een portaal met login, meldingen en documenten ligt meestal tussen €3.500 en €8.000 als eerste fase. Moet het uit je ERP lezen, dan hangt het af van de koppeling.' },
+      { q: 'Wat kost een klantportaal?', a: 'Elk bedrijf werkt anders, dus we noemen geen bedrag uit de lucht. Na een gratis kennismaking van 30 minuten en een korte procesanalyse krijg je een vaste prijs per fase op papier. Wat we afspreken is wat je betaalt, geen uurtje-factuurtje.' },
       { q: 'Is het veilig?', a: 'Ja: eigen login per klant, versleutelde verbinding, en elke klant ziet alleen zijn eigen gegevens. Wachtwoorden worden nooit leesbaar opgeslagen.' },
       { q: 'Werkt het op de telefoon?', a: 'Ja, alles wordt mobiel-first gebouwd.' },
     ],
@@ -208,9 +209,9 @@ export const SOFTWARE_SOORTEN: SoftwareSoort[] = [
     ],
     cases: ['clockd'],
     caseNoot: 'De rapportage-app voor monteurs is in ontwikkeling. Clockd laat zien hoe we eerder een offline app voor de bouwplaats met een ERP-koppeling bouwden.',
-    prijzen: [P_PROTO, P_FASE, P_HOST],
+    stappen: [P_PROTO, P_FASE, P_HOST],
     faq: [
-      { q: 'Wat kost een werkbon-app?', a: 'Een eerste versie met werkbon, foto’s, handtekening en PDF ligt meestal tussen €3.500 en €8.000. Een klikbaar prototype om met je monteurs te testen kan vanaf €750.' },
+      { q: 'Wat kost een werkbon-app?', a: 'Dat hangt af van wat het moet kunnen en waarmee het moet koppelen. Na een gratis kennismaking van 30 minuten krijg je een vaste prijs per fase op papier. Grotere systemen bouwen we in fases, zodat je na elke fase kunt kiezen of je doorgaat.' },
       { q: 'Moet de app in de App Store?', a: 'Nee. We bouwen een web-app (PWA) die je op het beginscherm zet en die offline werkt. Geen App Store, geen updates per toestel.' },
       { q: 'Kan het naar Syntess of mijn boekhouding?', a: 'Ja, als je pakket een koppeling of import toelaat. Met Syntess Atrium hebben we al gekoppeld.' },
     ],
@@ -221,7 +222,7 @@ export const SOFTWARE_SOORTEN: SoftwareSoort[] = [
     h1: 'Webapplicatie laten maken',
     subtitel: 'Software in de browser, voor je hele team.',
     metaTitle: 'Webapplicatie laten maken | Vaste prijs per fase | AKWS',
-    metaDescription: 'Webapplicatie laten maken door een webbureau uit Baarn: login, database, rollen en koppelingen, in fases met een vaste prijs. Prototype vanaf €750, eerste fase vanaf €3.500.',
+    metaDescription: 'Webapplicatie laten maken door een webbureau uit Baarn: login, database, rollen en koppelingen, in fases met een vaste prijs. Eerst een klikbaar prototype om te proberen.',
     intro: 'Een webapplicatie draait in de browser, op pc, tablet en telefoon, zonder installatie. Ideaal voor processen die nu in Excel, losse apps of papier zitten. We bouwen ze in fases: eerst een klikbaar prototype, dan een eerste werkende module, en daarna uitbreiden op basis van wat je team echt gebruikt. Alle projecten hieronder zijn webapplicaties die we gebouwd hebben.',
     problemen: ['Processen draaien op Excel-bestanden die vastlopen', 'Losse tools die niet met elkaar praten', 'Een standaardpakket dat net niet past', 'Geen overzicht voor het management'],
     functies: [
@@ -231,9 +232,9 @@ export const SOFTWARE_SOORTEN: SoftwareSoort[] = [
       { titel: 'Op elk apparaat', tekst: 'Mobiel-first, en waar nodig offline te gebruiken.' },
     ],
     cases: ['clockd', 'itflow', 'voorraad-app', 'financieel-dashboard', 'facturatie-app', 'urenportaal'],
-    prijzen: [P_PROTO, P_FASE, { titel: 'Platform in fases', prijs: 'vanaf €8.000', tekst: 'Meerdere gekoppelde modules, elke fase een eigen vaste prijs.' }],
+    stappen: [P_PROTO, P_FASE, { titel: 'Platform in fases', tekst: 'Meerdere gekoppelde modules, elke fase een eigen vaste prijs.' }],
     faq: [
-      { q: 'Wat kost een webapplicatie laten maken?', a: 'Een klikbaar prototype vanaf €750, een eerste werkende fase €3.500 tot €8.000 en een groter platform vanaf €8.000, in fases met elk een vaste prijs. Hosting en onderhoud vanaf €49 per maand.' },
+      { q: 'Wat kost een webapplicatie laten maken?', a: 'Elk bedrijf werkt anders, dus we noemen geen bedrag uit de lucht. Na een gratis kennismaking van 30 minuten en een korte procesanalyse krijg je een vaste prijs per fase op papier. Wat we afspreken is wat je betaalt, geen uurtje-factuurtje.' },
       { q: 'Hoe lang duurt het?', a: 'Een prototype 1 tot 2 weken, een eerste fase 4 tot 8 weken. Je ziet elke twee weken wat er gebouwd is.' },
       { q: 'Van wie is de code?', a: 'Van jou. Je krijgt de broncode en documentatie, zodat je nooit aan ons vastzit.' },
     ],
@@ -244,7 +245,7 @@ export const SOFTWARE_SOORTEN: SoftwareSoort[] = [
     h1: 'App laten maken voor je bedrijf',
     subtitel: 'Op de telefoon, zonder App Store-gedoe.',
     metaTitle: 'App laten maken voor je bedrijf | Web-app op maat | AKWS',
-    metaDescription: 'Een app laten maken voor je bedrijf of team: scannen, uren, werkbonnen of voorraad op de telefoon. Als web-app (PWA), werkt offline, geen App Store nodig. Vanaf €3.500.',
+    metaDescription: 'Een app laten maken voor je bedrijf of team: scannen, uren, werkbonnen of voorraad op de telefoon. Als web-app (PWA), werkt offline, geen App Store nodig. Vaste prijs per fase.',
     intro: 'Voor een app voor je eigen team hoef je niet in de App Store. Een web-app (PWA) zet je op het beginscherm, werkt offline en krijgt updates zonder dat iemand iets hoeft te installeren. Zo bouwden we een voorraadapp waarmee je met de camera scant, en Clockd, waarmee monteurs op de bouwplaats uren boeken, ook zonder bereik.',
     problemen: ['Medewerkers werken met papier of WhatsApp', 'Een native app is duur en lastig te onderhouden', 'Bestaande apps passen niet op je werkwijze', 'Gegevens komen niet in je administratie terecht'],
     functies: [
@@ -254,9 +255,9 @@ export const SOFTWARE_SOORTEN: SoftwareSoort[] = [
       { titel: 'Eén versie', tekst: 'Dezelfde app op telefoon, tablet en pc. Updates gaan voor iedereen tegelijk.' },
     ],
     cases: ['voorraad-app', 'clockd', 'urenportaal'],
-    prijzen: [P_PROTO, P_FASE, P_HOST],
+    stappen: [P_PROTO, P_FASE, P_HOST],
     faq: [
-      { q: 'Wat kost een app laten maken?', a: 'Een web-app met login en een eerste module ligt meestal tussen €3.500 en €8.000. Een klikbaar prototype kan vanaf €750. Een native app voor de App Store is meestal flink duurder en voor intern gebruik zelden nodig.' },
+      { q: 'Wat kost een app laten maken?', a: 'Dat hangt af van wat het moet kunnen en waarmee het moet koppelen. Na een gratis kennismaking van 30 minuten krijg je een vaste prijs per fase op papier. Grotere systemen bouwen we in fases, zodat je na elke fase kunt kiezen of je doorgaat.' },
       { q: 'Werkt het op iPhone en Android?', a: 'Ja, een PWA werkt op allebei en ook op pc.' },
       { q: 'Kan het ook in de App Store?', a: 'Als dat echt nodig is, bespreken we het. Voor een app voor je eigen team is een PWA meestal sneller, goedkoper en makkelijker te onderhouden.' },
     ],

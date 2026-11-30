@@ -134,23 +134,22 @@ export function DienstStadPage({ dienst: d, slug }: { dienst: DienstLocatie; slu
         <div className="wrap">
           <span className="eyebrow">
             <span className="num">03</span>
-            <span className="rule" /> Prijzen
+            <span className="rule" /> Aanpak
           </span>
           <div className="section-head" style={{ marginTop: 24, marginBottom: 32 }}>
-            <h2>Wat het kost.<em>vooraf vast, exclusief btw.</em></h2>
+            <h2>Wat we voor je doen.<em>vooraf een vaste prijs op papier.</em></h2>
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 16 }}>
-            {d.prijzen.map((p) => (
+            {d.stappen.map((p) => (
               <div key={p.titel} style={kaart}>
                 <div style={{ ...label, color: 'var(--p1)' }}>{p.titel}</div>
-                <div style={{ fontFamily: 'var(--cond)', fontWeight: 800, fontSize: 26, margin: '8px 0' }}>{p.prijs}</div>
-                <p style={{ fontSize: 14, color: 'var(--mute)', margin: 0, lineHeight: 1.55 }}>{p.tekst}</p>
+                <p style={{ fontSize: 15, color: 'var(--ink-soft)', margin: '10px 0 0', lineHeight: 1.55 }}>{p.tekst}</p>
               </div>
             ))}
           </div>
-          <p style={{ marginTop: 20, fontSize: 15, color: 'var(--mute)' }}>
-            Alle prijzen op een rij: <Link href="/prijzen" style={{ color: 'var(--p1)' }}>bekijk de prijzen</Link>.
-          </p>
+          <div style={{ marginTop: 24 }}>
+            <Link href="/contact" className="btn btn-primary">Vraag een vrijblijvende offerte <span className="arrow">→</span></Link>
+          </div>
         </div>
       </section>
 

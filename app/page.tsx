@@ -3,14 +3,14 @@ import Link from "next/link";
 import { SiteNav } from "@/components/SiteNav";
 import { SiteFooter } from "@/components/SiteFooter";
 import { Cta } from "@/components/Cta";
-import { BRAND, BRANCHES, CASES, CASE_DETAILS, PRIJZEN } from "@/lib/data";
+import { BRAND, BRANCHES, CASES, CASE_DETAILS } from "@/lib/data";
 import { buildMetadata, faqSchema } from "@/lib/seo";
 import { stadBySlug } from "@/lib/steden";
 
 export const metadata = buildMetadata({
   title: "Website laten maken in Baarn | Websites & software voor het MKB | AKWS",
   description:
-    "Website of webshop laten maken in Baarn? Webbureau uit Baarn voor het MKB in Midden-Nederland: websites, webshops en software op maat. Vaste prijs, vanaf €1.495.",
+    "Website of webshop laten maken in Baarn? Webbureau uit Baarn voor het MKB in Midden-Nederland: websites, hosting, online marketing en software op maat. Vaste prijs vooraf.",
   path: "/",
 });
 
@@ -21,7 +21,7 @@ const HOME_FAQ = [
   },
   {
     q: "Wat kost een website?",
-    a: "Een compacte website begint bij €1.495, een uitgebreide site met pagina's per dienst en plaats zit meestal tussen €2.000 en €3.500. Hosting en onderhoud kost €49 per maand. Na een gratis kennismaking krijg je binnen drie werkdagen een vaste prijs op papier, zonder verrassingen achteraf.",
+    a: "Elk bedrijf is anders, dus we noemen geen bedrag uit de lucht. Na een gratis kennismaking van 30 minuten krijg je binnen drie werkdagen een vaste prijs op papier. Wat we afspreken is wat je betaalt, geen verrassingen achteraf.",
   },
   {
     q: "Hoe snel is mijn site live?",
@@ -42,27 +42,27 @@ const SOFTWARE_CASES = ["facturatie-app", "voorraad-app", "financieel-dashboard"
 const DIENSTEN_KORT = [
   {
     href: "/diensten/websites",
-    t: "Websites die aanvragen opleveren",
+    t: "Websites",
     d: "Snel, mobiel-first en gebouwd rond één doel: dat een klant belt of een offerte aanvraagt.",
     icon: <><rect x="3" y="4" width="18" height="14" rx="2" /><path d="M3 9h18" /><path d="M8 21h8" /></>,
   },
   {
+    href: "/diensten/onderhoud",
+    t: "Hosting & onderhoud",
+    d: "Hosting, updates, beveiliging en kleine wijzigingen. Eén vast aanspreekpunt, reactie binnen één werkdag.",
+    icon: <><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z" /><path d="M9 12l2 2 4-4" /></>,
+  },
+  {
     href: "/diensten/seo-en-google-ads",
-    t: "Lokale SEO & Google Ads",
-    d: "Pagina's per dienst en plaats, je Google Bedrijfsprofiel op orde en Ads voor spoed- en seizoenswerk.",
+    t: "Online marketing",
+    d: "Lokale SEO, Google Ads en je Google Bedrijfsprofiel op orde, zodat klanten in je werkgebied je vinden.",
     icon: <><circle cx="11" cy="11" r="7" /><path d="M21 21l-4.5-4.5" /></>,
   },
   {
     href: "/diensten/maatwerk-software",
-    t: "Maatwerk software",
+    t: "Software op maat",
     d: "Urenregistratie, voorraad, dashboards of een koppeling met je administratie. Vaste prijs per fase.",
     icon: <><path d="M8 7l-5 5 5 5" /><path d="M16 7l5 5-5 5" /></>,
-  },
-  {
-    href: "/diensten/onderhoud",
-    t: "Onderhoud & support",
-    d: "Hosting, updates, beveiliging en kleine wijzigingen. Eén vast aanspreekpunt, reactie binnen één werkdag.",
-    icon: <><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z" /><path d="M9 12l2 2 4-4" /></>,
   },
 ];
 
@@ -349,45 +349,23 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Pakketten */}
+      {/* Offerte */}
       <section className="v4-sec alt">
         <div className="wrap">
           <div className="v4-sec-head">
             <div className="l">
-              <span className="v4-kicker">Pakketten</span>
+              <span className="v4-kicker">Offerte</span>
               <h2 className="v4-h2">Duidelijke afspraken. Geen uurtje-factuurtje.</h2>
               <p className="v4-lead">
-                Je krijgt na een gratis kennismaking altijd een vast bod op papier.
-                Dat is wat je betaalt.
+                Elk bedrijf is anders. Na een gratis kennismaking van 30 minuten
+                krijg je binnen drie werkdagen een vast bod op papier. Dat is wat
+                je betaalt, zonder verrassingen achteraf.
               </p>
             </div>
-            <Link href="/prijzen" className="v4-more">Pakketten vergelijken →</Link>
           </div>
-          <div className="v4-pricing">
-            {PRIJZEN.map((p) => (
-              <div className={`v4-plan${p.feat ? " feat" : ""}`} key={p.naam}>
-                <div>
-                  <div className="n">
-                    {p.naam}
-                    {p.feat && <span className="badge">Aanrader</span>}
-                  </div>
-                  <div className="s">{p.sub}</div>
-                </div>
-                <div>
-                  <div className="p">{p.prijs}</div>
-                  <div className="pe">{p.eenh} · excl. btw</div>
-                </div>
-                <ul>
-                  {p.bullets.map((b) => (
-                    <li key={b}>{b}</li>
-                  ))}
-                </ul>
-                <Link href="/contact" className={`btn ${p.feat ? "btn-primary" : "btn-ghost"}`}>
-                  {p.cta}
-                </Link>
-              </div>
-            ))}
-          </div>
+          <Link href="/contact" className="btn btn-primary">
+            Vraag een vrijblijvende offerte <span className="arrow">→</span>
+          </Link>
         </div>
       </section>
 

@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     template: '%s | AKWS',
   },
   description:
-    'Webbureau uit Baarn voor het MKB in Midden-Nederland. Websites, webshops, Google Ads en software op maat. Website vanaf €1.495, vaste prijs vooraf.',
+    'Webbureau uit Baarn voor het MKB in Midden-Nederland. Websites, hosting & onderhoud, online marketing en software op maat. Vaste prijs vooraf.',
   metadataBase: new URL('https://akwebsolutions.nl'),
   keywords: [
     'website laten maken installateur',

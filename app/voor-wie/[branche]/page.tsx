@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 import { SiteNav } from '@/components/SiteNav';
 import { SiteFooter } from '@/components/SiteFooter';
 import { Cta } from '@/components/Cta';
-import { BRANCHE_DETAILS, CASES, CASE_DETAILS, PRIJZEN } from '@/lib/data';
+import { BRANCHE_DETAILS, CASES, CASE_DETAILS } from '@/lib/data';
 import { BRANCHE_HAKEN } from '@/lib/branche-steden';
 import { STEDEN } from '@/lib/steden';
 import { buildMetadata, breadcrumbSchema, serviceSchema, faqSchema } from '@/lib/seo';
@@ -208,40 +208,26 @@ export default async function BranchePage({ params }: { params: Promise<Params> 
         </div>
       </section>
 
-      {/* Pakketten */}
+      {/* Offerte */}
       <section className="section prijzen">
         <div className="wrap">
           <span className="eyebrow">
             <span className="num">04</span>
-            <span className="rule" /> Pakketten
+            <span className="rule" /> Offerte
           </span>
           <div className="section-head" style={{ marginTop: 24 }}>
             <h2>
               Vaste prijs op maat.<em>geen verrassingen achteraf.</em>
             </h2>
             <p className="lead">
-              Na de kennismaking krijg je één vast bedrag, exclusief btw. Hosting en onderhoud
-              horen bij elk traject, zodat je site snel en veilig blijft.
+              Elk bedrijf is anders. Na een gratis kennismaking van 30 minuten krijg je binnen drie
+              werkdagen één vast bedrag op papier. Hosting en onderhoud horen bij elk traject, zodat
+              je site snel en veilig blijft.
             </p>
           </div>
-          <div className="prijs-grid">
-            {PRIJZEN.map((p) => (
-              <div className={`prijs${p.feat ? ' feat' : ''}`} key={p.naam}>
-                {p.feat && <div className="prijs-tag">Aanrader</div>}
-                <div className="naam">{p.naam}</div>
-                <div className="sub">{p.sub}</div>
-                <div className="price">{p.prijs}</div>
-                <div className="eenh">{p.eenh}</div>
-                <div className="divider" />
-                <ul>
-                  {p.bullets.map((bl) => (
-                    <li key={bl}><span className="v">✓</span><span>{bl}</span></li>
-                  ))}
-                </ul>
-                <Link href="/contact"><button type="button">{p.cta} →</button></Link>
-              </div>
-            ))}
-          </div>
+          <Link href="/contact" className="btn btn-primary">
+            Vraag een vrijblijvende offerte <span className="arrow">→</span>
+          </Link>
         </div>
       </section>
 

@@ -19,7 +19,7 @@ export function SiteFooter() {
             </Link>
             <p>
               Websites, webshops en software op maat voor het MKB in
-              Midden-Nederland. Webbureau uit Baarn: korte lijntjes, eerlijke prijzen.
+              Midden-Nederland. Webbureau uit Baarn: korte lijntjes, heldere afspraken.
             </p>
             {/* TODO: Ayoub — KvK- en BTW-nummer invullen in lib/data.ts */}
             {BRAND.kvk !== 'TODO_KVK' && (
@@ -29,10 +29,10 @@ export function SiteFooter() {
           <div>
             <div className="col-t">Diensten</div>
             <div className="col-l">
-              <Link href="/diensten#m01">Websites</Link>
-              <Link href="/diensten#m02">SEO & Google Ads</Link>
-              <Link href="/diensten#m03">Maatwerk software</Link>
-              <Link href="/diensten#m04">Onderhoud & support</Link>
+              <Link href="/diensten/websites">Websites</Link>
+              <Link href="/diensten/onderhoud">Hosting & onderhoud</Link>
+              <Link href="/diensten/seo-en-google-ads">Online marketing</Link>
+              <Link href="/diensten/maatwerk-software">Software op maat</Link>
             </div>
           </div>
           <div>
@@ -41,7 +41,7 @@ export function SiteFooter() {
               <Link href="/over">Over ons</Link>
               <Link href="/cases">Werk</Link>
               <Link href="/werkwijze">Werkwijze</Link>
-              <Link href="/prijzen">Pakketten</Link>
+              <Link href="/contact">Offerte aanvragen</Link>
               <Link href="/blog">Blog</Link>
             </div>
           </div>

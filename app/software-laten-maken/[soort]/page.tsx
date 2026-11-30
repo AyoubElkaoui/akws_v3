@@ -34,7 +34,7 @@ export default async function Page({ params }: { params: Promise<{ soort: string
       functies={s.functies}
       cases={s.cases}
       caseNoot={s.caseNoot}
-      prijzen={s.prijzen}
+      stappen={s.stappen}
       faq={s.faq}
       ctaBody={`Vertel hoe het nu gaat. Je krijgt binnen 5 werkdagen een voorstel met een vaste prijs voor ${s.naam.toLowerCase()} op maat.`}
     />

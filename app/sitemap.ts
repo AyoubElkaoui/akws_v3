@@ -20,7 +20,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/diensten/onderhoud`,            lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${BASE}/cases`,                         lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE}/werkwijze`,                     lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${BASE}/prijzen`,                       lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE}/over`,                          lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${BASE}/contact`,                       lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${BASE}/blog`,                          lastModified: now, changeFrequency: 'weekly',  priority: 0.6 },

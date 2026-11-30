@@ -12,33 +12,30 @@ const FAQ_ONDERHOUD = [
   { q: 'Kan ik maandelijks opzeggen?', a: 'Ja, maandelijks opzegbaar — geen jaarcontract. Bij opzegging helpen we je met de overdracht naar een andere partij. Je houdt je site, je code en je content: geen vendor lock-in.' },
   { q: 'Wat gebeurt er als mijn site eruit ligt?', a: 'Dat merken we meestal eerder dan jij. Door de uptime-monitoring krijgen we automatisch een melding als er iets mis is en pakken we het op — je hoeft niet eerst een klant te krijgen die meldt dat je offline staat.' },
   { q: 'Krijg ik ook hulp bij kleine tekst- of fotowijzigingen?', a: 'Ja, kleine wijzigingen zitten in het maandbedrag. En omdat we de site desgewenst met een CMS leveren, kun je de meeste teksten en foto’s ook gewoon zelf aanpassen wanneer het jou uitkomt.' },
-  { q: 'Wat kost onderhoud?', a: 'Basis onderhoud kost €49 per maand, Pro (met Google Ads-beheer) €195 per maand en Premium €395 per maand. Werk buiten het pakket rekenen we tegen €85 per uur, altijd vooraf geschat.' },
+  { q: 'Wat kost onderhoud?', a: 'Dat hangt af van je site en hoeveel wijzigingen je per maand verwacht. Je betaalt een vast bedrag per maand, en dat staat vooraf in je offerte. Werk buiten het contract schatten we altijd vooraf, zodat je nooit voor verrassingen staat.' },
 ];
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Onderhoud & support — Hosting, updates, monitoring | AKWS',
+  title: 'Hosting & onderhoud — Website hosting, updates en support | AKWS',
   description:
-    'Hosting, SSL, updates, beveiliging en kleine wijzigingen. Vast bedrag per maand, geen verrassingen. Maandelijks opzegbaar, geen vendor lock-in.',
+    'Beheerde hosting met SSL, dagelijkse back-ups, updates, beveiliging en kleine wijzigingen voor je website. Vast bedrag per maand, geen verrassingen, geen vendor lock-in.',
   path: '/diensten/onderhoud',
 });
 
 const PAKKETTEN = [
   {
     titel: 'Basis onderhoud',
-    prijs: '€49 p/m',
     bij: 'Bij elke website',
     items: ['Hosting op Vercel', 'SSL-certificaat', 'CMS & plugin-updates', 'Beveiligingsmonitoring', 'Uptime-monitoring', 'Kleine wijzigingen (tot 30 min p/m)', 'E-mail support (reactie binnen 1 werkdag)'],
   },
   {
     titel: 'Pro onderhoud',
-    prijs: '€195 p/m',
-    bij: 'Bij Website + Google Ads',
+    bij: 'Met Google Ads-beheer',
     items: ['Alles uit Basis onderhoud', '1 uur wijzigingen per maand', 'Google Ads maandelijks beheer', 'Maandelijkse rapportage', 'Conversie-tracking onderhoud'],
     featured: true,
   },
   {
     titel: 'Premium onderhoud',
-    prijs: '€395 p/m',
     bij: 'Op aanvraag',
     items: ['Alles uit Pro onderhoud', '3 uur wijzigingen per maand', 'Kwartaalstrategie-sessie', 'Prioriteitsbehandeling bij storing', 'SEO-rapportage met aanbevelingen'],
   },
@@ -54,23 +51,26 @@ export default function OnderhoudPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([
           { name: 'Home', href: '/' },
           { name: 'Diensten', href: '/diensten' },
-          { name: 'Onderhoud & support', href: '/diensten/onderhoud' },
+          { name: 'Hosting & onderhoud', href: '/diensten/onderhoud' },
         ])) }}
       />
 
       <PageHead
-        crumbs={[{ href: '/', label: 'Home' }, { href: '/diensten', label: 'Diensten' }, { label: 'Onderhoud & support' }]}
-        chip="Hosting · Updates · Support · Monitoring"
-        title="Onderhoud & support."
-        subtitle="Vast bedrag per maand. Hosting, updates, beveiliging, support. Geen verrassingen."
+        crumbs={[{ href: '/', label: 'Home' }, { href: '/diensten', label: 'Diensten' }, { label: 'Hosting & onderhoud' }]}
+        chip="Hosting · SSL · Back-ups · Updates · Support"
+        title="Hosting & onderhoud."
+        subtitle="Beheerde hosting voor je website, plus updates, beveiliging en support. Vast bedrag per maand, geen verrassingen."
       />
 
       <section className="section over">
         <div className="wrap">
           <p style={{ fontSize: 19, lineHeight: 1.65, color: 'var(--ink-soft)', maxWidth: 800, marginBottom: 56 }}>
-            Een website is geen statisch product. Software heeft updates nodig, beveiligingspatches
-            komen uit, content wijzigt, en af en toe gaat er iets stuk. Ons onderhoudscontract dekt
-            al die situaties tegen een vast maandbedrag, zonder ticketstapels of meerwerk-discussies.
+            Je website draait bij ons op beheerde hosting: op Vercel of een dedicated server, met
+            SSL, dagelijkse back-ups en 24/7 monitoring. Je hoeft zelf geen hostingpakket te regelen.
+            En een website is geen statisch product. Software heeft updates nodig, beveiligingspatches
+            komen uit, content wijzigt, en af en toe gaat er iets stuk. Ons hosting- en
+            onderhoudscontract dekt al die situaties tegen een vast maandbedrag, zonder ticketstapels
+            of meerwerk-discussies.
           </p>
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 20, marginBottom: 64 }}>
@@ -135,8 +135,7 @@ export default function OnderhoudPage() {
                 {p.featured && <div className="prijs-tag">Aanrader</div>}
                 <div className="naam">{p.titel}</div>
                 <div className="sub">{p.bij}</div>
-                <div className="price">{p.prijs}</div>
-                <div className="eenh">per maand excl. BTW</div>
+                <div className="eenh">vast bedrag per maand</div>
                 <div className="divider" />
                 <ul>
                   {p.items.map((item) => (
@@ -146,6 +145,12 @@ export default function OnderhoudPage() {
               </div>
             ))}
           </div>
+          <p style={{ marginTop: 28, fontSize: 16, color: 'var(--ink-soft)', maxWidth: 720 }}>
+            Welk contract bij je site past, spreken we samen af. Het maandbedrag staat vooraf in je offerte.
+          </p>
+          <Link href="/contact" className="btn btn-primary" style={{ marginTop: 8 }}>
+            Vraag een vrijblijvende offerte <span className="arrow">→</span>
+          </Link>
         </div>
       </section>
 
@@ -175,7 +180,7 @@ export default function OnderhoudPage() {
       </section>
 
       <Cta
-        eyebrow="Vragen over onderhoud?"
+        eyebrow="Vragen over hosting of onderhoud?"
         title="Plan een gesprek."
         subtitle="30 minuten · vrijblijvend"
       />

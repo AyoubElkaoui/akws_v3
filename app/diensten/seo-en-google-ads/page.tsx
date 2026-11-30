@@ -11,16 +11,16 @@ import { buildMetadata, breadcrumbSchema, serviceSchema, faqSchema } from '@/lib
 const FAQ_SEO = [
   { q: 'Wat is het verschil tussen SEO en Google Ads?', a: 'SEO is de lange termijn: je bouwt gratis, duurzaam verkeer op door hoger in de organische resultaten te komen. Dat kost maanden, maar blijft. Google Ads is direct: je betaalt per klik en staat meteen bovenaan, maar het verkeer stopt zodra je de campagne uitzet. De sterkste aanpak combineert beide.' },
   { q: 'Hoe lang duurt het voordat ik resultaat zie?', a: 'Met Google Ads heb je binnen dagen de eerste klikken en aanvragen. Met SEO praat je over maanden: lokale SEO en een goed Google Bedrijfsprofiel laten meestal binnen enkele maanden verbetering zien in de lokale resultaten. We zetten daarom vaak Ads in om het gat te overbruggen terwijl de SEO rijpt.' },
-  { q: 'Wat kost een Google Ads-campagne?', a: 'Beheer kost €195 per maand, inclusief conversiemeting en maandrapport. Op een bestaande site beginnen we met een audit en opzet van €395 eenmalig. Het advertentiebudget dat je aan Google betaalt staat daar los van: voor lokaal werk begin je realistisch met €300 tot €600 per maand.' },
+  { q: 'Wat kost een Google Ads-campagne?', a: 'Het beheer, inclusief conversiemeting en maandrapport, spreken we vooraf als vaste prijs af. Op een bestaande site beginnen we met een audit en opzet. Het advertentiebudget dat je aan Google betaalt staat daar los van: voor lokaal werk begin je realistisch met €300 tot €600 per maand.' },
   { q: 'Kom ik ook in de lokale top 3 van Google?', a: 'Dat is precies het doel van lokale SEO. Met een volledig ingericht Google Bedrijfsprofiel, lokale landingspagina’s per stad en actief om reviews vragen, werk je toe naar dat kaartje met drie bedrijven bovenaan — waar de meeste klikken naartoe gaan.' },
   { q: 'Kan ik alleen Ads laten draaien op mijn bestaande site?', a: 'Soms wel, soms niet. Een advertentie stuurt bezoekers naar je site; als die traag is of slecht converteert, verbrand je geld. Daarom checken we eerst je huidige site. Is die qua snelheid en mobiel in orde, dan kunnen we los Ads doen; zo niet, dan is een betere basis eerst slimmer.' },
   { q: 'Hoe weet ik of het werkt?', a: 'We meten leads, geen ijdelheidscijfers. Met conversie-tracking op telefoontjes en formulieren zie je maandelijks precies hoeveel aanvragen je campagne oplevert en wat een aanvraag je kost. Geen vaag "meer bereik", maar concrete klussen.' },
 ];
 
 export const metadata: Metadata = buildMetadata({
-  title: 'SEO & Google Ads voor het MKB | Lokaal vindbaar | AKWS',
+  title: 'Online marketing: SEO & Google Ads voor het MKB | AKWS',
   description:
-    'Vindbaar in je werkgebied via lokale SEO en Google Ads. Meten op leads, niet op ijdelheidscijfers. Inbegrepen bij Pro-pakket of los te boeken.',
+    'Online marketing voor het MKB: lokale SEO, Google Ads en je Google Bedrijfsprofiel op orde. Vindbaar in je werkgebied, meten op leads, niet op ijdelheidscijfers.',
   path: '/diensten/seo-en-google-ads',
 });
 
@@ -34,19 +34,19 @@ export default function SeoPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([
           { name: 'Home', href: '/' },
           { name: 'Diensten', href: '/diensten' },
-          { name: 'SEO & Google Ads', href: '/diensten/seo-en-google-ads' },
+          { name: 'Online marketing', href: '/diensten/seo-en-google-ads' },
         ])) }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema('SEO en Google Ads')) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema('Online marketing', { name: 'Online marketing: SEO & Google Ads', url: '/diensten/seo-en-google-ads' })) }}
       />
 
       <PageHead
-        crumbs={[{ href: '/', label: 'Home' }, { href: '/diensten', label: 'Diensten' }, { label: 'SEO & Google Ads' }]}
-        chip="Lokaal SEO · Google Ads · Meten · Rapportage"
-        title="SEO & Google Ads voor het MKB."
-        subtitle="Vindbaar in je werkgebied. Advertenties die geld opleveren in plaats van verbranden."
+        crumbs={[{ href: '/', label: 'Home' }, { href: '/diensten', label: 'Diensten' }, { label: 'Online marketing' }]}
+        chip="Lokale SEO · Google Ads · Bedrijfsprofiel · Meten"
+        title="Online marketing voor het MKB."
+        subtitle="SEO, Google Ads en je Google Bedrijfsprofiel. Vindbaar in je werkgebied, advertenties die geld opleveren in plaats van verbranden."
       />
 
       <section className="section over">
@@ -110,26 +110,31 @@ export default function SeoPage() {
         </div>
       </section>
 
-      {/* Prijzen */}
+      {/* Zo start je */}
       <section className="section diensten">
         <div className="wrap">
           <span className="eyebrow">
             <span className="num">→</span>
-            <span className="rule" /> Prijzen
+            <span className="rule" /> Zo kun je starten
           </span>
           <div style={{ marginTop: 32, display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 20 }}>
             {[
-              { titel: 'Samen met een nieuwe website', prijs: 'vanaf €2.495 + €195 p/m', tekst: 'Website met lokale pagina\'s, Google Ads-setup en maandelijks beheer, hosting en onderhoud. Advertentiebudget (wat je aan Google betaalt) staat los.' },
-              { titel: 'Los op een bestaande site', prijs: '€395 + €195 p/m', tekst: 'Eerst een audit en opzet van €395 eenmalig, daarna beheer, rapportage en optimalisatie voor €195 per maand. Excl. advertentiebudget.' },
-              { titel: 'Lokale SEO uitbreiden', prijs: '€149 per pagina', tekst: 'Extra pagina\'s per dienst en plaats met eigen tekst, structured data en interne links. Google Bedrijfsprofiel inrichten: €195 eenmalig.' },
+              { titel: 'Samen met een nieuwe website', tekst: 'Website met lokale pagina\'s, Google Ads-setup en maandelijks beheer, hosting en onderhoud. Het advertentiebudget dat je aan Google betaalt bepaal je zelf.' },
+              { titel: 'Los op een bestaande site', tekst: 'Eerst een audit en opzet, daarna maandelijks beheer, rapportage en optimalisatie. Het advertentiebudget staat daar los van.' },
+              { titel: 'Lokale SEO uitbreiden', tekst: 'Extra pagina\'s per dienst en plaats met eigen tekst, structured data en interne links. Ook je Google Bedrijfsprofiel richten we compleet in.' },
             ].map((item) => (
               <div key={item.titel} style={{ background: '#fff', borderRadius: 16, padding: '32px', border: '1px solid var(--rule)' }}>
                 <div style={{ fontFamily: 'var(--mono)', fontSize: 11, color: 'var(--p1)', letterSpacing: '.08em', textTransform: 'uppercase', marginBottom: 8 }}>{item.titel}</div>
-                <div style={{ fontFamily: 'var(--cond)', fontWeight: 800, fontSize: 27, marginBottom: 12 }}>{item.prijs}</div>
-                <p style={{ fontSize: 14, color: 'var(--mute)', margin: 0, lineHeight: 1.55 }}>{item.tekst}</p>
+                <p style={{ fontSize: 15, color: 'var(--ink-soft)', margin: 0, lineHeight: 1.55 }}>{item.tekst}</p>
               </div>
             ))}
           </div>
+          <p style={{ marginTop: 28, fontSize: 16, color: 'var(--ink-soft)', maxWidth: 720 }}>
+            Na een gratis kennismaking van 30 minuten krijg je een vaste prijs op papier. Wat we afspreken is wat je betaalt.
+          </p>
+          <Link href="/contact" className="btn btn-primary" style={{ marginTop: 8 }}>
+            Vraag een vrijblijvende offerte <span className="arrow">→</span>
+          </Link>
         </div>
       </section>
 
@@ -138,7 +143,7 @@ export default function SeoPage() {
         <div className="wrap">
           <span className="eyebrow">
             <span className="num">→</span>
-            <span className="rule" /> Veelgestelde vragen over SEO &amp; Google Ads
+            <span className="rule" /> Veelgestelde vragen over online marketing
           </span>
           <div style={{ marginTop: 40, display: 'grid', gap: 14, maxWidth: 920 }}>
             {FAQ_SEO.map((f) => (
