@@ -23,6 +23,9 @@ export type Stad = {
   faq: { q: string; a: string }[];
 };
 
+/** Baarn heeft geen eigen pagina meer: de homepage is sinds 30-11-2026 dé pagina voor "website laten maken baarn" (tegen kannibalisatie). */
+export const stadHref = (slug: string) => (slug === 'baarn' ? '/' : `/website-laten-maken/${slug}`);
+
 export const STEDEN: Stad[] = [
   {
     slug: 'baarn',

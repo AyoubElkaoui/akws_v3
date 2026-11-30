@@ -12,6 +12,8 @@ const nextConfig: NextConfig = {
     return [
       // ─── Homepage varianten ─────────────────────────────────────────
       { source: '/index.html', destination: '/', permanent: true },
+      // Homepage = dé pagina voor "website laten maken baarn" (30-11-2026, tegen kannibalisatie).
+      { source: '/website-laten-maken/baarn', destination: '/', permanent: true },
 
       // ─── Trailing slash canonicalisatie ────────────────────────────
       { source: '/diensten/', destination: '/diensten', permanent: true },
@@ -42,7 +44,7 @@ const nextConfig: NextConfig = {
       { source: '/portfolio/loens-collection', destination: '/cases', permanent: true },
 
       // ─── Oude stad-URL's (geïndexeerd) → nieuwe stadspagina's ──────
-      { source: '/website-laten-maken-baarn', destination: '/website-laten-maken/baarn', permanent: true },
+      { source: '/website-laten-maken-baarn', destination: '/', permanent: true },
       { source: '/website-laten-maken-nijkerk', destination: '/website-laten-maken/nijkerk', permanent: true },
       { source: '/website-laten-maken-soest', destination: '/website-laten-maken/soest', permanent: true },
       { source: '/website-laten-maken-bussum', destination: '/website-laten-maken/bussum', permanent: true },

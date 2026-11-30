@@ -4,7 +4,7 @@ import { SiteNav } from '@/components/SiteNav';
 import { SiteFooter } from '@/components/SiteFooter';
 import { Cta } from '@/components/Cta';
 import { CASES } from '@/lib/data';
-import { stadBySlug } from '@/lib/steden';
+import { stadBySlug, stadHref } from '@/lib/steden';
 import { DIENST_LOCATIES, dienstSteden, dienstTekst, type DienstLocatie, heeftEigenTekst } from '@/lib/dienst-steden';
 import { buildMetadata, breadcrumbSchema, serviceSchema, faqSchema } from '@/lib/seo';
 
@@ -175,7 +175,7 @@ export function DienstStadPage({ dienst: d, slug }: { dienst: DienstLocatie; slu
           <div style={{ marginTop: 56, display: 'grid', gap: 12 }}>
             <div style={label}>Ook in {s.naam}</div>
             <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
-              <Link href={`/website-laten-maken/${s.slug}`} className="btn btn-ghost">Website laten maken in {s.naam}</Link>
+              <Link href={stadHref(s.slug)} className="btn btn-ghost">Website laten maken in {s.naam}</Link>
               {andereDiensten.map((x) => (
                 <Link key={x.key} href={`${x.base}/${s.slug}`} className="btn btn-ghost">{x.h1(s.naam)}</Link>
               ))}

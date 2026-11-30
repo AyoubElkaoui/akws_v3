@@ -5,7 +5,7 @@ import { SiteNav } from '@/components/SiteNav';
 import { SiteFooter } from '@/components/SiteFooter';
 import { Cta } from '@/components/Cta';
 import { BRANCHES, BRANCHE_DETAILS, CASES } from '@/lib/data';
-import { STEDEN, stadBySlug } from '@/lib/steden';
+import { STEDEN, stadBySlug, stadHref } from '@/lib/steden';
 import { BRANCHE_HAKEN } from '@/lib/branche-steden';
 import { buildMetadata, breadcrumbSchema, serviceSchema, faqSchema } from '@/lib/seo';
 
@@ -67,7 +67,7 @@ export default async function BrancheStadPage({ params }: { params: Promise<Para
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([
         { name: 'Home', href: '/' },
         { name: 'Website laten maken', href: '/website-laten-maken' },
-        { name: s.naam, href: `/website-laten-maken/${s.slug}` },
+        { name: s.naam, href: stadHref(s.slug) },
         { name: hoofdletter(h.meervoud), href: pad },
       ])) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema('Website laten maken', {
@@ -85,7 +85,7 @@ export default async function BrancheStadPage({ params }: { params: Promise<Para
             <span className="sep">/</span>
             <Link href="/website-laten-maken">Website laten maken</Link>
             <span className="sep">/</span>
-            <Link href={`/website-laten-maken/${s.slug}`}>{s.naam}</Link>
+            <Link href={stadHref(s.slug)}>{s.naam}</Link>
             <span className="sep">/</span>
             <span>{hoofdletter(h.meervoud)}</span>
           </div>

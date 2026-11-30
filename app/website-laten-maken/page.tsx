@@ -4,11 +4,11 @@ import { SiteNav } from '@/components/SiteNav';
 import { SiteFooter } from '@/components/SiteFooter';
 import { PageHead } from '@/components/PageHead';
 import { Cta } from '@/components/Cta';
-import { STEDEN } from '@/lib/steden';
+import { STEDEN, stadHref } from '@/lib/steden';
 import { buildMetadata, breadcrumbSchema } from '@/lib/seo';
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Website laten maken in Midden-Nederland | Baarn, Amersfoort, Utrecht | AKWS',
+  title: 'Website laten maken in Midden-Nederland | Amersfoort, Utrecht, het Gooi | AKWS',
   description:
     'Website laten maken door een webbureau uit Baarn. Actief in Baarn, Soest, Amersfoort, Hilversum, Zeist, Utrecht en omgeving. Vanaf €1.495, binnen 3–4 weken live.',
   path: '/website-laten-maken',
@@ -45,7 +45,7 @@ export default function WebsiteLatenMakenPage() {
           <div className="branch-list">
             {STEDEN.map((s) => (
               <Link
-                href={`/website-laten-maken/${s.slug}`}
+                href={stadHref(s.slug)}
                 className="branch"
                 key={s.slug}
                 style={{ textDecoration: 'none' }}

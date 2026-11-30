@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { BRAND, BRANCHES } from '@/lib/data';
-import { STEDEN, stadBySlug } from '@/lib/steden';
+import { STEDEN, stadBySlug, stadHref } from '@/lib/steden';
 import { DIENST_LOCATIES, dienstSteden } from '@/lib/dienst-steden';
 import { SOFTWARE_SOORTEN } from '@/lib/software';
 
@@ -70,7 +70,7 @@ export function SiteFooter() {
           <div style={{ display: 'flex', flexWrap: 'wrap' }}>
             <Link href="/website-laten-maken" style={{ color: '#fff', fontWeight: 600, marginRight: 14 }}>Website laten maken</Link>
             {STEDEN.map((st) => (
-              <Link key={st.slug} href={`/website-laten-maken/${st.slug}`} style={{ color: 'rgba(255,255,255,.6)', marginRight: 14, whiteSpace: 'nowrap' }}>
+              <Link key={st.slug} href={stadHref(st.slug)} style={{ color: 'rgba(255,255,255,.6)', marginRight: 14, whiteSpace: 'nowrap' }}>
                 {st.naam}
               </Link>
             ))}

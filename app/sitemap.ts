@@ -33,7 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.9,
   }));
 
-  const stadRoutes: MetadataRoute.Sitemap = STEDEN.map((s) => ({
+  const stadRoutes: MetadataRoute.Sitemap = STEDEN.filter((s) => s.slug !== 'baarn').map((s) => ({
     url: `${BASE}/website-laten-maken/${s.slug}`,
     lastModified: now,
     changeFrequency: 'monthly' as const,

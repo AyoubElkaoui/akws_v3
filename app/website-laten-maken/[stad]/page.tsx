@@ -5,7 +5,7 @@ import { SiteNav } from '@/components/SiteNav';
 import { SiteFooter } from '@/components/SiteFooter';
 import { Cta } from '@/components/Cta';
 import { BRANCHES, CASES } from '@/lib/data';
-import { STEDEN, stadBySlug } from '@/lib/steden';
+import { STEDEN, stadBySlug, stadHref } from '@/lib/steden';
 import { buildMetadata, breadcrumbSchema, serviceSchema, faqSchema } from '@/lib/seo';
 
 type Params = { stad: string };
@@ -247,7 +247,7 @@ export default async function StadPage({ params }: { params: Promise<Params> }) 
             </div>
             <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
               {buren.map((b) => (
-                <Link key={b.slug} href={`/website-laten-maken/${b.slug}`} className="btn btn-ghost">
+                <Link key={b.slug} href={stadHref(b.slug)} className="btn btn-ghost">
                   Website laten maken in {b.naam}
                 </Link>
               ))}

@@ -5,11 +5,12 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { Cta } from "@/components/Cta";
 import { BRAND, BRANCHES, CASES, CASE_DETAILS, PRIJZEN } from "@/lib/data";
 import { buildMetadata, faqSchema } from "@/lib/seo";
+import { stadBySlug } from "@/lib/steden";
 
 export const metadata = buildMetadata({
-  title: "Website & software laten maken voor het MKB | AK Web Solutions Baarn",
+  title: "Website laten maken in Baarn | Websites & software voor het MKB | AKWS",
   description:
-    "Websites, webshops en software op maat voor het MKB in Midden-Nederland: van kapper en installateur tot zorg en IT. Vaste prijs vooraf, website vanaf €1.495.",
+    "Website of webshop laten maken in Baarn? Webbureau uit Baarn voor het MKB in Midden-Nederland: websites, webshops en software op maat. Vaste prijs, vanaf €1.495.",
   path: "/",
 });
 
@@ -31,6 +32,9 @@ const HOME_FAQ = [
     a: "Dan koppelen we ermee: Snelstart, Exact, Moneybird of een ERP-pakket zoals Syntess. Liever houden wat werkt dan opnieuw beginnen.",
   },
 ];
+
+const BAARN = stadBySlug("baarn");
+const BAARN_FAQ = (BAARN?.faq ?? []).filter((f) => /webshop|persoonlijk/i.test(f.q));
 
 const WEBSITE_CASES = ["probandenservice", "ad-loodgietersbedrijf", "mkh-bouw"];
 const SOFTWARE_CASES = ["facturatie-app", "voorraad-app", "financieel-dashboard", "itflow"];
@@ -433,8 +437,35 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Baarn: sinds 30-11-2026 is de homepage dé pagina voor "website laten maken baarn" (/website-laten-maken/baarn → /). */}
+      {BAARN && (
+        <section className="v4-sec">
+          <div className="wrap">
+            <div className="v4-sec-head">
+              <div className="l">
+                <span className="v4-kicker">Baarn</span>
+                <h2 className="v4-h2">Website of webshop laten maken in Baarn.</h2>
+              </div>
+            </div>
+            <p className="v4-lead">{BAARN.lead}</p>
+            {BAARN.lokaal.map((t) => (
+              <p className="v4-lead" key={t.slice(0, 30)}>{t}</p>
+            ))}
+            <p className="v4-lead">
+              Ook in de buurt:{" "}
+              <Link href="/website-laten-maken/eemnes">website laten maken in Eemnes</Link>,{" "}
+              <Link href="/website-laten-maken/soest">Soest</Link>,{" "}
+              <Link href="/website-laten-maken/hilversum">Hilversum</Link> en{" "}
+              <Link href="/website-laten-maken/amersfoort">Amersfoort</Link>. Of bekijk{" "}
+              <Link href="/lokale-seo/baarn">SEO in Baarn</Link> en{" "}
+              <Link href="/maatwerk-software/baarn">software laten maken in Baarn</Link>.
+            </p>
+          </div>
+        </section>
+      )}
+
       {/* FAQ */}
-      <section className="v4-sec">
+      <section className="v4-sec alt">
         <div className="wrap">
           <div className="v4-sec-head">
             <div className="l">
@@ -443,7 +474,7 @@ export default function HomePage() {
             </div>
           </div>
           <div className="v4-faq">
-            {HOME_FAQ.map((f) => (
+            {[...HOME_FAQ, ...BAARN_FAQ].map((f) => (
               <details key={f.q}>
                 <summary>{f.q}</summary>
                 <p>{f.a}</p>
@@ -453,7 +484,7 @@ export default function HomePage() {
         </div>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(HOME_FAQ)) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema([...HOME_FAQ, ...BAARN_FAQ])) }}
         />
       </section>
 
