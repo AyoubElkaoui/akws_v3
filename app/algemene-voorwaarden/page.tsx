@@ -132,7 +132,7 @@ export default function AlgemeneVoorwaardenPage() {
             <Artikel titel="Artikel 10 — Hosting en onderhoud">
               <ol style={ol}>
                 <li>Hosting verloopt via een externe provider (Vercel of Hetzner). De voorwaarden van die provider zijn aanvullend van toepassing.</li>
-                <li>Het onderhoudscontract is een verplicht onderdeel van elk websiteproject. Initiële looptijd: 12 maanden, daarna maandelijks opzegbaar met 1 maand opzegtermijn.</li>
+                <li>Het onderhoudscontract is een verplicht onderdeel van elk websiteproject. Het contract is maandelijks opzegbaar met 1 maand opzegtermijn; er is geen minimale looptijd.</li>
                 <li>Onderhoud omvat: hosting, SSL, beveiligingsupdates, dagelijkse back-ups, monitoring, kleine wijzigingen binnen het maandelijkse uren-budget en e-mailsupport binnen 24 uur op werkdagen.</li>
                 <li>Onderhoud omvat <strong>niet</strong>: nieuwe functionaliteit, grote design-wijzigingen, herstel van schade door derden of wijzigingen door opdrachtgever zelf, en 24/7-support buiten werkdagen.</li>
                 <li>Bij beëindiging van het onderhoudscontract draagt AK Web Solutions de broncode, content en databases over. Hiervoor kan een redelijke vergoeding voor overdrachtswerk worden gerekend.</li>
