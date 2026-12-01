@@ -6,7 +6,7 @@ import { SiteFooter } from '@/components/SiteFooter';
 import { Cta } from '@/components/Cta';
 import { BRANCHE_DETAILS, CASES, CASE_DETAILS } from '@/lib/data';
 import { BRANCHE_HAKEN } from '@/lib/branche-steden';
-import { STEDEN } from '@/lib/steden';
+import { STEDEN, STEDEN_BASIS } from '@/lib/steden';
 import { buildMetadata, breadcrumbSchema, serviceSchema, faqSchema } from '@/lib/seo';
 
 type Params = { branche: string };
@@ -270,7 +270,7 @@ export default async function BranchePage({ params }: { params: Promise<Params> 
             <span className="rule" /> {b.naam} per plaats
           </span>
           <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', marginTop: 24 }}>
-            {STEDEN.map((st) => (
+            {STEDEN_BASIS.map((st) => (
               <Link key={st.slug} href={`/website-laten-maken/${st.slug}/${b.slug}`} className="btn btn-ghost">
                 {b.naam} in {st.naam}
               </Link>

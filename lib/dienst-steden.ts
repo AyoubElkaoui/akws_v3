@@ -3,6 +3,7 @@
 // waarin alleen de plaatsnaam wisselt). Geen verzonnen klanten of cijfers.
 
 import { STEDEN, type Stad } from '@/lib/steden';
+import { SOFTWARE_EXTRA } from '@/lib/steden-extra';
 
 export type DienstKey = 'maatwerk-software' | 'lokale-seo';
 
@@ -42,6 +43,7 @@ export const MAATWERK_SOFTWARE: DienstLocatie = {
   metaDescription: (s) =>
     `Maatwerk software laten maken in ${s}? Urenregistratie, voorraad, dashboards en koppelingen met je ERP of boekhouding. Eerst een klikbaar prototype, daarna een vaste prijs per fase.`,
   lokaal: {
+    ...SOFTWARE_EXTRA,
     baarn:
       'We zitten zelf in Baarn, dus een procesanalyse doen we gewoon bij jou op de zaak. Juist bij kleinere bedrijven in het dorp zien we hetzelfde patroon: uren op briefjes of in Excel, een planning op het whiteboard en een boekhouder die elke maand alles moet overtypen. Daar is vaak geen groot systeem voor nodig, wel een paar slimme schermen die precies doen wat jij nodig hebt.',
     soest:

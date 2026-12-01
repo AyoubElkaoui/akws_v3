@@ -564,7 +564,7 @@ export const CASE_DETAILS: CaseDetail[] = [
       'Vertoningen in Google van zo’n 100 naar 1.311 per dag op 19 november 2026: ruim 13 keer zoveel (Search Console).',
       '34 klikken uit Google in één week (13–19 november 2026), met een piek van 10 klikken op 18 november.',
       'Gemiddeld in de top 10 voor onder meer "loodgieter Harmelen" (positie 2), "installatiebedrijf Maarssen" (1,5) en "afvoer ontstoppen Maarssen" (4).',
-      'Op pagina 1 van Google voor onder meer "loodgieter Harmelen", "loodgieter Bunnik" en "loodgieter Maarssen".',
+      'Op pagina 1 van Google voor onder meer "loodgieter Harmelen", en in Google Maps bovenaan voor "loodgieter Maarssen".',
       'Unieke pagina’s per plaats en dienst in de regio Utrecht, plus tips en advies voor klanten.',
       'Google Bedrijfsprofiel en Bing opgeschoond, met echte klusfoto’s en een vast werkgebied.',
       'Bel-, WhatsApp- en offerteknoppen worden gemeten, zodat zichtbaar is welke pagina’s klanten opleveren.',

@@ -1,3 +1,4 @@
+import { STEDEN_EXTRA } from './steden-extra';
 // Lokale landingspagina's: /website-laten-maken/[stad]
 // Elke stad heeft eigen tekst. Geen kopie met alleen de plaatsnaam gewisseld —
 // dat herkent Google als doorway-pagina en het helpt een bezoeker ook niet.
@@ -565,6 +566,10 @@ export const STEDEN: Stad[] = [
     ],
   },
 ];
+
+/** De oorspronkelijke plaatsen (footer en vak×plaats-combinaties); de extra plaatsen hebben alleen een eigen stadspagina. */
+export const STEDEN_BASIS: Stad[] = [...STEDEN];
+STEDEN.push(...STEDEN_EXTRA.filter((x) => !STEDEN.some((s) => s.slug === x.slug)));
 
 export function stadBySlug(slug: string): Stad | undefined {
   return STEDEN.find((s) => s.slug === slug);

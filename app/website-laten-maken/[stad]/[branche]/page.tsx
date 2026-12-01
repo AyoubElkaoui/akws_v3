@@ -5,7 +5,7 @@ import { SiteNav } from '@/components/SiteNav';
 import { SiteFooter } from '@/components/SiteFooter';
 import { Cta } from '@/components/Cta';
 import { BRANCHES, BRANCHE_DETAILS, CASES } from '@/lib/data';
-import { STEDEN, stadBySlug, stadHref } from '@/lib/steden';
+import { STEDEN, STEDEN_BASIS, stadBySlug, stadHref } from '@/lib/steden';
 import { BRANCHE_HAKEN } from '@/lib/branche-steden';
 import { buildMetadata, breadcrumbSchema, serviceSchema, faqSchema } from '@/lib/seo';
 
@@ -14,7 +14,7 @@ type Params = { stad: string; branche: string };
 export const dynamicParams = false;
 
 export async function generateStaticParams() {
-  return STEDEN.flatMap((s) => Object.keys(BRANCHE_HAKEN).map((branche) => ({ stad: s.slug, branche })));
+  return STEDEN_BASIS.flatMap((s) => Object.keys(BRANCHE_HAKEN).map((branche) => ({ stad: s.slug, branche })));
 }
 
 function laad(stad: string, branche: string) {

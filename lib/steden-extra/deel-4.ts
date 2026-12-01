@@ -1,0 +1,205 @@
+import type { Stad } from '../steden';
+
+export const STEDEN_4: Stad[] = [
+  {
+    slug: 'ede',
+    naam: 'Ede',
+    metaTitle: 'Website laten maken in Ede | Webbureau met klant in Ede | AKWS',
+    metaDescription:
+      'Website laten maken in Ede, Bennekom of Lunteren? Wij bouwden de nieuwe site van boekhouder Azro Finance uit Ede. Snel, vindbaar en zelf te beheren.',
+    subtitel: 'Een grote gemeente met veel kernen, en een klant in de stad zelf.',
+    lead: 'Ede is meer dan de stad alleen. De gemeente telt dorpen als Bennekom, Lunteren, Otterlo en Harskamp, en ligt midden in de Foodvalley. Voor boekhouder Azro Finance uit Ede maakten we al een nieuwe website. Die ervaring nemen we mee naar jouw bedrijf.',
+    lokaal: [
+      'Wie in Ede een vakman of dienstverlener zoekt, typt vaak de naam van zijn eigen kern in Google. Iemand uit Otterlo zoekt niet op Ede. Een site die alleen de hoofdplaats noemt, laat dus zoekers liggen in de dorpen eromheen. Wij kijken eerst waar jij werkt en waar je klanten wonen. Daarna geven we de belangrijkste kernen een eigen pagina, met tekst die echt over dat dorp gaat.',
+      'Ede groeit hard. Op de plek van de oude kazernes is een nieuwe woonwijk verrezen en bij station Ede-Wageningen zit het World Food Center. Rond die ontwikkeling zitten veel bedrijven in voeding, techniek, bouw en zakelijke dienstverlening. Voor hen is de website vaak het eerste wat een nieuwe klant of een sollicitant ziet. Die moet dan duidelijk vertellen wat je doet en voor wie.',
+      'Op terreinen als Frankeneng en Heestereng zitten veel bedrijven die vooral zakelijk werken. Daar draait een site minder om spoed en meer om vertrouwen: laat zien welk werk je maakt, wie er bij je werkt en hoe iemand contact opneemt. Projectfoto\'s en een korte uitleg per dienst zeggen meer dan een lange tekst over kwaliteit. Met een eigen CMS houd je dat zelf actueel, zonder dat je ons voor elke wijziging hoeft te bellen.',
+    ],
+    gebieden: ['Ede-Centrum', 'Veldhuizen', 'Kernhem', 'Rietkampen', 'Ede-Zuid', 'Frankeneng', 'Bennekom', 'Lunteren', 'Otterlo', 'Harskamp'],
+    afstand: 'Ongeveer veertig minuten rijden vanaf Baarn.',
+    caseSlug: 'azro-finance',
+    caseTekst: 'Voor Azro Finance, een boekhouder uit Ede, bouwden we een nieuwe website met heldere diensten, abonnementen en een gratis kennismaking als vaste knop in beeld. De site is klaar om op het eigen domein live te gaan.',
+    buurt: ['bennekom', 'wageningen', 'lunteren', 'veenendaal'],
+    faq: [
+      { q: 'Hebben jullie al iets gemaakt voor een bedrijf in Ede?', a: 'Ja. Voor Azro Finance, een administratiekantoor uit Ede, bouwden we een nieuwe website. De case staat op deze site, met screenshots, zodat je ziet hoe dat eruitziet.' },
+      { q: 'Kan ik gevonden worden in Bennekom, Lunteren en Otterlo tegelijk?', a: 'Dat kan, als je site die plaatsen echt noemt. We maken een pagina per kern waar je werkt, met eigen tekst, en zetten je werkgebied goed in je Google Bedrijfsprofiel.' },
+      { q: 'Wat kost een website voor mijn bedrijf in Ede?', a: 'Dat hangt af van wat je nodig hebt. We beginnen met een gratis kennismaking van 30 minuten. Binnen drie werkdagen daarna heb je een vaste prijs op papier, met planning erbij.' },
+      { q: 'Hoe snel staat mijn site online?', a: 'Een gewone bedrijfswebsite staat meestal in drie tot vier weken live. Die tijd gaat vooral op aan teksten, foto\'s en jouw feedback.' },
+      { q: 'Komen jullie naar Ede voor een gesprek?', a: 'Ja, het is ongeveer veertig minuten rijden. Voor de eerste afspraak komen we graag langs. Daarna gaat veel via telefoon, mail en WhatsApp.' },
+    ],
+  },
+  {
+    slug: 'wageningen',
+    naam: 'Wageningen',
+    metaTitle: 'Website laten maken in Wageningen | Voor kennis en MKB | AKWS',
+    metaDescription:
+      'Website laten maken in Wageningen? Heldere sites voor startups, kennisbedrijven, winkels en vakmensen. Snel, vindbaar en ook in het Engels. Vaste prijs vooraf.',
+    subtitel: 'Een kennisstad aan de Rijn, met een internationaal publiek.',
+    lead: 'Wageningen is bekend om de universiteit en de onderzoeksinstituten rond de campus. Daaromheen zijn veel startups, adviesbureaus en kleine bedrijven ontstaan. Daarnaast heeft de stad een gewone binnenstad met winkels, horeca en vakmensen. Voor beide groepen bouwen we websites die snel laden en goed vertellen wat je doet.',
+    lokaal: [
+      'Een bedrijf dat voortkomt uit onderzoek heeft vaak een lastig verhaal. De techniek is ingewikkeld, maar een investeerder of klant wil in een paar zinnen snappen wat het oplost. Wij helpen dat verhaal eenvoudig te maken. Korte teksten, een duidelijke opbouw en een pagina per toepassing werken beter dan een lange uitleg vol vaktermen. Wie meer wil weten, klikt door naar de details.',
+      'In Wageningen wonen en werken veel mensen uit het buitenland. Studenten, onderzoekers en hun gezinnen zoeken vaak in het Engels. Voor een kapper, fietsenmaker of restaurant in de binnenstad kan een Engelse versie van de site dus echt klanten opleveren. Dat bouwen we zo dat Google beide talen goed begrijpt. De stad ligt bovendien tussen de Rijn en de Veluwe, met Bennekom en Renkum vlakbij. Veel vakmensen uit Wageningen werken ook in die dorpen, dus kijken we samen naar je echte werkgebied.',
+    ],
+    gebieden: ['Binnenstad', 'Wageningen-Hoog', 'Noordwest', 'De Nude', 'Campus', 'Bennekom', 'Renkum'],
+    afstand: 'Ongeveer drie kwartier rijden vanaf Baarn.',
+    buurt: ['bennekom', 'ede', 'rhenen', 'arnhem'],
+    faq: [
+      { q: 'Kunnen jullie een website in het Nederlands en Engels maken?', a: 'Ja. We bouwen dan twee taalversies met eigen adressen, zodat Google elke versie aan de juiste zoeker laat zien. Teksten vertalen kun je zelf doen of laten doen, dat spreken we vooraf af.' },
+      { q: 'Werken jullie ook voor startups van de campus?', a: 'Ja. Een startup heeft vaak snel een nette site nodig voor investeerders, partners of subsidies. We houden het klein waar het kan en bouwen het zo dat je later makkelijk uitbreidt.' },
+      { q: 'Hebben jullie al klanten in Wageningen?', a: 'Klanten in Wageningen zelf hebben we nog niet. Wel bouwden we de site van Azro Finance in Ede, een paar kilometer verderop.' },
+      { q: 'Wat kost dat?', a: 'We noemen geen bedrag zonder te weten wat je nodig hebt. Eerst praten we 30 minuten gratis. Binnen drie werkdagen krijg je daarna een vaste prijs op papier.' },
+      { q: 'Hoe lang duurt het voordat de site live staat?', a: 'Voor een gewone bedrijfssite rekenen we drie tot vier weken. Met een tweede taal erbij duurt het iets langer, afhankelijk van wanneer de vertaalde teksten klaar zijn.' },
+    ],
+  },
+  {
+    slug: 'bennekom',
+    naam: 'Bennekom',
+    metaTitle: 'Website laten maken in Bennekom | Dorps en goed vindbaar | AKWS',
+    metaDescription:
+      'Website laten maken in Bennekom? Snelle websites voor winkels, zzp\'ers en vakmensen in Bennekom, met lokale SEO voor Ede en Wageningen. Vaste prijs vooraf.',
+    subtitel: 'Een groen dorp tussen Ede en Wageningen.',
+    lead: 'Bennekom hoort bij de gemeente Ede, maar voelt als een eigen dorp. Er is een levendig centrum met zelfstandige winkels, en er wonen veel zzp\'ers en kleine ondernemers. Voor hen bouwen we een site die past bij het dorp: persoonlijk, duidelijk en makkelijk te vinden.',
+    lokaal: [
+      'In een dorp als Bennekom gaat veel via mond-tot-mondreclame. Toch kijkt bijna iedereen nog even online voordat hij belt. Dan wil iemand je gezicht zien, weten wat je doet en snel je nummer vinden. Een site die dat in één oogopslag laat zien, maakt het verschil tussen een telefoontje en een klant die doorklikt naar de volgende. Een eerlijke foto van jezelf doet daarbij meer dan een stockfoto.',
+      'Bennekom ligt precies tussen Ede en Wageningen. Veel ondernemers hier werken in alle drie de plaatsen. Daarom zetten we die plaatsen bewust op de site, met een eigen pagina als je daar veel werk doet. Zo vind je ook klanten die niet op Bennekom zoeken, maar op de stad ernaast. Voor winkels in het centrum werkt een goed bijgehouden Google Bedrijfsprofiel minstens zo goed als de site zelf. We laten die twee op elkaar aansluiten, met dezelfde openingstijden, foto\'s en gegevens.',
+    ],
+    gebieden: ['Centrum', 'Bennekom-Noord', 'Bennekom-Zuid', 'Bennekom-West', 'Ede', 'Wageningen'],
+    afstand: 'Ongeveer drie kwartier rijden vanaf Baarn.',
+    caseSlug: 'azro-finance',
+    caseTekst: 'Bennekom ligt naast Ede, waar boekhouder Azro Finance zit. Voor hen bouwden we een nieuwe website die persoonlijk oogt en meteen laat zien voor wie het kantoor werkt.',
+    buurt: ['ede', 'wageningen', 'lunteren', 'renswoude'],
+    faq: [
+      { q: 'Hebben jullie klanten in Bennekom?', a: 'In Bennekom zelf nog niet. In het naburige Ede bouwden we de website van boekhouder Azro Finance. Die case kun je op deze site bekijken.' },
+      { q: 'Ik ben zzp\'er, is een eigen website dan de moeite waard?', a: 'Vaak wel. Juist als je alleen werkt, wil een klant zien wie je bent. Een kleine site met een paar pagina\'s, je werk en een duidelijke contactknop is dan genoeg.' },
+      { q: 'Kunnen jullie ook mijn Google Bedrijfsprofiel goed zetten?', a: 'Ja. We vullen het aan met diensten, foto\'s en openingstijden en laten het aansluiten op je website. Dat helpt vooral bij zoekopdrachten zoals "kapper Bennekom".' },
+      { q: 'Wat betaal ik voor een website?', a: 'Na een gratis gesprek van 30 minuten krijg je binnen drie werkdagen een vaste prijs op papier. Wat daarin staat, is wat je betaalt.' },
+      { q: 'Moet ik zelf teksten schrijven?', a: 'Dat hoeft niet. We stellen je vragen en schrijven op basis daarvan de teksten. Jij leest mee en past aan waar het niet klopt.' },
+    ],
+  },
+  {
+    slug: 'lunteren',
+    naam: 'Lunteren',
+    metaTitle: 'Website laten maken in Lunteren | Voor bouw en techniek | AKWS',
+    metaDescription:
+      'Website laten maken in Lunteren? Duidelijke websites voor familiebedrijven in bouw, techniek en agrarische dienstverlening, met een goede vacaturepagina.',
+    subtitel: 'Hard werken, weinig poespas. Zo mag de website ook zijn.',
+    lead: 'Lunteren is een Veluws dorp in de gemeente Ede met veel familiebedrijven. Je vindt er aannemers, installateurs, loonwerkers en bedrijven in de agrarische sector. Ze hebben genoeg te doen en willen een website die duidelijk is en weinig onderhoud vraagt.',
+    lokaal: [
+      'Veel bedrijven in Lunteren bestaan al generaties. Het werk komt via vaste klanten en via het netwerk. De website is dan vaak jaren geleden gemaakt en sindsdien niet meer aangeraakt. Op een telefoon werkt hij slecht en de foto\'s laten oud werk zien. Dat valt op bij een nieuwe klant, maar ook bij een jonge vakman die overweegt bij je te komen werken.',
+      'Personeel vinden is voor veel Lunterse bedrijven een groter probleem dan klanten vinden. Daarom besteden we aandacht aan een goede werken-bij-pagina. Laat zien hoe een werkdag eruitziet, wie je collega\'s worden en hoe iemand zonder gedoe kan reageren. Dat werkt beter dan een losse vacaturetekst. En omdat Lunteren tussen Ede, Barneveld en Scherpenzeel ligt, werken bedrijven hier vaak in de hele Gelderse Vallei. Die plaatsen zetten we ook op de site, zodat je daar gevonden wordt door klanten en vakmensen.',
+    ],
+    gebieden: ['Lunteren', 'De Valk', 'Wekerom', 'Ede', 'Barneveld', 'Scherpenzeel'],
+    afstand: 'Ongeveer veertig minuten rijden vanaf Baarn.',
+    buurt: ['ede', 'barneveld', 'scherpenzeel', 'voorthuizen'],
+    faq: [
+      { q: 'Kunnen jullie ook een vacaturepagina maken?', a: 'Ja. We maken een werken-bij-pagina met vacatures die je zelf toevoegt en weer weghaalt. Een sollicitant kan reageren met een kort formulier of direct via WhatsApp.' },
+      { q: 'Mijn site is oud maar werkt nog. Waarom zou ik vernieuwen?', a: 'Kijk eens op je telefoon. Als tekst klein is, knoppen lastig te raken zijn of de site traag laadt, haken bezoekers af. Ook Google kijkt naar hoe een site op mobiel werkt.' },
+      { q: 'Hebben jullie al klanten in Lunteren?', a: 'Nog niet. Onze dichtstbijzijnde klant is Azro Finance in Ede. Verder werken we voor bedrijven in Amersfoort en Soest.' },
+      { q: 'Wat kost het?', a: 'Dat hangt af van wat je wilt. Na een gratis kennismaking van een half uur krijg je binnen drie werkdagen een vaste prijs, zwart op wit.' },
+      { q: 'Moet ik er daarna veel tijd in steken?', a: 'Nee. We regelen hosting, updates en back-ups. Wil je zelf een project of vacature toevoegen, dan kan dat in een paar minuten.' },
+    ],
+  },
+  {
+    slug: 'voorthuizen',
+    naam: 'Voorthuizen',
+    metaTitle: 'Website laten maken in Voorthuizen | Recreatie en MKB | AKWS',
+    metaDescription:
+      'Website laten maken in Voorthuizen? Websites voor campings, vakantieparken, horeca en ondernemers aan de rand van de Veluwe. Snel, vindbaar en zelf te beheren.',
+    subtitel: 'Waar de Veluwe begint en de gasten binnenkomen.',
+    lead: 'Voorthuizen hoort bij de gemeente Barneveld en ligt aan de rand van de Veluwe. Het dorp leeft voor een flink deel van toerisme, met campings, vakantieparken en horeca. Daarnaast zitten er bedrijven in bouw, transport en handel. Voor beide soorten ondernemers bouwen we websites die werken.',
+    lokaal: [
+      'Een gast die een vakantie op de Veluwe plant, oriënteert zich bijna altijd op zijn telefoon. Hij wil foto\'s zien, weten wat er te doen is en snel kunnen boeken of een vraag stellen. Een trage of rommelige site stuurt hem door naar het park ernaast. Wij bouwen sites die snel laden, ook met veel foto\'s, en die de weg naar boeken kort houden.',
+      'Veel recreatiebedrijven werken met een los reserveringssysteem. Dat hoeft niet te verdwijnen. We bouwen de site eromheen en zorgen dat de knoppen naar het boekingssysteem op de juiste plekken staan. Zo blijf je werken met wat je kent. Voorthuizen ligt ook aan de A1, dicht bij Barneveld en Putten. Bedrijven die niet in recreatie zitten, zoals aannemers en transporteurs, werken vaak in die hele regio. Voor hen maken we pagina\'s per plaats, zodat ze gevonden worden waar het werk zit.',
+    ],
+    gebieden: ['Voorthuizen', 'Garderen', 'Barneveld', 'Kootwijkerbroek', 'Putten'],
+    afstand: 'Ongeveer een half uur rijden vanaf Baarn.',
+    buurt: ['barneveld', 'putten', 'nijkerk', 'lunteren'],
+    faq: [
+      { q: 'Kunnen jullie een site maken die aansluit op mijn reserveringssysteem?', a: 'In de meeste gevallen wel. Vaak plaatsen we een boekknop of een stukje van het systeem op de site. Of het netjes kan, bekijken we in de kennismaking aan de hand van het pakket dat je gebruikt.' },
+      { q: 'Mijn site heeft heel veel foto\'s. Wordt hij dan niet traag?', a: 'Niet als het goed gebouwd is. We verkleinen foto\'s automatisch en laden ze pas als iemand ernaartoe scrolt. Zo blijft de site op mobiel vlot.' },
+      { q: 'Hebben jullie klanten in Voorthuizen?', a: 'Nog niet. De dichtstbijzijnde klanten zitten in Amersfoort, en in Ede bouwden we de site van Azro Finance.' },
+      { q: 'Hoe zit het met de prijs?', a: 'We starten met een gratis kennismaking van 30 minuten. Binnen drie werkdagen krijg je daarna een vaste prijs op papier, met een planning.' },
+      { q: 'Kan ik zelf aanbiedingen en arrangementen aanpassen?', a: 'Ja. Met een CMS pas je zelf teksten, foto\'s en aanbiedingen aan, bijvoorbeeld voor een nieuw seizoen.' },
+    ],
+  },
+  {
+    slug: 'putten',
+    naam: 'Putten',
+    metaTitle: 'Website laten maken in Putten | Snel en lokaal vindbaar | AKWS',
+    metaDescription:
+      'Website laten maken in Putten? Snelle websites met lokale SEO voor ondernemers, vakmensen en recreatiebedrijven in Putten en omgeving. Webbureau uit Baarn.',
+    subtitel: 'Een Veluws dorp met een eigen strand en veel ondernemers.',
+    lead: 'Putten ligt tussen de bossen van de Veluwe en het water van het Nuldernauw. Er zitten veel MKB-bedrijven in bouw, techniek en handel, en aan de kust bij Nulde trekt het strand veel bezoekers. Voor die ondernemers bouwen we sites die snel zijn en in de regio gevonden worden.',
+    lokaal: [
+      'Putten is een compacte gemeente met een duidelijk centrum. Klanten komen vaak uit Putten zelf, maar ook uit Ermelo, Nijkerk en Voorthuizen. Wie daar zoekt naar een installateur, schilder of hovenier, typt zijn eigen woonplaats in. Een pagina per plaats waar je werkt, met echte tekst over je werk daar, helpt om in die zoekresultaten mee te doen. Een lijstje plaatsnamen onderaan de pagina doet dat niet.',
+      'Op bedrijventerrein Halvinkhuizen en langs de A28 zitten bedrijven die vooral zakelijk werken. Voor hen is de website een visitekaartje voor opdrachtgevers en een plek om personeel te werven. Projectfoto\'s, een korte uitleg van wat je doet en een duidelijke contactpagina zijn dan belangrijker dan mooie woorden. Strandpaviljoens en recreatiebedrijven bij Nulde hebben weer andere wensen: openingstijden die kloppen, actuele foto\'s en snel een tafel of plek kunnen reserveren.',
+    ],
+    gebieden: ['Putten-Centrum', 'Huinen', 'Halvinkhuizen', 'Nulde', 'Krachtighuizen'],
+    afstand: 'Ongeveer een half uur rijden vanaf Baarn.',
+    buurt: ['ermelo', 'nijkerk', 'voorthuizen', 'harderwijk'],
+    faq: [
+      { q: 'Werken jullie ook voor bedrijven aan de Veluwse kust?', a: 'Ja. Putten, Ermelo en Harderwijk liggen een half uur tot drie kwartier van Baarn. Voor een gesprek komen we gewoon langs.' },
+      { q: 'Ik word wel gevonden in Putten, maar niet in Ermelo. Hoe kan dat?', a: 'Waarschijnlijk zegt je site weinig over Ermelo. Google toont je daar pas als duidelijk is dat je er werkt. Een eigen pagina met echte tekst en goede werkgebieden in je bedrijfsprofiel helpen daarbij.' },
+      { q: 'Hebben jullie al klanten in Putten?', a: 'In Putten zelf nog niet. De dichtstbijzijnde klanten zitten in Amersfoort.' },
+      { q: 'Wat gaat een website mij kosten?', a: 'Eerst hebben we een gratis kennismaking van 30 minuten. Daarna krijg je binnen drie werkdagen een vaste prijs op papier. Geen uurtje-factuurtje achteraf.' },
+      { q: 'Hoe snel kan ik live?', a: 'Een gewone bedrijfssite staat in drie tot vier weken online. Heb je teksten en foto\'s al klaar, dan gaat het vaak sneller.' },
+    ],
+  },
+  {
+    slug: 'ermelo',
+    naam: 'Ermelo',
+    metaTitle: 'Website laten maken in Ermelo | Voor zorg, toerisme en MKB | AKWS',
+    metaDescription:
+      'Website laten maken in Ermelo? Duidelijke websites voor zorgaanbieders, toerisme en MKB in Ermelo, Horst en Speuld. Snel, vindbaar en zelf aan te passen.',
+    subtitel: 'Tussen heide, bos en het Veluwemeer.',
+    lead: 'Ermelo ligt aan de westkant van de Veluwe, met de heide aan de ene kant en het Veluwemeer aan de andere. Toerisme is er belangrijk, met campings en vakantieparken. Ook de zorg is een grote werkgever. Daarnaast zitten er veel winkels en kleine bedrijven in het dorp.',
+    lokaal: [
+      'Zorgorganisaties in en rond Ermelo hebben vaak drie soorten bezoekers op de site. Cliënten en familie zoeken uitleg, verwijzers willen weten hoe aanmelden werkt en nieuwe medewerkers kijken naar vacatures. Voor zorgaanbieder AVISI uit Amersfoort bouwden we daarom aparte ingangen per groep. Zo vindt elke bezoeker snel wat voor hem bedoeld is. Die aanpak werkt ook voor zorgbedrijven in Ermelo.',
+      'Voor recreatiebedrijven bij Horst en in de bossen rond Speuld telt vooral de eerste indruk. Grote, snelle foto\'s, een duidelijke uitleg van wat er te doen is en een korte weg naar boeken. Toeristen kijken op hun telefoon, vaak al onderweg. Winkeliers en vakmensen in het dorp worden dan weer vooral gevonden via Google Maps. Voor hen maken een goed ingevuld bedrijfsprofiel en een site die daarbij aansluit het verschil.',
+    ],
+    gebieden: ['Ermelo-Centrum', 'Horst', 'Speuld', 'Drie', 'Ermelo-West', 'Telgt'],
+    afstand: 'Ongeveer veertig minuten rijden vanaf Baarn.',
+    buurt: ['harderwijk', 'putten', 'nijkerk', 'voorthuizen'],
+    faq: [
+      { q: 'Hebben jullie ervaring met websites voor de zorg?', a: 'Ja. Voor AVISI, een zorgaanbieder uit Amersfoort, bouwden we de eerste eigen website, met aparte ingangen voor cliënten, verwijzers en nieuwe collega\'s. Die case staat op deze site.' },
+      { q: 'Hebben jullie al klanten in Ermelo?', a: 'In Ermelo zelf nog niet. Onze dichtstbijzijnde klanten zitten in Amersfoort.' },
+      { q: 'Kunnen jullie ook een site voor een camping of vakantiepark maken?', a: 'Ja. We bouwen een snelle site met veel ruimte voor foto\'s en koppelen de boekknop aan het reserveringssysteem dat je al gebruikt, als dat systeem dat toelaat.' },
+      { q: 'Hoe komt de prijs tot stand?', a: 'In een gratis kennismaking van 30 minuten horen we wat je nodig hebt. Binnen drie werkdagen heb je daarna een vaste prijs op papier.' },
+      { q: 'Wie onderhoudt de site na de livegang?', a: 'Dat kunnen wij doen. Hosting, updates, back-ups en kleine aanpassingen regelen we. Teksten en vacatures pas je zelf aan in het CMS.' },
+    ],
+  },
+  {
+    slug: 'harderwijk',
+    naam: 'Harderwijk',
+    metaTitle: 'Website laten maken in Harderwijk | Hanzestad aan het water | AKWS',
+    metaDescription:
+      'Website laten maken in Harderwijk of Hierden? Snelle websites met lokale SEO voor winkels, horeca, vakmensen en bedrijven op Lorentz. Vaste prijs vooraf.',
+    subtitel: 'Een oude Hanzestad met een drukke boulevard en grote bedrijventerreinen.',
+    lead: 'Harderwijk combineert een historische binnenstad met een boulevard aan het Veluwemeer en grote bedrijventerreinen langs de A28. Er komen veel bezoekers, onder andere voor het Dolfinarium. Tegelijk zit er veel bedrijvigheid in logistiek, bouw en zakelijke dienstverlening. Voor al die ondernemers bouwen we sites die werken.',
+    lokaal: [
+      'In de binnenstad en op de boulevard draait het om bezoekers die vandaag of morgen iets willen. Ze zoeken op hun telefoon naar een restaurant, een winkel of een activiteit in de buurt. Een site die snel laadt, je openingstijden en ligging duidelijk toont en goed samenwerkt met Google Maps, trekt die mensen naar binnen. Een menukaart of aanbod dat op mobiel goed leesbaar is, helpt daar flink bij.',
+      'Op terreinen als Lorentz zitten veel bedrijven die voor andere bedrijven werken. Hun klanten zoeken anders. Die willen zien welke projecten je hebt gedaan, met welke merken je werkt en of je de opdracht aankunt. Daar passen een projectenpagina, een heldere dienstenpagina en een sterke werken-bij-pagina bij. Harderwijk heeft daarnaast veel woonwijken, zoals Drielanden en Stadsweiden. Dat betekent werk voor installateurs, schilders en hoveniers, en zoekopdrachten met de wijk of met Hierden erbij.',
+    ],
+    gebieden: ['Binnenstad', 'Boulevard', 'Stadsweiden', 'Drielanden', 'Hierden', 'Lorentz'],
+    afstand: 'Ongeveer veertig minuten rijden vanaf Baarn.',
+    buurt: ['ermelo', 'putten', 'zeewolde', 'nijkerk'],
+    faq: [
+      { q: 'Ik heb een zaak in de binnenstad. Wat heb ik nodig?', a: 'Meestal een compacte site met je aanbod, openingstijden, ligging en een duidelijke knop om te bellen of te reserveren. Daarnaast is een bijgewerkt Google Bedrijfsprofiel belangrijk, want daar kijken bezoekers als eerste.' },
+      { q: 'Maken jullie ook websites voor bedrijven die zakelijk werken?', a: 'Ja. Voor zakelijke bedrijven bouwen we een site met projecten, diensten en vacatures. Die beheer je zelf, zodat nieuwe projecten er snel op staan.' },
+      { q: 'Hebben jullie al klanten in Harderwijk?', a: 'Klanten in Harderwijk hebben we nog niet. De dichtstbijzijnde klanten zitten in Amersfoort.' },
+      { q: 'Wat kost een website?', a: 'Elk bedrijf is anders. Na een gratis kennismaking van 30 minuten krijg je binnen drie werkdagen een vaste prijs op papier. Wat daarin staat, is wat je betaalt.' },
+      { q: 'Kan ik ook in Hierden en Ermelo gevonden worden?', a: 'Ja, als je daar werkt en de site dat goed laat zien. We maken pagina\'s per plaats met eigen tekst en stellen je werkgebied goed in bij Google.' },
+    ],
+  },
+];
+
+/** Eigen alinea per plaats voor de pagina "Software laten maken in <plaats>". */
+export const SOFTWARE_4: Record<string, string> = {
+  ede: 'Ede heeft veel bedrijven in voeding, techniek en bouw, vaak met mensen die op locatie werken en een kantoor dat alles moet bijhouden. Daar zien we uren op papier, planningen in Excel en voorraad die niemand precies kent. Wij bouwen een app waarin monteurs hun uren en werkbonnen op de telefoon invullen, en die direct koppelt met je boekhouding. We beginnen met een klikbaar prototype en bouwen daarna in fases, zodat je snel iets in handen hebt.',
+  wageningen: 'In Wageningen zitten veel kleine kennisbedrijven, adviesbureaus en startups. Zij hebben vaak geen behoefte aan een groot pakket, wel aan een slimme tool die precies hun proces volgt. Denk aan een klantportaal waar opdrachtgevers rapporten en resultaten inzien, een dashboard dat meetgegevens overzichtelijk toont of een koppeling tussen twee systemen die nu los van elkaar draaien. We bouwen het in kleine stappen, met een prototype als eerste stap, zodat je meteen kunt testen of het werkt.',
+  bennekom: 'De bedrijven in Bennekom zijn meestal klein: een paar mensen, een winkel of een team vakmensen dat in de regio werkt. Voor hen is een groot ERP-pakket te veel. Vaak volstaat een eenvoudige app voor planning en uren, of een overzicht van openstaande klussen dat iedereen op zijn telefoon ziet. Wij bouwen precies dat, niet meer. Eerst laten we een klikbaar ontwerp zien, daarna bouwen we de eerste module en breiden we alleen uit als het nodig is.',
+  lunteren: 'Veel familiebedrijven in Lunteren werken in bouw, installatie en agrarische dienstverlening. De administratie loopt vaak via één persoon die alles weet, met werkbonnen op papier en uren die aan het eind van de week worden overgetypt. Software die werkbonnen digitaal maakt, met foto\'s en een handtekening van de klant, en die uren meteen klaarzet voor de facturatie, scheelt dan veel avonduren. We bouwen dat in fases, te beginnen met wat het meeste tijd kost.',
+  voorthuizen: 'In Voorthuizen draait veel om recreatie en horeca, naast bouw en transport. Recreatiebedrijven hebben vaak losse lijstjes voor schoonmaak, onderhoud en storingen per accommodatie. Een eenvoudige app waarin medewerkers taken afvinken en meldingen met een foto doorgeven, geeft rust. Voor transport en bouw bouwen we planning en urenregistratie die op de telefoon werkt. Elke oplossing begint met een klikbaar prototype, zodat je eerst ziet of het past bij hoe jullie werken.',
+  putten: 'Bedrijven in Putten werken vaak in de hele regio tussen Harderwijk, Nijkerk en Barneveld. Monteurs en vakmensen rijden van klus naar klus, terwijl kantoor wil weten hoe ver een project is. Wij bouwen software die dat overzicht geeft: een planning die iedereen ziet, uren per project en materiaal dat met een QR-code wordt afgeboekt. Waar het kan, koppelen we met je boekhoudpakket. We bouwen in fases, zodat je na de eerste module al profijt hebt.',
+  ermelo: 'In Ermelo zijn zorg en toerisme grote sectoren. Zorgorganisaties zoeken vaak een manier om roosters, uren en meldingen overzichtelijk te houden zonder een zwaar systeem. Recreatiebedrijven willen onderhoud en schoonmaak per huisje kunnen plannen en volgen. Wij bouwen kleine, duidelijke web-apps die op telefoon en pc werken, met een login per medewerker. Eerst maken we een klikbaar prototype, daarna bouwen we de eerste fase en breiden we stap voor stap uit.',
+  harderwijk: 'Op de bedrijventerreinen van Harderwijk zitten veel bedrijven in logistiek, groothandel en techniek. Daar loopt de voorraad vaak niet gelijk met wat er echt in het magazijn ligt, en worden orders overgetypt tussen systemen. Wij bouwen koppelingen tussen je webshop, ERP en boekhouding, en voorraadbeheer met barcodescanners op de telefoon. Een dashboard laat live zien wat er binnenkomt en uitgaat. We werken in fases, te beginnen met een prototype dat je zelf kunt uitproberen.',
+};

@@ -5,7 +5,7 @@ import { SiteNav } from '@/components/SiteNav';
 import { SiteFooter } from '@/components/SiteFooter';
 import { Cta } from '@/components/Cta';
 import { BRANCHES, CASES } from '@/lib/data';
-import { STEDEN, stadBySlug, stadHref } from '@/lib/steden';
+import { STEDEN, STEDEN_BASIS, stadBySlug, stadHref } from '@/lib/steden';
 import { buildMetadata, breadcrumbSchema, serviceSchema, faqSchema } from '@/lib/seo';
 
 type Params = { stad: string };
@@ -202,7 +202,7 @@ export default async function StadPage({ params }: { params: Promise<Params> }) 
           </div>
           <div className="branch-list">
             {BRANCHES.map((b) => (
-              <Link href={`/website-laten-maken/${s.slug}/${b.slug}`} className="branch" key={b.slug}>
+              <Link href={STEDEN_BASIS.some((x) => x.slug === s.slug) ? `/website-laten-maken/${s.slug}/${b.slug}` : `/voor-wie/${b.slug}`} className="branch" key={b.slug}>
                 <div>
                   <div className="naam">{b.naam} in {s.naam}</div>
                   <div className="sub">{b.sub}</div>
