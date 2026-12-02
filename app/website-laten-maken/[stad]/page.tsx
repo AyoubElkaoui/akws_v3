@@ -6,6 +6,7 @@ import { SiteFooter } from '@/components/SiteFooter';
 import { Cta } from '@/components/Cta';
 import { BRANCHES, CASES } from '@/lib/data';
 import { STEDEN, STEDEN_BASIS, stadBySlug, stadHref } from '@/lib/steden';
+import { STAD_VERDIEPING } from '@/lib/stad-verdieping';
 import { buildMetadata, breadcrumbSchema, serviceSchema, faqSchema } from '@/lib/seo';
 
 type Params = { stad: string };
@@ -51,6 +52,8 @@ export default async function StadPage({ params }: { params: Promise<Params> }) 
   const s = stadBySlug(stad);
   if (!s) notFound();
 
+  const diep = STAD_VERDIEPING[s.slug];
+  const faq = [...s.faq, ...(diep?.faq ?? [])];
   const lokaleCase = s.caseSlug ? CASES.find((c) => c.slug === s.caseSlug) : undefined;
   const buren = s.buurt.map(stadBySlug).filter((x): x is NonNullable<typeof x> => Boolean(x));
 
@@ -77,7 +80,7 @@ export default async function StadPage({ params }: { params: Promise<Params> }) 
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(s.faq)) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faq)) }}
       />
 
       {/* Hero */}
@@ -184,6 +187,24 @@ export default async function StadPage({ params }: { params: Promise<Params> }) 
         </div>
       </section>
 
+      {diep && diep.blokken.length > 0 && (
+        <section className="section" style={{ paddingTop: 0 }}>
+          <div className="wrap">
+            <div className="section-head" style={{ marginBottom: 32 }}>
+              <h2>Website laten maken in {s.naam}.<em>waar je op moet letten.</em></h2>
+            </div>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 420px), 1fr))', gap: 16 }}>
+              {diep.blokken.map((b) => (
+                <div key={b.titel} style={{ background: '#fff', borderRadius: 16, padding: '28px 28px', border: '1px solid var(--rule)' }}>
+                  <h3 style={{ fontFamily: 'var(--cond)', fontWeight: 800, fontSize: 22, margin: '0 0 10px', color: 'var(--ink)' }}>{b.titel}</h3>
+                  {b.alineas.map((t) => <p key={t} style={{ fontSize: 16, lineHeight: 1.6, color: 'var(--ink-soft)', margin: '0 0 12px' }}>{t}</p>)}
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Branches */}
       <section className="section diensten">
         <div className="wrap">
@@ -227,7 +248,7 @@ export default async function StadPage({ params }: { params: Promise<Params> }) 
             </h2>
           </div>
           <div style={{ display: 'grid', gap: 14, maxWidth: 920 }}>
-            {s.faq.map((f) => (
+            {faq.map((f) => (
               <details
                 key={f.q}
                 style={{ background: '#fff', borderRadius: 14, border: '1px solid var(--rule)', overflow: 'hidden' }}
