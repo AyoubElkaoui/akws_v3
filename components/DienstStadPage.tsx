@@ -6,6 +6,7 @@ import { Cta } from '@/components/Cta';
 import { CASES } from '@/lib/data';
 import { stadBySlug, stadHref } from '@/lib/steden';
 import { DIENST_LOCATIES, dienstSteden, dienstTekst, type DienstLocatie, heeftEigenTekst } from '@/lib/dienst-steden';
+import { SEO_VERDIEPING } from '@/lib/seo-verdieping';
 import { buildMetadata, breadcrumbSchema, serviceSchema, faqSchema } from '@/lib/seo';
 
 export function dienstStadMetadata(d: DienstLocatie, slug: string): Metadata {
@@ -28,7 +29,8 @@ export function DienstStadPage({ dienst: d, slug }: { dienst: DienstLocatie; slu
   const tekst = dienstTekst(d, s);
 
   const cases = CASES.filter((c) => d.caseMeta.includes(c.meta)).slice(0, 3);
-  const faq = d.faq(s.naam);
+  const diep = d.key === 'lokale-seo' ? SEO_VERDIEPING[s.slug] : undefined;
+  const faq = [...d.faq(s.naam), ...(diep?.faq ?? [])];
   const andere = [...s.buurt, ...dienstSteden(d)].filter((x, i, arr) => x !== slug && arr.indexOf(x) === i).slice(0, 8).map(stadBySlug).filter((x): x is NonNullable<typeof x> => Boolean(x));
   const andereDiensten = DIENST_LOCATIES.filter((x) => x.key !== d.key);
 
@@ -102,6 +104,24 @@ export function DienstStadPage({ dienst: d, slug }: { dienst: DienstLocatie; slu
           <p style={{ ...label, marginTop: 16 }}>{s.afstand}</p>
         </div>
       </section>
+
+      {diep && diep.blokken.length > 0 && (
+        <section className="section" style={{ paddingTop: 0 }}>
+          <div className="wrap">
+            <div className="section-head" style={{ marginBottom: 32 }}>
+              <h2>{d.h1(s.naam)}.<em>zo pakken we het aan.</em></h2>
+            </div>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 420px), 1fr))', gap: 16 }}>
+              {diep.blokken.map((b) => (
+                <div key={b.titel} style={kaart}>
+                  <h3 style={{ fontFamily: 'var(--cond)', fontWeight: 800, fontSize: 22, margin: '0 0 10px', color: 'var(--ink)' }}>{b.titel}</h3>
+                  {b.alineas.map((t) => <p key={t} style={{ fontSize: 16, lineHeight: 1.6, color: 'var(--ink-soft)', margin: '0 0 12px' }}>{t}</p>)}
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {cases.length > 0 && (
         <section className="section over">

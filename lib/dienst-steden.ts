@@ -4,6 +4,7 @@
 
 import { STEDEN, type Stad } from '@/lib/steden';
 import { SOFTWARE_EXTRA } from '@/lib/steden-extra';
+import { SEO_EXTRA } from './steden-extra/seo';
 
 export type DienstKey = 'maatwerk-software' | 'lokale-seo';
 
@@ -93,6 +94,7 @@ export const LOKALE_SEO: DienstLocatie = {
   metaDescription: (s) =>
     `Beter gevonden worden in Google in ${s}? Lokale SEO, Google Bedrijfsprofiel en Google Ads voor vakmensen en MKB. Vaste prijs vooraf en meting van wat het oplevert.`,
   lokaal: {
+    ...SEO_EXTRA,
     baarn:
       'In Baarn is de concurrentie in Google te overzien. Voor veel zoekopdrachten, zoals een beroep met Baarn erachter, staan er maar een paar bedrijven met een goede site en een compleet bedrijfsprofiel. Met een pagina per dienst, nette structured data en een handvol echte reviews kom je hier relatief snel in beeld. En omdat we zelf in Baarn zitten, kennen we ook de kernen eromheen, zoals Lage Vuursche en Eemnes.',
     soest:

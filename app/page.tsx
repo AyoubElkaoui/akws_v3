@@ -101,6 +101,7 @@ export default function HomePage() {
               <span className="dot" /> Websites &amp; software voor het MKB · Midden-Nederland
             </span>
             <h1>
+              <small style={{ display: 'block', fontSize: '0.36em', lineHeight: 1.2, letterSpacing: '0', color: 'var(--p1)', marginBottom: '0.5em' }}>Website laten maken in Baarn en omgeving</small>
               Een website die de telefoon laat <span>rinkelen</span>.
             </h1>
             <p className="v4-hero-sub">
