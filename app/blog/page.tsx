@@ -55,8 +55,11 @@ export default function BlogPage() {
                 <div
                   className="img"
                   style={{
-                    backgroundImage: `repeating-linear-gradient(135deg, rgba(0,0,0,.05) 0, rgba(0,0,0,.05) 1px, transparent 1px, transparent 14px), ${featured.gradient}`,
-                    minHeight: 480,
+                    backgroundImage: featured.cover
+                      ? `linear-gradient(180deg, rgba(0,0,0,.25) 0%, rgba(0,0,0,.1) 40%, rgba(0,0,0,.55) 100%), url(${featured.cover})`
+                      : featured.gradient,
+                    backgroundSize: 'cover',
+                    backgroundPosition: 'center',
                     position: 'relative',
                   }}
                 >
@@ -72,32 +75,9 @@ export default function BlogPage() {
                         color: 'rgba(255,255,255,.6)',
                         letterSpacing: '.1em',
                         textTransform: 'uppercase',
-                        marginBottom: 14,
                       }}
                     >
                       ↳ leestijd · {featured.readMin} min
-                    </div>
-                    <div
-                      style={{
-                        fontFamily: 'var(--cond)',
-                        fontSize: 50,
-                        lineHeight: 0.9,
-                        fontWeight: 800,
-                        color: '#fff',
-                        letterSpacing: '-.02em',
-                      }}
-                    >
-                      10
-                      <br />
-                      <span
-                        style={{
-                          fontSize: '.3em',
-                          letterSpacing: '.06em',
-                          fontWeight: 500,
-                        }}
-                      >
-                        seconden
-                      </span>
                     </div>
                   </div>
                 </div>

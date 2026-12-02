@@ -588,6 +588,8 @@ footer .bottom{padding-top:24px;border-top:1px solid rgba(255,255,255,.08);displ
   /* blog */
   .blog-feature .card{grid-template-columns:1fr!important;display:flex;flex-direction:column}
   .blog-feature .img{min-height:220px}
+  .article-cover-img{height:230px;border-radius:14px}
+  .article-cover{margin-bottom:32px}
   .blog-feature .body{padding:24px 20px}
   .posts{grid-template-columns:1fr}
   .newsletter{grid-template-columns:1fr;gap:24px;padding:28px 20px}
