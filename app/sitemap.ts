@@ -4,9 +4,20 @@ import { STEDEN } from '@/lib/steden';
 import { DIENST_LOCATIES, dienstSteden, heeftEigenTekst } from '@/lib/dienst-steden';
 import { isoDatum } from '@/lib/seo';
 import { SOFTWARE_SOORTEN, SOFTWARE_VAKKEN } from '@/lib/software';
+import DATUMS from '@/lib/sitemap-datums.json';
 
 const BASE = 'https://akwebsolutions.nl';
 const now = new Date();
+
+// lastmod = de dag waarop de inhoud van de pagina echt is gewijzigd (lib/sitemap-datums.json).
+// Niet de builddatum: als elke pagina bij elke deploy 'vandaag' meldt, negeert Google de datum
+// en ziet het niet welke pagina's nieuw of vernieuwd zijn.
+// Pagina inhoudelijk gewijzigd of nieuw? Zet de datum in lib/sitemap-datums.json. Blog gebruikt de eigen artikeldatum.
+const datums = DATUMS as Record<string, string>;
+const metDatum = (r: MetadataRoute.Sitemap[number]) => {
+  const d = datums[new URL(r.url).pathname];
+  return d ? { ...r, lastModified: new Date(`${d}T12:00:00Z`) } : r;
+};
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
@@ -69,5 +80,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...staticRoutes, ...stadRoutes, ...dienstStadRoutes, ...brancheRoutes, ...softwareRoutes, ...caseRoutes, ...blogRoutes];
+  return [...[...staticRoutes, ...stadRoutes, ...dienstStadRoutes, ...brancheRoutes, ...softwareRoutes, ...caseRoutes].map(metDatum), ...blogRoutes];
 }
