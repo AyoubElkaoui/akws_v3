@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { SiteNav } from '@/components/SiteNav';
 import { SiteFooter } from '@/components/SiteFooter';
 import { Cta } from '@/components/Cta';
@@ -55,6 +56,10 @@ export default function WebsitesPage() {
               afspraak wil maken, een offerte wil of gewoon snel wil bellen, heeft geen geduld voor
               trage sites of onduidelijke navigatie. Onze sites zijn gebouwd om die stap zo kort
               mogelijk te maken, op mobiel en op de computer.
+            </p>
+            <p style={{ fontSize: 17, lineHeight: 1.65, color: 'var(--ink-soft)', marginBottom: 32 }}>
+              Wil je online verkopen? Lees dan verder over een{' '}
+              <Link href="/webshop-laten-maken">webshop laten maken</Link>, met betalen via iDEAL, voorraad en verzending.
             </p>
           </div>
 

@@ -8,9 +8,9 @@ import { buildMetadata, faqSchema } from "@/lib/seo";
 import { stadBySlug } from "@/lib/steden";
 
 export const metadata = buildMetadata({
-  title: "Website laten maken in Baarn | Websites & software voor het MKB | AKWS",
+  title: "Website laten maken in Baarn | Software laten maken op maat | AKWS",
   description:
-    "Website of webshop laten maken in Baarn? Webbureau uit Baarn voor het MKB in Midden-Nederland: websites, hosting, online marketing en software op maat. Vaste prijs vooraf.",
+    "Website, webshop of software laten maken? Webbureau uit Baarn voor het MKB: websites die aanvragen opleveren en software op maat die handwerk wegneemt. Eerst een voorbeeld, dan een vaste prijs.",
   path: "/",
 });
 
@@ -436,6 +436,7 @@ export default function HomePage() {
               <Link href="/website-laten-maken/soest">Soest</Link>,{" "}
               <Link href="/website-laten-maken/hilversum">Hilversum</Link> en{" "}
               <Link href="/website-laten-maken/amersfoort">Amersfoort</Link>. Of bekijk{" "}
+              <Link href="/webshop-laten-maken">webshop laten maken</Link>,{" "}
               <Link href="/lokale-seo/baarn">SEO in Baarn</Link> en{" "}
               <Link href="/maatwerk-software/baarn">software laten maken in Baarn</Link>.
             </p>

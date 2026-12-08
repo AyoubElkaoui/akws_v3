@@ -158,6 +158,10 @@ export default async function StadPage({ params }: { params: Promise<Params> }) 
           <p style={{ marginTop: 20, fontFamily: 'var(--mono)', fontSize: 12, letterSpacing: '.06em', textTransform: 'uppercase', color: 'var(--mute)' }}>
             {s.afstand}
           </p>
+          <p style={{ marginTop: 24, fontSize: 17, lineHeight: 1.65, color: 'var(--ink-soft)', maxWidth: 820 }}>
+            Wil je in {s.naam} ook online verkopen? Wij bouwen ook webshops, met betalen via iDEAL, voorraad en verzending.{' '}
+            <Link href="/webshop-laten-maken">Lees meer over een webshop laten maken</Link>.
+          </p>
 
           {lokaleCase && (
             <Link

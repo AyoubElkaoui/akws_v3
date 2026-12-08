@@ -26,6 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/website-laten-maken`,           lastModified: now, changeFrequency: 'monthly', priority: 0.9 },
     { url: `${BASE}/diensten`,                      lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE}/diensten/websites`,             lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${BASE}/webshop-laten-maken`,           lastModified: now, changeFrequency: 'monthly', priority: 0.9 },
     { url: `${BASE}/diensten/seo-en-google-ads`,    lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE}/diensten/maatwerk-software`,    lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE}/diensten/onderhoud`,            lastModified: now, changeFrequency: 'monthly', priority: 0.7 },

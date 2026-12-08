@@ -30,6 +30,7 @@ export function SiteFooter() {
             <div className="col-t">Diensten</div>
             <div className="col-l">
               <Link href="/diensten/websites">Websites</Link>
+              <Link href="/webshop-laten-maken">Webshop laten maken</Link>
               <Link href="/diensten/onderhoud">Hosting & onderhoud</Link>
               <Link href="/diensten/seo-en-google-ads">Online marketing</Link>
               <Link href="/diensten/maatwerk-software">Software op maat</Link>

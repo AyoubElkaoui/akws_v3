@@ -40,9 +40,9 @@ export const MAATWERK_SOFTWARE: DienstLocatie = {
   chip: 'Maatwerk software',
   h1: (s) => `Software laten maken in ${s}`,
   subtitel: () => 'Software die past bij hoe jouw bedrijf werkt.',
-  metaTitle: (s) => `Software laten maken in ${s} | Maatwerk, vaste prijs per fase | AKWS`,
+  metaTitle: (s) => `Software of app laten maken in ${s} | Maatwerk software | AKWS`,
   metaDescription: (s) =>
-    `Maatwerk software laten maken in ${s}? Urenregistratie, voorraad, dashboards en koppelingen met je ERP of boekhouding. Eerst een klikbaar prototype, daarna een vaste prijs per fase.`,
+    `Software, app of webapplicatie laten maken in ${s}? Urenregistratie, voorraad, dashboards en koppelingen met je ERP of boekhouding. Eerst een klikbaar prototype, daarna een vaste prijs per fase.`,
   lokaal: {
     ...SOFTWARE_EXTRA,
     baarn:
@@ -65,6 +65,7 @@ export const MAATWERK_SOFTWARE: DienstLocatie = {
     { titel: 'Voorraad & werkbonnen', tekst: 'Materiaal scannen met een barcode of QR-code, werkbonnen met foto\'s en handtekening, minimumvoorraad met een seintje als iets bijna op is.' },
     { titel: 'Dashboards', tekst: 'Omzet, marge en openstaande facturen live uit je bestaande database, met doorklikken tot op factuurregel.' },
     { titel: 'Koppelingen', tekst: 'Met boekhoud- en ERP-pakketten zoals Exact, Snelstart, Moneybird of Syntess, zodat niemand meer hoeft over te typen.' },
+    { titel: 'Apps en webapplicaties', tekst: 'Een app bouwen voor je team of je klanten: als web-app op het beginscherm van de telefoon, ook offline te gebruiken en zonder App Store. Updates gaan voor iedereen tegelijk.' },
   ],
   stappen: [
     { titel: 'Klikbaar prototype', tekst: 'Alle schermen om te proberen, voordat er gebouwd wordt.' },
