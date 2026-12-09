@@ -194,7 +194,7 @@ export const STEDEN: Stad[] = [
   {
     slug: 'eemnes',
     naam: 'Eemnes',
-    metaTitle: 'Website laten maken in Eemnes | Webbureau uit buurdorp Baarn | AKWS',
+    metaTitle: 'Website of webshop laten maken in Eemnes | Webbureau uit Baarn | AKWS',
     metaDescription:
       'Website laten maken in Eemnes? Webbureau uit Baarn, vijf minuten verderop. Snelle website, lokale SEO en Google Bedrijfsprofiel voor vakmensen en MKB. Vaste prijs vooraf.',
     subtitel: 'Vijf minuten van Baarn, dus gewoon even langs.',
@@ -284,7 +284,7 @@ export const STEDEN: Stad[] = [
   {
     slug: 'huizen',
     naam: 'Huizen',
-    metaTitle: 'Website laten maken in Huizen | Voor vakmensen in het Gooi | AKWS',
+    metaTitle: 'Website of webshop laten maken in Huizen | Webbureau in het Gooi | AKWS',
     metaDescription:
       'Website laten maken in Huizen? Snelle website, lokale SEO en Google Bedrijfsprofiel voor vakmensen en MKB in Huizen, Blaricum en Laren. Vaste prijs vooraf.',
     subtitel: 'Lokaal vindbaar in het noorden van het Gooi.',

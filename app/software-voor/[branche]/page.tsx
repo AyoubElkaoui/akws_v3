@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { SoftwarePagina } from '@/components/SoftwarePagina';
 import { SOFTWARE_VAKKEN, soortBySlug } from '@/lib/software';
 import { BRANCHES } from '@/lib/data';
+import { SOFTWARE_VAK_VERDIEPING } from '@/lib/software-vak-verdieping';
 import { buildMetadata } from '@/lib/seo';
 
 export const dynamicParams = false;
@@ -34,6 +35,7 @@ export default async function Page({ params }: { params: Promise<{ branche: stri
   const naam = BRANCHES.find((b) => b.slug === slug)?.naam ?? v.meervoud;
   const soorten = v.soorten.map(soortBySlug).filter((s): s is NonNullable<typeof s> => Boolean(s));
   const h = titel(v.meervoud);
+  const diep = SOFTWARE_VAK_VERDIEPING[slug];
 
   return (
     <SoftwarePagina
@@ -54,7 +56,9 @@ export default async function Page({ params }: { params: Promise<{ branche: stri
         { titel: 'Kleine tool of koppeling', tekst: 'Een export omzetten of twee pakketten koppelen.' },
         { titel: 'Eerste werkende fase', tekst: 'Eén module met login en database, in 4 tot 8 weken live. Vaste prijs vooraf.' },
       ]}
+      verdieping={diep?.blokken}
       faq={[
+        ...(diep?.faq ?? []),
         { q: `Wat kost software voor ${v.meervoud}?`, a: 'Elk bedrijf werkt anders, dus we noemen geen bedrag uit de lucht. Na een gratis kennismaking van 30 minuten en een korte procesanalyse krijg je een vaste prijs per fase op papier. Vaak is één module of koppeling naast je huidige software al genoeg.' },
         { q: 'Is een bestaand pakket niet goedkoper?', a: 'Soms wel, en dan zeggen we dat. Maatwerk loont als je elke week handwerk hebt omdat een pakket niet past of niet koppelt. Vaak is één module of koppeling naast je huidige software genoeg.' },
         { q: 'Werkt het met mijn huidige administratie?', a: 'Meestal wel. We koppelen met Syntess Atrium, Exact, Moneybird, Snelstart en alles met een API. In de intake checken we wat jouw pakket toelaat.' },

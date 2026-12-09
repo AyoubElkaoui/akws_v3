@@ -18,9 +18,9 @@ const FAQ_WEBSHOP = [
 ];
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Webshop laten maken | Snel, vindbaar en makkelijk te beheren | AKWS',
+  title: 'Webshop laten maken in Baarn en omgeving | Snel en vindbaar | AKWS',
   description:
-    'Webshop laten maken door een webbureau uit Baarn. Betalen met iDEAL, voorraad en verzending geregeld, en een beheer dat je zelf bijhoudt. Standaard of maatwerk, met een vaste prijs vooraf.',
+    'Webshop laten maken in Baarn, Eemnes, Soest of het Gooi? Wij bouwen hem vanuit Baarn. Betalen met iDEAL, voorraad en verzending geregeld, en een beheer dat je zelf bijhoudt. Standaard of maatwerk, met een vaste prijs vooraf.',
   path: '/webshop-laten-maken',
 });
 
@@ -255,6 +255,15 @@ export default function WebshopPage() {
             en de regio Utrecht. Een winkel in de Laanstraat, een groothandel op een bedrijventerrein
             in Eemnes of een speciaalzaak in Naarden-Vesting: we kijken eerst hoe je nu verkoopt en
             bouwen de webshop daaromheen. Zit je verder weg, dan werkt het net zo goed op afstand.
+          </p>
+          <p style={{ ...tekst, maxWidth: 820, marginTop: 18 }}>
+            In Baarn zelf zien we vooral twee soorten vragen. Winkeliers in het centrum die naast de
+            winkel ook online willen verkopen, met afhalen in de zaak en bezorgen in het dorp. En
+            bedrijven op bedrijventerrein Noordschil die aan andere bedrijven leveren en hun vaste
+            klanten zelf willen laten bestellen, met eigen prijzen per klant. Het eerste gesprek
+            voeren we gewoon bij jou in de winkel of op kantoor. Meer over{' '}
+            <Link href="/" style={{ color: 'var(--p1)' }}>een website laten maken in Baarn</Link>{' '}
+            lees je op onze homepage.
           </p>
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginTop: 28 }}>
             {REGIO.map((r) => (

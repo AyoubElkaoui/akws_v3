@@ -27,6 +27,8 @@ type Props = {
   /** Hoe een traject verloopt (zonder bedragen) */
   stappen: { titel: string; tekst: string }[];
   faq: { q: string; a: string }[];
+  /** Extra blokken met eigen inhoud voor dit vak */
+  verdieping?: { titel: string; alineas: string[] }[];
   ctaBody: string;
 };
 
@@ -106,6 +108,23 @@ export function SoftwarePagina(p: Props) {
           </div>
         </div>
       </section>
+
+      {p.verdieping && p.verdieping.length > 0 && (
+        <section className="section over">
+          <div className="wrap">
+            <div style={{ display: 'grid', gap: 36, maxWidth: 860 }}>
+              {p.verdieping.map((b) => (
+                <div key={b.titel}>
+                  <h2 style={{ fontFamily: 'var(--cond)', fontWeight: 800, fontSize: 'clamp(24px, 3vw, 32px)', lineHeight: 1.15, margin: '0 0 14px', color: 'var(--ink)' }}>{b.titel}</h2>
+                  {b.alineas.map((a) => (
+                    <p key={a.slice(0, 40)} style={{ fontSize: 17, lineHeight: 1.65, color: 'var(--ink-soft)', margin: '0 0 12px' }}>{a}</p>
+                  ))}
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {cases.length > 0 && (
         <section className="section over">

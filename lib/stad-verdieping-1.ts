@@ -192,6 +192,13 @@ export const STAD_VERDIEPING_1: Record<string, StadVerdieping> = {
   eemnes: {
     blokken: [
       {
+        titel: 'Webshop laten maken in Eemnes',
+        alineas: [
+          'Eemnes heeft relatief veel groothandels en bedrijven die aan andere bedrijven leveren, naast de winkels in het dorp. Voor een groothandel is een webshop vaak een bestelomgeving voor vaste klanten: inloggen, eigen prijzen zien en een eerdere bestelling met één klik herhalen. Voor een winkel gaat het om een overzichtelijk assortiment, betalen met iDEAL en afhalen in de zaak.',
+          'Wij bouwen beide, vanuit Baarn op tien minuten afstand. In het eerste gesprek kijken we hoe je nu bestellingen binnenkrijgt en of een standaard platform genoeg is of dat maatwerk loont. Meer daarover lees je op de pagina over een webshop laten maken.',
+        ],
+      },
+      {
         titel: 'Hoe groot moet een website voor een bedrijf in Eemnes zijn?',
         alineas: [
           'Minder groot dan veel ondernemers denken. Voor een zzp’er of klein bedrijf is een homepage, een pagina per dienst, een pagina over jezelf en een contactpagina vaak genoeg om te starten. Liever zes pagina’s die elk iets zeggen dan twintig met dezelfde tekst in andere woorden. Uitbreiden kan altijd, bijvoorbeeld met projecten of pagina’s voor omliggende plaatsen.',

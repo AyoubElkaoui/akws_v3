@@ -42,7 +42,7 @@ export const MAATWERK_SOFTWARE: DienstLocatie = {
   subtitel: () => 'Software die past bij hoe jouw bedrijf werkt.',
   metaTitle: (s) => `Software of app laten maken in ${s} | Maatwerk software | AKWS`,
   metaDescription: (s) =>
-    `Software, app of webapplicatie laten maken in ${s}? Urenregistratie, voorraad, dashboards en koppelingen met je ERP of boekhouding. Eerst een klikbaar prototype, daarna een vaste prijs per fase.`,
+    `App of software laten maken in ${s}? We bouwen urenregistratie, werkbon-apps, voorraadbeheer en koppelingen voor het MKB. Je ziet eerst een klikbaar prototype en krijgt daarna een vaste prijs per fase.`,
   lokaal: {
     ...SOFTWARE_EXTRA,
     baarn:

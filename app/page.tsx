@@ -34,7 +34,30 @@ const HOME_FAQ = [
 ];
 
 const BAARN = stadBySlug("baarn");
-const BAARN_FAQ = (BAARN?.faq ?? []).filter((f) => /webshop|persoonlijk/i.test(f.q));
+const BAARN_BLOKKEN = [
+  {
+    titel: "Zo loopt een website laten maken in Baarn",
+    alineas: [
+      "We beginnen met een gesprek van een half uur, bij jou op de zaak in Baarn of bij ons. Je vertelt wie je klanten zijn, waar je werk nu vandaan komt en wat de site daaraan moet veranderen. Daarna krijg je een voorstel met een vaste prijs, een planning en een lijst van wat er wel en niet bij hoort.",
+      "Na je akkoord zie je eerst een voorbeeld van de homepage, met jouw naam, kleuren en teksten. Pas als dat klopt bouwen we de rest. Elke week laten we zien hoe ver we zijn. In de laatste week zetten we de site live, richten we je Google Bedrijfsprofiel in en lopen we alles samen na op telefoon en laptop.",
+    ],
+  },
+  {
+    titel: "Webdesign in Baarn dat ook gevonden wordt",
+    alineas: [
+      "Een mooie site waar niemand op komt, levert niets op. Daarom bouwen we elke site zo dat Google hem begrijpt: een eigen pagina per dienst, de plaatsen waar je werkt in de tekst, snelle laadtijd en een belknop die op elke telefoon bovenaan staat. Wie in Baarn zoekt op jouw vak, moet je naam, je reviews en je nummer in één oogopslag zien.",
+      "Omdat we zelf in Baarn zitten, kennen we de zoekvragen uit het dorp en de plaatsen eromheen. Dat scheelt uitleg en het helpt bij de keuze welke pagina's je echt nodig hebt en welke niet.",
+    ],
+  },
+  {
+    titel: "Na de oplevering blijf je niet alleen",
+    alineas: [
+      "Na de livegang regelen we hosting, updates en back-ups, zodat de site veilig en snel blijft. Een tekst of foto aanpassen doe je zelf, of je stuurt een bericht en wij doen het. Wil je later een webshop, een klantportaal of een koppeling met je administratie, dan bouwen we dat erbij zonder dat de site opnieuw moet.",
+    ],
+  },
+];
+
+const BAARN_FAQ = (BAARN?.faq ?? []).filter((f) => /webshop|persoonlijk|SEO|alleen voor/i.test(f.q));
 
 const WEBSITE_CASES = ["probandenservice", "ad-loodgietersbedrijf", "mkh-bouw"];
 const SOFTWARE_CASES = ["facturatie-app", "voorraad-app", "financieel-dashboard", "itflow"];
@@ -430,13 +453,21 @@ export default function HomePage() {
             {BAARN.lokaal.map((t) => (
               <p className="v4-lead" key={t.slice(0, 30)}>{t}</p>
             ))}
+            {BAARN_BLOKKEN.map((b) => (
+              <div key={b.titel} style={{ marginTop: 28 }}>
+                <h3 style={{ fontFamily: 'var(--cond)', fontWeight: 800, fontSize: 'clamp(22px, 2.6vw, 28px)', lineHeight: 1.2, margin: '0 0 10px' }}>{b.titel}</h3>
+                {b.alineas.map((a) => (
+                  <p className="v4-lead" key={a.slice(0, 30)}>{a}</p>
+                ))}
+              </div>
+            ))}
             <p className="v4-lead">
               Ook in de buurt:{" "}
               <Link href="/website-laten-maken/eemnes">website laten maken in Eemnes</Link>,{" "}
               <Link href="/website-laten-maken/soest">Soest</Link>,{" "}
               <Link href="/website-laten-maken/hilversum">Hilversum</Link> en{" "}
               <Link href="/website-laten-maken/amersfoort">Amersfoort</Link>. Of bekijk{" "}
-              <Link href="/webshop-laten-maken">webshop laten maken</Link>,{" "}
+              <Link href="/webshop-laten-maken">webshop laten maken in Baarn</Link>,{" "}
               <Link href="/lokale-seo/baarn">SEO in Baarn</Link> en{" "}
               <Link href="/maatwerk-software/baarn">software laten maken in Baarn</Link>.
             </p>
