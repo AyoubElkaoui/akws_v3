@@ -5,6 +5,7 @@ import { DIENST_LOCATIES, dienstSteden, heeftEigenTekst } from '@/lib/dienst-ste
 import { isoDatum } from '@/lib/seo';
 import { SOFTWARE_SOORTEN, SOFTWARE_VAKKEN } from '@/lib/software';
 import DATUMS from '@/lib/sitemap-datums.json';
+import { VAK_STAD_UNIEK } from '@/lib/vak-stad-uniek';
 
 const BASE = 'https://akwebsolutions.nl';
 const now = new Date();
@@ -60,7 +61,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   );
 
-  // vak x plaats (/website-laten-maken/[stad]/[branche]) staat bewust NIET in de sitemap: noindex.
+  // vak x plaats (/website-laten-maken/[stad]/[branche]) staat alleen in de sitemap als er eigen tekst is
+  // (lib/vak-stad-uniek); de rest is noindex.
+  const vakStadRoutes: MetadataRoute.Sitemap = Object.keys(VAK_STAD_UNIEK).map((k) => ({
+    url: `${BASE}/website-laten-maken/${k}`,
+    lastModified: now,
+    changeFrequency: 'monthly' as const,
+    priority: 0.7,
+  }));
 
   const softwareRoutes: MetadataRoute.Sitemap = [
     ...SOFTWARE_SOORTEN.map((s) => `/software-laten-maken/${s.slug}`),
@@ -81,5 +89,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...[...staticRoutes, ...stadRoutes, ...dienstStadRoutes, ...brancheRoutes, ...softwareRoutes, ...caseRoutes].map(metDatum), ...blogRoutes];
+  return [...[...staticRoutes, ...stadRoutes, ...dienstStadRoutes, ...vakStadRoutes, ...brancheRoutes, ...softwareRoutes, ...caseRoutes].map(metDatum), ...blogRoutes];
 }

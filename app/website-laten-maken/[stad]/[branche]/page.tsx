@@ -7,6 +7,7 @@ import { Cta } from '@/components/Cta';
 import { BRANCHES, BRANCHE_DETAILS, CASES } from '@/lib/data';
 import { STEDEN, STEDEN_BASIS, stadBySlug, stadHref } from '@/lib/steden';
 import { BRANCHE_HAKEN } from '@/lib/branche-steden';
+import { VAK_STAD_UNIEK } from '@/lib/vak-stad-uniek';
 import { buildMetadata, breadcrumbSchema, serviceSchema, faqSchema } from '@/lib/seo';
 
 type Params = { stad: string; branche: string };
@@ -22,7 +23,7 @@ function laad(stad: string, branche: string) {
   const h = BRANCHE_HAKEN[branche];
   const b = BRANCHE_DETAILS.find((x) => x.slug === branche);
   if (!s || !h || !b) return null;
-  return { s, h, b };
+  return { s, h, b, u: VAK_STAD_UNIEK[`${stad}/${branche}`] };
 }
 
 const hoofdletter = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
@@ -32,12 +33,13 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const d = laad(stad, branche);
   if (!d) return {};
   return buildMetadata({
-    title: `Website voor ${d.h.meervoud} in ${d.s.naam} | AKWS`,
-    description: `Website laten maken als ${d.h.enkelvoud} in ${d.s.naam}? Snelle site met lokale SEO, belknop en een pagina per dienst en plaats. Vaste prijs vooraf, binnen 3–4 weken live.`,
+    title: d.u ? `${d.u.title} | AKWS` : `Website voor ${d.h.meervoud} in ${d.s.naam} | AKWS`,
+    description: d.u?.description ?? `Website laten maken als ${d.h.enkelvoud} in ${d.s.naam}? Snelle site met lokale SEO, belknop en een pagina per dienst en plaats. Vaste prijs vooraf, binnen 3–4 weken live.`,
     path: `/website-laten-maken/${d.s.slug}/${branche}`,
     // 27 vakken x 24 plaatsen lijken te veel op elkaar (~65% gelijk tussen plaatsen).
     // Wel bereikbaar en gelinkt, niet in Google: zo geen risico op 'doorway pages'.
-    noIndex: true,
+    // Uitzondering: pagina's met eigen tekst (lib/vak-stad-uniek) mogen wel in Google.
+    noIndex: !d.u,
   });
 }
 
@@ -48,14 +50,15 @@ export default async function BrancheStadPage({ params }: { params: Promise<Para
   const { stad, branche } = await params;
   const d = laad(stad, branche);
   if (!d) notFound();
-  const { s, h, b } = d;
+  const { s, h, b, u } = d;
 
   const lokaleCase = CASES.find((c) => c.slug === (h.caseSlug ?? s.caseSlug));
-  const faq = [
+  const faqStandaard = [
     { q: `Wat kost een website voor een ${h.enkelvoud} in ${s.naam}?`, a: `Elk bedrijf is anders, dus we noemen geen bedrag uit de lucht. Na een gratis kennismaking van 30 minuten krijg je binnen drie werkdagen een vaste prijs op papier. Wat we afspreken is wat je betaalt, geen verrassingen achteraf.` },
     { q: `Hoe snel sta ik in Google op "${h.zoektermen[0]} ${s.naam}"?`, a: 'De site staat binnen drie tot vier weken live. Vindbaarheid bouwt daarna op: de eerste vertoningen zie je meestal binnen een paar weken, een goede positie kost vaak een paar maanden. We beloven geen posities, wel een opbouw die daar de beste kans op geeft. Google Ads werkt direct.' },
     ...b.faq.slice(2, 4),
   ];
+  const faq = u ? [...u.faq, ...faqStandaard.slice(0, 2)] : faqStandaard;
   const andereBranches = BRANCHES.filter((x) => x.slug !== branche && BRANCHE_HAKEN[x.slug]);
   const buren = s.buurt.map(stadBySlug).filter((x): x is NonNullable<typeof x> => Boolean(x));
   const pad = `/website-laten-maken/${s.slug}/${branche}`;
@@ -91,13 +94,28 @@ export default async function BrancheStadPage({ params }: { params: Promise<Para
           </div>
           <span className="chip chip-purple">{b.sectorLabel} · {s.naam.toUpperCase()}</span>
           <h1>Website voor {h.meervoud} in {s.naam}<em>{b.subtitel}</em></h1>
-          <p className="lead">{h.intro(s)}</p>
+          <p className="lead">{u?.intro ?? h.intro(s)}</p>
           <div style={{ marginTop: 32, display: 'flex', gap: 12, flexWrap: 'wrap' }}>
             <Link href="/contact" className="btn btn-primary">Plan gratis kennismaking <span className="arrow">→</span></Link>
             <Link href="/diensten" className="btn btn-ghost">Bekijk diensten</Link>
           </div>
         </div>
       </section>
+
+      {u && (
+        <section className="section over">
+          <div className="wrap">
+            <div style={{ display: 'grid', gap: 40, maxWidth: 860 }}>
+              {u.secties.map((x) => (
+                <div key={x.h}>
+                  <h2 style={{ fontFamily: 'var(--cond)', fontWeight: 800, fontSize: 30, margin: '0 0 14px', lineHeight: 1.15 }}>{x.h}</h2>
+                  {x.p.map((t) => <p key={t.slice(0, 40)} style={{ fontSize: 17, lineHeight: 1.7, color: 'var(--ink-soft)', margin: '0 0 14px' }}>{t}</p>)}
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       <section className="section diensten">
         <div className="wrap">
