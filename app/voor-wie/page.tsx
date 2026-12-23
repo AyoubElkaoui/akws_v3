@@ -23,8 +23,14 @@ export default function VoorWiePage() {
         crumbs={[{ href: '/', label: 'Home' }, { label: 'Voor wie' }]}
         chip={`${BRANCHES.length} branches, 1 aanspreekpunt`}
         title="Voor wie."
-        subtitle="Voor het MKB, met per branche een eigen aanpak. Een kapper heeft iets anders nodig dan een loodgieter, een praktijk iets anders dan een IT-bedrijf. Kies jouw branche en lees wat voor jou werkt."
-      />
+        subtitle="Wij bouwen websites, webshops en software voor het MKB, met per branche een eigen aanpak."
+        cta
+      >
+        <p className="lead">
+          Een kapper heeft iets anders nodig dan een loodgieter, een praktijk iets anders dan een
+          IT-bedrijf. Kies hieronder jouw branche en lees wat voor jou werkt.
+        </p>
+      </PageHead>
 
       <section className="section over">
         <div className="wrap">

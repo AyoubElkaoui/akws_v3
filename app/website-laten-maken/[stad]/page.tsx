@@ -4,6 +4,7 @@ import type { Metadata } from 'next';
 import { SiteNav } from '@/components/SiteNav';
 import { SiteFooter } from '@/components/SiteFooter';
 import { Cta } from '@/components/Cta';
+import { HeroCta } from '@/components/HeroCta';
 import { BRANCHES, CASES } from '@/lib/data';
 import { STEDEN, STEDEN_BASIS, stadBySlug, stadHref } from '@/lib/steden';
 import { STAD_VERDIEPING } from '@/lib/stad-verdieping';
@@ -96,13 +97,8 @@ export default async function StadPage({ params }: { params: Promise<Params> }) 
           </div>
           <span className="chip chip-purple">{s.naam.toUpperCase()} E.O.</span>
           <h1>{s.h1 ?? `Website laten maken in ${s.naam}`}<em>{s.subtitel}</em></h1>
-          <p className="lead">{s.lead}</p>
-          <div style={{ marginTop: 32, display: 'flex', gap: 12, flexWrap: 'wrap' }}>
-            <Link href="/contact" className="btn btn-primary">
-              Plan strategiegesprek <span className="arrow">→</span>
-            </Link>
-            <Link href="/cases" className="btn btn-ghost">Bekijk cases</Link>
-          </div>
+          <HeroCta secundair={{ href: '/cases', label: 'Bekijk cases →' }} />
+          <p className="lead" style={{ marginTop: 24 }}>{s.lead}</p>
         </div>
       </section>
 

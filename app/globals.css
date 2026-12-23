@@ -994,3 +994,12 @@ footer .bottom{font-family:var(--sans);font-size:13px;letter-spacing:0;text-tran
 
 .over-werk{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:8px;padding:8px}
 .over-werk>div{position:relative;border-radius:12px;overflow:hidden;background:#fff}
+
+/* Contact boven de vouw (HeroCta) */
+.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:28px}
+.hero-cta-link{font-weight:600;color:var(--p1);text-decoration:none;padding:8px 4px}
+.v4-hero .hero-cta{margin-top:0}
+@media (max-width:640px){
+  .hero-cta{margin-top:20px;gap:10px}
+  .hero-cta .btn{flex:1 1 100%;justify-content:center}
+}

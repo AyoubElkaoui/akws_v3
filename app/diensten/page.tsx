@@ -72,7 +72,8 @@ export default function DienstenPage() {
         crumbs={[{ href: '/', label: 'Home' }, { label: 'Diensten' }]}
         chip="Vier modules, één aanspreekpunt"
         title="Diensten."
-        subtitle="Begin met een website. Voeg software toe wanneer het uitkomt. Eén aanspreekpunt, één factuur, één telefoonnummer."
+        subtitle="Websites, hosting, online marketing en software op maat voor het MKB, door één webbureau uit Baarn."
+        cta
       >
         <div style={{ marginTop: 32, display: 'flex', gap: 12, flexWrap: 'wrap' }}>
           {DIENSTEN.map((d) => (

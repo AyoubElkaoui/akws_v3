@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import { SiteNav } from '@/components/SiteNav';
 import { SiteFooter } from '@/components/SiteFooter';
 import { Cta } from '@/components/Cta';
+import { HeroCta } from '@/components/HeroCta';
 import { CASES } from '@/lib/data';
 import { stadBySlug, stadHref } from '@/lib/steden';
 import { DIENST_LOCATIES, dienstSteden, dienstTekst, type DienstLocatie, heeftEigenTekst, dienstTitel, dienstOmschrijving, dienstH1, dienstLinkTekst } from '@/lib/dienst-steden';
@@ -73,13 +74,8 @@ export function DienstStadPage({ dienst: d, slug }: { dienst: DienstLocatie; slu
           </div>
           <span className="chip chip-purple">{d.chip.toUpperCase()} · {s.naam.toUpperCase()}</span>
           <h1>{h1}<em>{d.subtitel(s.naam)}</em></h1>
-          <p className="lead">{tekst}</p>
-          <div style={{ marginTop: 32, display: 'flex', gap: 12, flexWrap: 'wrap' }}>
-            <Link href="/contact" className="btn btn-primary">
-              Plan gratis kennismaking <span className="arrow">→</span>
-            </Link>
-            <Link href={d.dienstHref} className="btn btn-ghost">Meer over {d.naam.toLowerCase()}</Link>
-          </div>
+          <HeroCta secundair={{ href: d.dienstHref, label: `Meer over ${d.naam.toLowerCase()} →` }} />
+          <p className="lead" style={{ marginTop: 24 }}>{tekst}</p>
         </div>
       </section>
 

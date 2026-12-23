@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { HeroCta } from '@/components/HeroCta';
 
 type Crumb = { href?: string; label: string };
 
@@ -8,12 +9,15 @@ export function PageHead({
   title,
   subtitle,
   children,
+  cta,
 }: {
   crumbs: Crumb[];
   chip?: string;
   title: React.ReactNode;
   subtitle?: string;
   children?: React.ReactNode;
+  /** Toon direct onder de kop de knop "Plan een gratis kennismaking" en het telefoonnummer. */
+  cta?: boolean;
 }) {
   return (
     <section className="page-head">
@@ -31,6 +35,7 @@ export function PageHead({
           {title}
           {subtitle && <em>{subtitle}</em>}
         </h1>
+        {cta && <HeroCta />}
         {children}
       </div>
     </section>

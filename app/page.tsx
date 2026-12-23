@@ -6,6 +6,7 @@ import { Cta } from "@/components/Cta";
 import { BRAND, BRANCHES, CASES, CASE_DETAILS } from "@/lib/data";
 import { buildMetadata, faqSchema } from "@/lib/seo";
 import { stadBySlug } from "@/lib/steden";
+import { HeroCta } from '@/components/HeroCta';
 
 export const metadata = buildMetadata({
   title: "Website laten maken in Baarn | Software laten maken op maat | AKWS",
@@ -128,18 +129,10 @@ export default function HomePage() {
               Een website die de telefoon laat <span>rinkelen</span>.
             </h1>
             <p className="v4-hero-sub">
-              We bouwen snelle websites die gevonden worden, en software op maat
-              die het werk erachter makkelijker maakt. Voor ondernemers van
-              kapper tot installateur. Gemeten op aanvragen, niet op mooie plaatjes.
+              AK Web Solutions is een webbureau uit Baarn dat websites, webshops
+              en software op maat bouwt voor het MKB, van kapper tot installateur.
             </p>
-            <div className="v4-actions">
-              <Link href="/contact" className="btn btn-primary">
-                Plan een gratis gesprek <span className="arrow">→</span>
-              </Link>
-              <Link href="/cases" className="btn btn-ghost">
-                Bekijk ons werk
-              </Link>
-            </div>
+            <HeroCta secundair={{ href: '/cases', label: 'Bekijk ons werk →' }} />
             <div className="v4-checks">
               <span><Check />Vaste prijs vooraf</span>
               <span><Check />Live in 3–4 weken</span>
@@ -166,7 +159,7 @@ export default function HomePage() {
                 Pagina 1
                 <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--ok)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M4 17l6-6 4 4 6-7" /><path d="M14 8h6v6" /></svg>
               </span>
-              <span className="d">op &ldquo;loodgieter Maarssen&rdquo;, &ldquo;Bunnik&rdquo; en &ldquo;Harmelen&rdquo;</span>
+              <span className="d">op &ldquo;loodgieter Maarssen&rdquo;</span>
             </div>
           </div>
         </div>
