@@ -5,16 +5,17 @@ import { SiteFooter } from '@/components/SiteFooter';
 import { Cta } from '@/components/Cta';
 import { CASES } from '@/lib/data';
 import { stadBySlug, stadHref } from '@/lib/steden';
-import { DIENST_LOCATIES, dienstSteden, dienstTekst, type DienstLocatie, heeftEigenTekst } from '@/lib/dienst-steden';
-import { SEO_VERDIEPING } from '@/lib/seo-verdieping';
+import { DIENST_LOCATIES, dienstSteden, dienstTekst, type DienstLocatie, heeftEigenTekst, dienstTitel, dienstOmschrijving, dienstH1, dienstLinkTekst } from '@/lib/dienst-steden';
+import { SEO_VERDIEPING, SOFTWARE_STAD_VERDIEPING } from '@/lib/seo-verdieping';
+import { STAD_VERDIEPING } from '@/lib/stad-verdieping';
 import { buildMetadata, breadcrumbSchema, serviceSchema, faqSchema } from '@/lib/seo';
 
 export function dienstStadMetadata(d: DienstLocatie, slug: string): Metadata {
   const s = stadBySlug(slug);
   if (!s) return {};
   return buildMetadata({
-    title: d.metaTitle(s.naam),
-    description: d.metaDescription(s.naam),
+    title: dienstTitel(d, s),
+    description: dienstOmschrijving(d, s),
     path: `${d.base}/${s.slug}`,
     noIndex: !heeftEigenTekst(d, s.slug),
   });
@@ -29,7 +30,11 @@ export function DienstStadPage({ dienst: d, slug }: { dienst: DienstLocatie; slu
   const tekst = dienstTekst(d, s);
 
   const cases = CASES.filter((c) => d.caseMeta.includes(c.meta)).slice(0, 3);
-  const diep = d.key === 'lokale-seo' ? SEO_VERDIEPING[s.slug] : undefined;
+  const diep = d.key === 'lokale-seo' ? SEO_VERDIEPING[s.slug] : SOFTWARE_STAD_VERDIEPING[s.slug];
+  const h1 = dienstH1(d, s);
+  // Webshoplink alleen waar een eigen webshoppagina of -blok bestaat.
+  const webshopHref = s.slug === 'baarn' ? '/webshop-laten-maken'
+    : STAD_VERDIEPING[s.slug]?.blokken.some((b) => b.titel.startsWith('Webshop laten maken in')) ? stadHref(s.slug) : undefined;
   const faq = [...d.faq(s.naam), ...(diep?.faq ?? [])];
   const andere = [...s.buurt, ...dienstSteden(d)].filter((x, i, arr) => x !== slug && arr.indexOf(x) === i).slice(0, 8).map(stadBySlug).filter((x): x is NonNullable<typeof x> => Boolean(x));
   const andereDiensten = DIENST_LOCATIES.filter((x) => x.key !== d.key);
@@ -49,9 +54,9 @@ export function DienstStadPage({ dienst: d, slug }: { dienst: DienstLocatie; slu
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema(d.naam, {
-          name: d.h1(s.naam),
+          name: h1,
           url: `${d.base}/${s.slug}`,
-          description: d.metaDescription(s.naam),
+          description: dienstOmschrijving(d, s),
           areaServed: s.naam,
         })) }}
       />
@@ -67,7 +72,7 @@ export function DienstStadPage({ dienst: d, slug }: { dienst: DienstLocatie; slu
             <span>{s.naam}</span>
           </div>
           <span className="chip chip-purple">{d.chip.toUpperCase()} · {s.naam.toUpperCase()}</span>
-          <h1>{d.h1(s.naam)}<em>{d.subtitel(s.naam)}</em></h1>
+          <h1>{h1}<em>{d.subtitel(s.naam)}</em></h1>
           <p className="lead">{tekst}</p>
           <div style={{ marginTop: 32, display: 'flex', gap: 12, flexWrap: 'wrap' }}>
             <Link href="/contact" className="btn btn-primary">
@@ -109,7 +114,7 @@ export function DienstStadPage({ dienst: d, slug }: { dienst: DienstLocatie; slu
         <section className="section" style={{ paddingTop: 0 }}>
           <div className="wrap">
             <div className="section-head" style={{ marginBottom: 32 }}>
-              <h2>{d.h1(s.naam)}.<em>zo pakken we het aan.</em></h2>
+              <h2>{h1}.<em>zo pakken we het aan.</em></h2>
             </div>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 420px), 1fr))', gap: 16 }}>
               {diep.blokken.map((b) => (
@@ -195,14 +200,15 @@ export function DienstStadPage({ dienst: d, slug }: { dienst: DienstLocatie; slu
             <div style={label}>Ook in {s.naam}</div>
             <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
               <Link href={stadHref(s.slug)} className="btn btn-ghost">Website laten maken in {s.naam}</Link>
+              {webshopHref && <Link href={webshopHref} className="btn btn-ghost">Webshop laten maken in {s.naam}</Link>}
               {andereDiensten.map((x) => (
-                <Link key={x.key} href={`${x.base}/${s.slug}`} className="btn btn-ghost">{x.h1(s.naam)}</Link>
+                <Link key={x.key} href={`${x.base}/${s.slug}`} className="btn btn-ghost">{dienstLinkTekst(x, s)}</Link>
               ))}
             </div>
             <div style={{ ...label, marginTop: 20 }}>{d.naam} in andere plaatsen</div>
             <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
               {andere.map((b) => (
-                <Link key={b.slug} href={`${d.base}/${b.slug}`} className="btn btn-ghost">{b.naam}</Link>
+                <Link key={b.slug} href={`${d.base}/${b.slug}`} className="btn btn-ghost">{(s.buurt.includes(b.slug) && d.perStad?.[b.slug]?.link) || b.naam}</Link>
               ))}
             </div>
           </div>

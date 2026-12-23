@@ -6,6 +6,7 @@ import { PageHead } from '@/components/PageHead';
 import { CASES, BRANCHES } from '@/lib/data';
 import { SOFTWARE_SOORTEN, SOFTWARE_VAKKEN, soortBySlug } from '@/lib/software';
 import { breadcrumbSchema, serviceSchema, faqSchema } from '@/lib/seo';
+import { MAATWERK_SOFTWARE } from '@/lib/dienst-steden';
 
 const kaart = { background: '#fff', borderRadius: 16, padding: '26px 26px', border: '1px solid var(--rule)' } as const;
 const label = { fontFamily: 'var(--mono)', fontSize: 11, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--mute)' } as const;
@@ -191,8 +192,22 @@ export function SoftwarePagina(p: Props) {
 
 /** Interne links naar alle soort- en vakpagina's. */
 export function SoftwareLinks({ huidig }: { huidig?: string }) {
+  // Op de pagina's over webapplicaties en apps: links naar plaatsen waar precies daarop gezocht wordt.
+  const regio = huidig === '/software-laten-maken/webapplicatie' || huidig === '/software-laten-maken/app'
+    ? Object.entries(MAATWERK_SOFTWARE.perStad ?? {}).filter(([, v]) => v.link)
+    : [];
   return (
     <div style={{ marginTop: 56, display: 'grid', gap: 12 }}>
+      {regio.length > 0 && (
+        <>
+          <div style={label}>In de regio</div>
+          <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', marginBottom: 16 }}>
+            {regio.map(([slug, v]) => (
+              <Link key={slug} href={`/maatwerk-software/${slug}`} className="btn btn-ghost">{v.link}</Link>
+            ))}
+          </div>
+        </>
+      )}
       <div style={label}>Software per soort</div>
       <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
         {SOFTWARE_SOORTEN.filter((s) => `/software-laten-maken/${s.slug}` !== huidig).map((s) => (

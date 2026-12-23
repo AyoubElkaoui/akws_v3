@@ -7,6 +7,7 @@ import { Cta } from '@/components/Cta';
 import { BRANCHES, CASES } from '@/lib/data';
 import { STEDEN, STEDEN_BASIS, stadBySlug, stadHref } from '@/lib/steden';
 import { STAD_VERDIEPING } from '@/lib/stad-verdieping';
+import { MAATWERK_SOFTWARE, LOKALE_SEO, dienstLinkTekst } from '@/lib/dienst-steden';
 import { buildMetadata, breadcrumbSchema, serviceSchema, faqSchema } from '@/lib/seo';
 
 type Params = { stad: string };
@@ -72,7 +73,7 @@ export default async function StadPage({ params }: { params: Promise<Params> }) 
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema('Website laten maken', {
-          name: `Website laten maken in ${s.naam}`,
+          name: s.h1 ?? `Website laten maken in ${s.naam}`,
           url: `/website-laten-maken/${s.slug}`,
           description: s.metaDescription,
           areaServed: s.naam,
@@ -94,7 +95,7 @@ export default async function StadPage({ params }: { params: Promise<Params> }) 
             <span>{s.naam}</span>
           </div>
           <span className="chip chip-purple">{s.naam.toUpperCase()} E.O.</span>
-          <h1>Website laten maken in {s.naam}<em>{s.subtitel}</em></h1>
+          <h1>{s.h1 ?? `Website laten maken in ${s.naam}`}<em>{s.subtitel}</em></h1>
           <p className="lead">{s.lead}</p>
           <div style={{ marginTop: 32, display: 'flex', gap: 12, flexWrap: 'wrap' }}>
             <Link href="/contact" className="btn btn-primary">
@@ -276,8 +277,8 @@ export default async function StadPage({ params }: { params: Promise<Params> }) 
                   Website laten maken in {b.naam}
                 </Link>
               ))}
-              <Link href={`/maatwerk-software/${s.slug}`} className="btn btn-ghost">Maatwerk software in {s.naam}</Link>
-              <Link href={`/lokale-seo/${s.slug}`} className="btn btn-ghost">Lokale SEO in {s.naam}</Link>
+              <Link href={`/maatwerk-software/${s.slug}`} className="btn btn-ghost">{MAATWERK_SOFTWARE.perStad?.[s.slug]?.link ?? `Maatwerk software in ${s.naam}`}</Link>
+              <Link href={`/lokale-seo/${s.slug}`} className="btn btn-ghost">{dienstLinkTekst(LOKALE_SEO, s)}</Link>
             </div>
           </div>
         </div>

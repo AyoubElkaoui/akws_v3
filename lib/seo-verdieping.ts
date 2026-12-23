@@ -57,6 +57,13 @@ export const SEO_VERDIEPING: Record<string, SeoVerdieping> = {
   houten: {
     blokken: [
       {
+        titel: 'Wat een SEO specialist in Houten als eerste doet',
+        alineas: [
+          'De eerste stap is bijna altijd dezelfde: nagaan of Google je bedrijf goed begrijpt. Staat Houten in de titel en de kop van je belangrijkste pagina’s? Kloppen je bedrijfsnaam, adres en telefoonnummer overal? Heeft elke dienst een eigen pagina, of staat alles op één lijst? Bij veel sites in Houten zit hier al de grootste winst, omdat concurrenten uit Utrecht en Nieuwegein Houten vaak alleen in een rijtje plaatsnamen noemen.',
+          'Pas daarna kijken we naar uitbreiden: een pagina voor Schalkwijk of ’t Goy als je daar werkt, projecten met foto’s en antwoorden op de vragen die klanten aan de telefoon stellen. Een SEO specialist die eerst twintig nieuwe pagina’s wil maken, slaat die volgorde over. Wij voeren het werk zelf uit, dus je hoeft het advies niet zelf in je site te verwerken. Een kennismaking kan in Houten of via een videogesprek.',
+        ],
+      },
+      {
         titel: 'Zoeken in Houten: Noord, Zuid en de dorpen',
         alineas: [
           'Bewoners van Houten-Noord en Houten-Zuid typen meestal gewoon "Houten" achter wat ze zoeken. Een aparte pagina voor Noord en een voor Zuid heeft daarom weinig zin en levert al snel twee bijna dezelfde teksten op. In Schalkwijk, ’t Goy en Tull en ’t Waal ligt dat anders. Daar gebruiken mensen de naam van hun eigen dorp, en een pagina die over dat dorp gaat, heeft er weinig concurrentie.',
@@ -108,6 +115,13 @@ export const SEO_VERDIEPING: Record<string, SeoVerdieping> = {
   woerden: {
     blokken: [
       {
+        titel: 'SEO bureau in Woerden: hoe een traject verloopt',
+        alineas: [
+          'Een traject begint met kijken, niet met schrijven. We zoeken uit waar je nu al in Google verschijnt, op welke zoekopdrachten je net buiten beeld valt en welke diensten je het meeste werk opleveren. Search Console laat dat per zoekopdracht zien, ook voor een kleine site. Daaruit volgt een korte lijst: welke pagina’s eerst beter moeten, welke erbij komen en wat er aan je bedrijfsprofiel ontbreekt.',
+          'Daarna voeren we het zelf uit: titels en koppen herschrijven, pagina’s voor Woerden en de kernen eromheen schrijven, structured data toevoegen en je profiel bijwerken. Na een paar weken kijken we samen naar de cijfers. Een SEO bureau dat belooft dat je binnen een maand bovenaan staat in Woerden, kan dat niet waarmaken. Wat wel kan: elke maand zien welke zoekopdrachten erbij komen en of er meer gebeld wordt.',
+        ],
+      },
+      {
         titel: 'Vier kernen, vier keer ander zoekgedrag',
         alineas: [
           'Niemand zoekt op "gemeente Woerden". Mensen typen Woerden, Harmelen, Kamerik of Zegveld. In de stad zelf doen meer bedrijven mee en moet je pagina echt goed zijn om op te vallen. In de drie kleinere kernen zijn er vaak maar weinig bedrijven die een pagina over dat dorp hebben. Een eerlijke, eigen pagina voor Kamerik of Zegveld kan daardoor verrassend veel opleveren voor een klein dorp.',
@@ -158,6 +172,13 @@ export const SEO_VERDIEPING: Record<string, SeoVerdieping> = {
 
   leusden: {
     blokken: [
+      {
+        titel: 'Een SEO specialist voor Leusden: wat je ervan merkt',
+        alineas: [
+          'Het meeste SEO-werk zie je niet: titels, structured data, laadtijd. Wat je wel merkt, zijn de gevolgen. In Search Console staat per zoekopdracht hoe vaak je bedrijf in beeld kwam en hoe vaak iemand doorklikte. Wij laten je dat in gewone taal zien, met Leusden en de kernen eromheen apart, zodat je weet of je op je eigen plaats beter gevonden wordt of alleen op je bedrijfsnaam.',
+          'Daarnaast tellen we wat ertoe doet: tikken op de belknop, WhatsApp-berichten en formulieren, per pagina. Een SEO specialist die alleen bezoekersaantallen rapporteert, vertelt je weinig. Een handvol aanvragen uit Leusden en Achterveld zegt meer dan veel bezoekers uit het hele land. Een positie kan niemand garanderen, maar je ziet wel elke maand waar je staat en wat er veranderd is.',
+        ],
+      },
       {
         titel: 'Leusden is geen wijk van Amersfoort',
         alineas: [
@@ -414,6 +435,13 @@ export const SEO_VERDIEPING: Record<string, SeoVerdieping> = {
   hilversum: {
     blokken: [
       {
+        titel: 'SEO in Hilversum: waar je begint',
+        alineas: [
+          'In Hilversum kun je niet alles tegelijk. Wij beginnen bij de pagina’s die al bijna gevonden worden. Search Console laat zien op welke zoekopdrachten je op de tweede pagina van Google staat. Daar levert een betere titel, een duidelijkere kop en een paar antwoorden op vragen van klanten vaak sneller iets op dan een nieuwe pagina vanaf nul.',
+          'Daarna komt het bedrijfsprofiel aan de beurt en pas dan nieuwe pagina’s voor diensten of buurplaatsen als Loosdrecht en Laren. Zo groeit je zichtbaarheid stap voor stap, en zie je na elke stap terug wat het deed. Wij zitten in Baarn, een kwartier van Hilversum, en spreken je gewoon op de zaak als je dat prettig vindt.',
+        ],
+      },
+      {
         titel: 'Drie plekken op de kaart, veel gegadigden',
         alineas: [
           'In Hilversum zijn er voor bijna elk vak veel bedrijven, en de kaart in Google toont er in eerste instantie drie. Welke drie, dat verschilt per zoeker. Google weegt hoe goed een profiel bij de zoekopdracht past, hoe ver het bedrijf van de zoeker af zit en hoe bekend het is. Iemand in Kerkelanden kan daardoor andere bedrijven zien dan iemand in de Hilversumse Meent.',
@@ -459,6 +487,68 @@ export const SEO_VERDIEPING: Record<string, SeoVerdieping> = {
         q: 'Moet mijn bedrijf een adres in Hilversum hebben?',
         a: 'Voor de kaartresultaten helpt een echt vestigingsadres in of bij Hilversum. Een nepadres of een postbus opgeven is tegen de regels van Google en kan je profiel kosten. Zit je in een buurplaats, dan richt je je op de gewone zoekresultaten met een goede pagina over je werk in Hilversum.',
       },
+    ],
+  },
+};
+
+// Verdieping voor /maatwerk-software/<plaats> waar al op "webapplicatie" of "app bouwen" gerankt wordt.
+export const SOFTWARE_STAD_VERDIEPING: Record<string, SeoVerdieping> = {
+  uithoorn: {
+    blokken: [
+      {
+        titel: 'Webapplicaties voor bedrijven in Uithoorn',
+        alineas: [
+          'Een webapplicatie is software die in de browser draait. Je opent hem op de pc op kantoor, op een tablet in de kas of loods en op de telefoon onderweg, zonder iets te installeren. Voor bedrijven in Uithoorn en De Kwakel is dat handig, omdat het werk vaak op meerdere plekken gebeurt: op kantoor, in de kas, op de bouwplaats of bij een klant aan de andere kant van de Amstel.',
+          'Wat zo’n webapplicatie doet, hangt af van waar het nu knelt. Bij een kweker gaat het vaak om partijen, teelt en leveringen. Bij een installateur om werkbonnen, uren en materiaal. Bij een dienstverlener om dossiers en afspraken. Wij beginnen met een klikbaar prototype van de schermen, zodat je met je team kunt proberen of het klopt voordat er gebouwd wordt.',
+        ],
+      },
+      {
+        titel: 'App bouwen of webapplicatie: wat past bij jou?',
+        alineas: [
+          'Voor je eigen team is een app uit de App Store meestal niet nodig. Een webapplicatie kan ook als app op het beginscherm van de telefoon staan, werkt ook offline en krijgt updates zonder dat iemand iets hoeft te installeren. Dat scheelt gedoe, zeker als je medewerkers verschillende telefoons hebben.',
+          'Een app in de App Store of Google Play is wel zinvol als je hem aanbiedt aan klanten die hem zelf moeten vinden, of als je functies van de telefoon nodig hebt die een web-app niet kan gebruiken. In het eerste gesprek kijken we wat jij nodig hebt. Vaak is de uitkomst: begin met een webapplicatie en maak er later een app van als daar echt reden voor is.',
+        ],
+      },
+      {
+        titel: 'Zo bouwen we een webapplicatie in fases',
+        alineas: [
+          'We bouwen niet alles in één keer. Eerst het klikbare prototype, dan een eerste werkende module met login en database, bijvoorbeeld alleen de urenregistratie of alleen het overzicht van partijen. Die gebruik je in de praktijk, en op basis daarvan beslis je wat de volgende stap wordt. Per fase krijg je vooraf een vaste prijs.',
+          'De software en de data zijn van jou. Wij regelen hosting, back-ups en updates, en wil je ooit met een andere developer verder, dan kan dat. Uithoorn ligt op ongeveer drie kwartier van Baarn. Voor de procesanalyse komen we langs, daarna loopt veel via een wekelijkse demo op afstand.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Kan een webapplicatie koppelen met ons bestaande pakket?', a: 'Vaak wel. Als je boekhoud-, loon- of ERP-pakket een koppeling toelaat, laten we de webapplicatie er rechtstreeks mee praten, zodat niemand gegevens hoeft over te typen. Dat zoeken we uit in de procesanalyse, voordat je ergens aan vastzit.' },
+      { q: 'Werkt een webapplicatie ook op een tablet in de kas of loods?', a: 'Ja. We ontwerpen de schermen voor het apparaat waarop ze gebruikt worden: grote knoppen voor een tablet of telefoon op de werkvloer, meer overzicht op de pc op kantoor. Is het bereik ergens slecht, dan kan de app gegevens bewaren en versturen zodra er weer verbinding is.' },
+    ],
+  },
+  mijdrecht: {
+    blokken: [
+      {
+        titel: 'App bouwen in Mijdrecht: voor de werkvloer',
+        alineas: [
+          'Als bedrijven in Mijdrecht om een app vragen, bedoelen ze meestal iets voor hun eigen mensen: een scherm om voorraad te scannen, een order af te melden of uren te boeken. Daarvoor bouwen we een web-app die op het beginscherm van een telefoon of tablet staat. Geen App Store, geen installatie, en een update staat voor iedereen tegelijk klaar.',
+          'Op de werkvloer moet zo’n app vooral snel zijn. Een orderpicker of monteur wil met een paar tikken klaar zijn, ook met een telefoon in één hand. We testen de schermen daarom op de plek waar ze gebruikt worden, met de mensen die ermee werken. Pas als het daar werkt, bouwen we het af.',
+        ],
+      },
+      {
+        titel: 'Een webapplicatie naast je ERP',
+        alineas: [
+          'Veel maakbedrijven en groothandels in De Ronde Venen hebben al een ERP of boekhoudpakket dat ze niet willen vervangen. Dat hoeft ook niet. Een webapplicatie kan ernaast draaien en er gegevens mee uitwisselen: orders ophalen, voorraad bijwerken of uren terugboeken. Zo houd je het pakket dat je kent en los je op wat er tussen kantoor en werkvloer misgaat.',
+          'Welke koppeling kan, hangt af van je pakket. Sommige hebben een moderne koppeling, bij andere werken we met een export of lezen we de database mee. Dat zoeken we uit in de procesanalyse, voordat je een prijs krijgt. Mijdrecht ligt op ongeveer veertig minuten van Baarn; voor die analyse komen we langs.',
+        ],
+      },
+      {
+        titel: 'Van prototype tot werkende app',
+        alineas: [
+          'Je ziet altijd eerst een klikbaar prototype: alle schermen om te proberen met voorbeeldgegevens. Dat laat je aan je team zien, en wat niet klopt, passen we aan voordat er gebouwd wordt. Daarna volgt een eerste werkende module met login en een echte database, met een vaste prijs per fase.',
+          'Na de livegang regelen wij hosting, back-ups en updates. De code en de data zijn van jou. Wil je later uitbreiden, bijvoorbeeld van voorraad naar planning, dan bouwen we dat erbij in dezelfde applicatie, zodat je team niet nog een systeem hoeft te leren.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Kunnen jullie een app bouwen die barcodes scant?', a: 'Ja. Een web-app kan de camera van een telefoon of tablet gebruiken om barcodes en QR-codes te scannen. Gebruik je al handscanners, dan kijken we of die met de app samenwerken; bij veel modellen kan dat zonder extra software.' },
+      { q: 'Wie kan er in de webapplicatie?', a: 'Alleen wie een account heeft. Elke medewerker logt in met een eigen account en per rol stel je in wat iemand mag zien en doen. Een monteur ziet zijn eigen werkbonnen, kantoor ziet alles. Verbindingen zijn versleuteld en er worden back-ups gemaakt.' },
     ],
   },
 };

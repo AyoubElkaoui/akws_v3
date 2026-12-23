@@ -45,7 +45,7 @@ export default function WebsiteLatenMakenPage() {
           <p style={{ marginBottom: 28, fontSize: 17, color: 'var(--ink-soft)', maxWidth: 820, lineHeight: 1.6 }}>
             We zitten zelf in Baarn. Lees hoe we daar werken op de pagina{' '}
             <Link href="/" style={{ color: 'var(--p1)' }}>website laten maken in Baarn</Link>, of
-            bekijk <Link href="/webshop-laten-maken" style={{ color: 'var(--p1)' }}>webshop laten maken in Baarn en omgeving</Link>{' '}
+            bekijk <Link href="/webshop-laten-maken" style={{ color: 'var(--p1)' }}>webshop laten maken in Baarn</Link>{' '}
             als je online wilt verkopen.
           </p>
           <div className="branch-list">

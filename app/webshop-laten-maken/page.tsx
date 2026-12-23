@@ -14,13 +14,15 @@ const FAQ_WEBSHOP = [
   { q: 'Moet het maatwerk zijn, of kan het ook met Shopify of WooCommerce?', a: 'Allebei kan goed zijn. Verkoop je standaardproducten zonder bijzondere wensen, dan is een bestaand platform vaak de verstandigste keuze en zeggen we dat ook. Maatwerk loont als je shop iets moet kunnen wat een standaardpakket niet doet, zoals zoeken op kenteken, prijzen per klant of een koppeling met je eigen voorraad.' },
   { q: 'Ik heb al een webshop. Kunnen jullie die overnemen of verbeteren?', a: 'Ja. We kijken eerst waar het nu misgaat: laadtijd, vindbaarheid, afgebroken bestellingen of een beheer dat te veel tijd kost. Soms is bijsturen genoeg, soms is opnieuw bouwen goedkoper dan blijven repareren. Je krijgt daar een eerlijk advies over.' },
   { q: 'Zorgen jullie ook dat de webshop gevonden wordt in Google?', a: 'De basis zit er standaard in: snelle pagina’s, nette titels, productgegevens die Google kan lezen en een eigen pagina per categorie. Wil je daarnaast adverteren of actief aan je vindbaarheid werken, dan kan dat als aparte dienst.' },
+  { q: 'Komen jullie langs voor een webshop in Baarn?', a: 'Ja. We zitten zelf in Baarn, dus het eerste gesprek voeren we gewoon bij jou in de winkel of op kantoor. Zo zien we hoe je nu verkoopt en welke producten het eerst online moeten. Daarna krijg je binnen drie werkdagen een vaste prijs op papier.' },
+  { q: 'Kan mijn winkel in Baarn online verkopen met afhalen in de zaak?', a: 'Ja. De klant bestelt en betaalt online en kiest bij het afrekenen voor afhalen. Jij krijgt een melding, zet de bestelling klaar en de klant krijgt een mail als hij kan komen. Bezorgen in Baarn en de dorpen eromheen kan ook, met een eigen tarief of een vaste bezorgdag.' },
   { q: 'Voor welke regio werken jullie?', a: 'We zitten in Baarn en komen langs bij ondernemers in onder meer Eemnes, Soest, Hilversum, Bussum, Naarden, Huizen, Blaricum, Laren en Amersfoort. Voor de rest van Nederland werken we op afstand, met een videogesprek en een wekelijkse demo.' },
 ];
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Webshop laten maken in Baarn en omgeving | Snel en vindbaar | AKWS',
+  title: 'Webshop laten maken in Baarn | iDEAL en eigen beheer | AKWS',
   description:
-    'Webshop laten maken in Baarn, Eemnes, Soest of het Gooi? Wij bouwen hem vanuit Baarn. Betalen met iDEAL, voorraad en verzending geregeld, en een beheer dat je zelf bijhoudt. Standaard of maatwerk, met een vaste prijs vooraf.',
+    'Webshop laten maken in Baarn? Wij zitten zelf in Baarn en bouwen webshops met iDEAL, voorraad en verzending, die je zelf bijhoudt. Gratis kennismaking.',
   path: '/webshop-laten-maken',
 });
 
@@ -80,8 +82,8 @@ export default function WebshopPage() {
       <PageHead
         crumbs={[{ href: '/', label: 'Home' }, { href: '/diensten', label: 'Diensten' }, { label: 'Webshop laten maken' }]}
         chip="iDEAL · Voorraad · Verzending · Eigen beheer"
-        title="Webshop laten maken."
-        subtitle="Die verkoopt, ook als de winkel dicht is."
+        title="Webshop laten maken in Baarn."
+        subtitle="En omgeving. Die verkoopt, ook als de winkel dicht is."
       />
 
       <section className="section over">
@@ -264,6 +266,12 @@ export default function WebshopPage() {
             voeren we gewoon bij jou in de winkel of op kantoor. Meer over{' '}
             <Link href="/" style={{ color: 'var(--p1)' }}>een website laten maken in Baarn</Link>{' '}
             lees je op onze homepage.
+          </p>
+          <p style={{ ...tekst, maxWidth: 820, marginTop: 18 }}>
+            Wat er per plaats speelt, lees je op de pagina’s over{' '}
+            <Link href="/website-laten-maken/eemnes" style={{ color: 'var(--p1)' }}>webshop laten maken in Eemnes</Link>,{' '}
+            <Link href="/website-laten-maken/huizen" style={{ color: 'var(--p1)' }}>webshop laten maken in Huizen</Link> en{' '}
+            <Link href="/website-laten-maken/nijkerk" style={{ color: 'var(--p1)' }}>webshop laten maken in Nijkerk</Link>.
           </p>
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginTop: 28 }}>
             {REGIO.map((r) => (

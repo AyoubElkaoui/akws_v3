@@ -9,6 +9,8 @@ export type Stad = {
   naam: string;
   metaTitle: string;
   metaDescription: string;
+  /** Eigen H1 als de pagina op meer dan "website laten maken" rankt (bv. ook webshop). */
+  h1?: string;
   subtitel: string;
   lead: string;
   /** Twee alinea's over deze plaats en wat dat voor een website betekent. */
@@ -148,9 +150,10 @@ export const STEDEN: Stad[] = [
   {
     slug: 'nijkerk',
     naam: 'Nijkerk',
-    metaTitle: 'Website laten maken in Nijkerk en Hoevelaken | AKWS',
+    metaTitle: 'Website & webshop laten maken in Nijkerk | Hoevelaken | AKWS',
     metaDescription:
-      'Website laten maken in Nijkerk, Hoevelaken of Nijkerkerveen? Snelle website en lokale SEO voor ondernemers en vakmensen. Vaste prijs op maat, korte lijnen.',
+      'Website of webshop laten maken in Nijkerk of Hoevelaken? Snelle sites, webshops en vacaturepagina’s voor familiebedrijven en MKB. Eerst een gratis gesprek.',
+    h1: 'Website of webshop laten maken in Nijkerk',
     subtitel: 'Voor ondernemers die gewoon willen dat het werkt.',
     lead: 'Nijkerk is een ondernemersplaats met veel familiebedrijven in bouw, techniek en transport. De meeste hebben werk genoeg via hun netwerk, tot ze personeel zoeken of een nieuwe markt in willen. Dan moet de website ineens wel kloppen.',
     lokaal: [
@@ -194,9 +197,10 @@ export const STEDEN: Stad[] = [
   {
     slug: 'eemnes',
     naam: 'Eemnes',
-    metaTitle: 'Website of webshop laten maken in Eemnes | Webbureau uit Baarn | AKWS',
+    metaTitle: 'Webshop & website laten maken in Eemnes | Uit Baarn | AKWS',
     metaDescription:
-      'Website laten maken in Eemnes? Webbureau uit Baarn, vijf minuten verderop. Snelle website, lokale SEO en Google Bedrijfsprofiel voor vakmensen en MKB. Vaste prijs vooraf.',
+      'Webshop of website laten maken in Eemnes? Wij zitten vijf minuten verderop in Baarn. Webshop met iDEAL en eigen beheer, of een site die lokaal gevonden wordt.',
+    h1: 'Webshop of website laten maken in Eemnes',
     subtitel: 'Vijf minuten van Baarn, dus gewoon even langs.',
     lead: 'Eemnes ligt direct naast Baarn. Veel ondernemers hier werken in het hele Gooi en Eemland, maar worden online alleen gevonden door wie hun naam al kent. We bouwen sites die laten zien wat je doet en waar je werkt, zodat ook nieuwe klanten je vinden.',
     lokaal: [
@@ -284,9 +288,10 @@ export const STEDEN: Stad[] = [
   {
     slug: 'huizen',
     naam: 'Huizen',
-    metaTitle: 'Website of webshop laten maken in Huizen | Webbureau in het Gooi | AKWS',
+    metaTitle: 'Webshop & website laten maken in Huizen | Het Gooi | AKWS',
     metaDescription:
-      'Website laten maken in Huizen? Snelle website, lokale SEO en Google Bedrijfsprofiel voor vakmensen en MKB in Huizen, Blaricum en Laren. Vaste prijs vooraf.',
+      'Webshop of website laten maken in Huizen? Wij bouwen webshops met iDEAL en snelle websites voor ondernemers in Huizen, Blaricum en Laren. Gratis kennismaking.',
+    h1: 'Webshop of website laten maken in Huizen',
     subtitel: 'Lokaal vindbaar in het noorden van het Gooi.',
     lead: 'Huizen is een van de grootste plaatsen in het Gooi, met veel woningen uit de jaren zeventig en tachtig waar nu onderhoud, verduurzaming en verbouwing aan zit te komen. Er is werk genoeg. De vraag is of de mensen die zoeken bij jou uitkomen.',
     lokaal: [

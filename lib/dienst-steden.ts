@@ -30,6 +30,11 @@ export type DienstLocatie = {
   /** Filter voor cases die bij deze dienst passen (op CASES.meta). */
   caseMeta: string[];
   faq: (stad: string) => { q: string; a: string }[];
+  /**
+   * Eigen titel, omschrijving, H1 en linktekst voor plaatsen die al op een specifieke
+   * zoekterm ranken (uit Search Console). Linktekst wordt gebruikt op pagina's die hierheen linken.
+   */
+  perStad?: Record<string, { title: string; description: string; h1?: string; link?: string }>;
 };
 
 export const MAATWERK_SOFTWARE: DienstLocatie = {
@@ -73,6 +78,20 @@ export const MAATWERK_SOFTWARE: DienstLocatie = {
     { titel: 'Hosting & onderhoud', tekst: 'Database, back-ups, updates en monitoring. Uitbreidingen schatten we altijd vooraf.' },
   ],
   caseMeta: ['Maatwerk software'],
+  perStad: {
+    uithoorn: {
+      title: 'Webapplicatie of app bouwen in Uithoorn | Maatwerk | AKWS',
+      description: 'Webapplicatie of app laten bouwen in Uithoorn of De Kwakel? Wij maken web-apps voor tuinbouw, installatie en MKB. Eerst een prototype, dan een vaste prijs.',
+      h1: 'Webapplicatie of app laten maken in Uithoorn',
+      link: 'Webapplicatie laten maken in Uithoorn',
+    },
+    mijdrecht: {
+      title: 'App bouwen in Mijdrecht | Webapplicatie op maat | AKWS',
+      description: 'App of webapplicatie laten bouwen in Mijdrecht? Voor maakbedrijven en groothandels in De Ronde Venen: voorraad scannen, planning en dashboards.',
+      h1: 'App of webapplicatie laten maken in Mijdrecht',
+      link: 'App bouwen in Mijdrecht',
+    },
+  },
   fallback: (s) =>
     `Ook voor bedrijven in ${s.naam} bouwen we software die past bij hoe je werkt: urenregistratie, voorraad, werkbonnen, dashboards en koppelingen met je boekhouding of ERP. ${s.afstand} Voor een procesanalyse komen we langs en kijken we mee op de plek waar het werk gebeurt. Daarna beginnen we met een klikbaar prototype, zodat je eerst ziet hoe het werkt voordat er gebouwd wordt.`,
   faq: (s) => [
@@ -127,6 +146,38 @@ export const LOKALE_SEO: DienstLocatie = {
     { titel: 'Google Ads beheer', tekst: 'Opzet, beheer en maandrapport. Het advertentiebudget bepaal je zelf.' },
   ],
   caseMeta: ['Website + lokale SEO'],
+  perStad: {
+    baarn: {
+      title: 'SEO expert Baarn | Lokale SEO, gevestigd in Baarn | AKWS',
+      description: 'SEO expert in Baarn gezocht? Wij zitten zelf in Baarn en zorgen dat je bedrijf in de kaart en de zoekresultaten verschijnt. Met eerlijke meting.',
+      link: 'SEO expert Baarn',
+    },
+    hilversum: {
+      title: 'SEO in Hilversum | Lokale SEO voor het Gooi | AKWS',
+      description: 'SEO in Hilversum laten doen? Wij zorgen dat je in de kaart en de zoekresultaten staat: bedrijfsprofiel, een pagina per dienst en meten wat het oplevert.',
+      link: 'SEO in Hilversum',
+    },
+    woerden: {
+      title: 'SEO bureau Woerden | SEO specialist voor het MKB | AKWS',
+      description: 'Op zoek naar een SEO bureau in Woerden? Lokale SEO voor Woerden, Harmelen, Kamerik en Zegveld: bedrijfsprofiel, eigen pagina per dienst en eerlijke meting.',
+      link: 'SEO bureau Woerden',
+    },
+    houten: {
+      title: 'SEO specialist Houten | Lokale SEO voor het MKB | AKWS',
+      description: 'SEO specialist in Houten nodig? Wij zorgen dat je gevonden wordt in Houten, Schalkwijk en ’t Goy: bedrijfsprofiel, een pagina per dienst en eerlijke meting.',
+      link: 'SEO specialist Houten',
+    },
+    leusden: {
+      title: 'SEO Leusden | SEO specialist voor lokaal MKB | AKWS',
+      description: 'SEO specialist in Leusden? Wij zorgen dat bedrijven in Leusden en Achterveld op hun eigen plaats gevonden worden, los van Amersfoort. Gratis kennismaking.',
+      link: 'SEO specialist Leusden',
+    },
+    huizen: {
+      title: 'SEO bureau Huizen | Lokale SEO in het Gooi | AKWS',
+      description: 'SEO bureau voor Huizen nodig? Wij zorgen dat je gevonden wordt op wat mensen in Huizen, Blaricum en Laren zoeken. Bedrijfsprofiel, pagina per dienst en meting.',
+      link: 'SEO bureau Huizen',
+    },
+  },
   fallback: (s) => s.lokaal[0],
   faq: (s) => [
     { q: `Kunnen jullie garanderen dat ik bovenaan kom in ${s}?`, a: 'Nee, en wie dat wel belooft, kan het niet waarmaken. Wat we wel doen: de dingen die daar aantoonbaar voor nodig zijn, en meten wat het oplevert in Search Console.' },
@@ -151,4 +202,21 @@ export function heeftEigenTekst(d: DienstLocatie, slug: string): boolean {
 
 export function dienstTekst(d: DienstLocatie, s: Stad): string {
   return d.lokaal[s.slug] ?? d.fallback(s);
+}
+
+export function dienstTitel(d: DienstLocatie, s: Stad): string {
+  return d.perStad?.[s.slug]?.title ?? d.metaTitle(s.naam);
+}
+
+export function dienstOmschrijving(d: DienstLocatie, s: Stad): string {
+  return d.perStad?.[s.slug]?.description ?? d.metaDescription(s.naam);
+}
+
+export function dienstH1(d: DienstLocatie, s: Stad): string {
+  return d.perStad?.[s.slug]?.h1 ?? d.h1(s.naam);
+}
+
+/** Linktekst voor links naar deze dienst in deze plaats: de zoekterm waarop de pagina rankt, anders de H1. */
+export function dienstLinkTekst(d: DienstLocatie, s: Stad): string {
+  return d.perStad?.[s.slug]?.link ?? d.h1(s.naam);
 }

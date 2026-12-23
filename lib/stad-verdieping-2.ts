@@ -96,6 +96,13 @@ export const STAD_VERDIEPING_2: Record<string, StadVerdieping> = {
   nijkerk: {
     blokken: [
       {
+        titel: 'Website laten maken in Nijkerk of Hoevelaken',
+        alineas: [
+          'Hoevelaken hoort bij de gemeente Nijkerk, maar wie daar zoekt, typt Hoevelaken. Hetzelfde geldt voor Nijkerkerveen. Werk je in beide plaatsen, dan krijgt elk een eigen stuk tekst op je site, met de klussen of klanten die je daar echt hebt. Zo word je gevonden op de naam die mensen intypen, zonder pagina’s die alleen een plaatsnaam verwisselen.',
+          'Voor bedrijven op Arkerpoort of De Flier die vooral zakelijk werken, ligt de nadruk anders: een duidelijke pagina over wat je maakt of levert, een vacaturepagina en een contactformulier dat de juiste gegevens vraagt. Voor een vakman die bij particulieren komt, draait het juist om de belknop, reviews en een pagina per dienst. Welke kant het wordt, bepalen we in het eerste gesprek.',
+        ],
+      },
+      {
         titel: 'Webshop laten maken in Nijkerk: begin klein en meet',
         alineas: [
           'Handelsbedrijven en familiebedrijven in Nijkerk verkopen vaak al jaren via vertegenwoordigers, telefoon en vaste klanten. Een webshop kan daar iets aan toevoegen, maar het hoeft niet meteen het hele assortiment te zijn. Begin met de artikelen die klanten steeds opnieuw bestellen of waar veel vragen over komen. Zo zie je met weinig risico of online bestellen bij jouw klanten aanslaat.',
@@ -132,6 +139,7 @@ export const STAD_VERDIEPING_2: Record<string, StadVerdieping> = {
       },
     ],
     faq: [
+      { q: 'Hoe snel staat een website in Nijkerk live?', a: 'Reken op drie tot vier weken na je akkoord, met elke week een demo. Een webshop duurt meestal wat langer, afhankelijk van het aantal producten en koppelingen. De planning staat in het voorstel dat je vooraf krijgt.' },
       { q: 'Wat kost een webshop laten maken in Nijkerk?', a: 'Dat verschilt sterk per shop. Tien artikelen met een bestelformulier is ander werk dan honderden producten met voorraad en online betalen. We bespreken in een gratis kennismaking van 30 minuten wat je wilt verkopen en aan wie. Daarna ontvang je binnen drie werkdagen een vaste prijs op papier.' },
       { q: 'Kan een bestaande website worden uitgebreid met een webshop?', a: 'Dat hangt af van hoe de huidige site gebouwd is. Bij een site die wij zelf hebben gemaakt kan het er meestal bij. Draait je site op een ander systeem, dan bekijken we of uitbreiden verstandig is of dat opnieuw bouwen op termijn minder gedoe geeft.' },
       { q: 'Wie zorgt voor de hosting van mijn website?', a: 'Wij. Hosting, het beveiligingscertificaat, updates en bewaking horen bij het maandelijkse onderhoud. Je hoeft dus geen los hostingpakket te regelen of zelf in te loggen bij een provider. Heb je al e-mail bij een andere partij, dan kan die daar meestal gewoon blijven.' },
