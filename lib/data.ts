@@ -22,6 +22,7 @@ export const BRAND = {
 };
 
 export const NAV_LINKS = [
+  { href: '/diensten/maatwerk-software', label: 'Software' },
   { href: '/cases', label: 'Werk' },
   { href: '/diensten', label: 'Diensten' },
   { href: '/voor-wie', label: 'Voor wie' },

@@ -20,7 +20,7 @@ export function Cta({
   body = 'We bespreken waar het knelt en wat het zou opleveren om dat op te lossen. Geen verkooppraat. Eerlijk advies, ook als wij niet de juiste partij blijken.',
   variant = 'form',
 }: CtaProps) {
-  const wa = `${BRAND.whatsappUrl}?text=${encodeURIComponent('Hoi, ik heb een vraag over een website.')}`;
+  const wa = `${BRAND.whatsappUrl}?text=${encodeURIComponent('Hoi, ik heb een vraag.')}`;
   const pil = {
     display: 'inline-flex',
     alignItems: 'center',

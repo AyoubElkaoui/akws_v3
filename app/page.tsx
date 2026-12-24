@@ -3,30 +3,39 @@ import Link from "next/link";
 import { SiteNav } from "@/components/SiteNav";
 import { SiteFooter } from "@/components/SiteFooter";
 import { Cta } from "@/components/Cta";
-import { BRAND, BRANCHES, CASES, CASE_DETAILS } from "@/lib/data";
+import { BRAND, CASES, CASE_DETAILS } from "@/lib/data";
 import { buildMetadata, faqSchema } from "@/lib/seo";
 import { stadBySlug } from "@/lib/steden";
+import { SOFTWARE_SOORTEN, SOFTWARE_VAKKEN } from "@/lib/software";
 import { HeroCta } from '@/components/HeroCta';
 
 export const metadata = buildMetadata({
-  title: "Website laten maken in Baarn | Software laten maken op maat | AKWS",
+  title: "Software laten maken op maat voor het MKB | AK Web Solutions",
   description:
-    "Website, webshop of software laten maken? Webbureau uit Baarn voor het MKB: websites die aanvragen opleveren en software op maat die handwerk wegneemt. Eerst een voorbeeld, dan een vaste prijs.",
+    "Software laten maken die past op hoe je bedrijf werkt: urenregistratie, werkbonnen, voorraad, dashboards en koppelingen met je administratie. Eerst een klikbaar prototype, dan een vaste prijs per fase.",
   path: "/",
 });
 
 const HOME_FAQ = [
   {
-    q: "Voor wat voor bedrijven werk je?",
-    a: "Voor het MKB: van loodgieter, aannemer en transportbedrijf tot kapper, praktijk, administratiekantoor, IT-bedrijf en winkel. Websites én software, allebei als hoofdvak. Vooral in Midden-Nederland, op afstand in heel Nederland.",
+    q: "Voor wat voor bedrijven bouw je software?",
+    a: "Voor het MKB met 5 tot ongeveer 100 medewerkers: installatiebedrijven, aannemers, transport, IT-dienstverleners, administratiekantoren en productiebedrijven. Vooral in Midden-Nederland, op afstand in heel Nederland.",
   },
   {
-    q: "Wat kost een website?",
-    a: "Elk bedrijf is anders, dus we noemen geen bedrag uit de lucht. Na een gratis kennismaking van 30 minuten krijg je binnen drie werkdagen een vaste prijs op papier. Wat we afspreken is wat je betaalt, geen verrassingen achteraf.",
+    q: "Wat kost software op maat?",
+    a: "Dat hangt af van wat het moet doen, dus we noemen geen bedrag uit de lucht. Na een gratis kennismaking van 30 minuten en een korte analyse van je werkwijze krijg je een vaste prijs per fase op papier. Wat we afspreken is wat je betaalt, geen uurtje-factuurtje.",
   },
   {
-    q: "Hoe snel is mijn site live?",
-    a: "Reken op drie tot vier weken van akkoord tot livegang, met elke week een demo zodat je kunt bijsturen. Komt er Google Ads of maatwerk software bij, dan plannen we dat apart.",
+    q: "Hoe snel staat er iets?",
+    a: "Binnen één tot twee weken heb je een klikbaar prototype met alle schermen en voorbeelddata. Een eerste werkende fase met login en database staat meestal in vier tot acht weken live. Elke week zie je een demo en stuur je bij.",
+  },
+  {
+    q: "Maatwerk of een bestaand pakket?",
+    a: "Past een bestaand pakket, dan raden we dat aan. Maatwerk loont als je werkwijze niet in een standaardpakket past en je daardoor elke week handwerk hebt: overtypen, exports, losse Excel-lijsten.",
+  },
+  {
+    q: "Maak je ook websites?",
+    a: "Ja, voor bedrijven die een site willen die bij hun software past of die we al als klant hebben. Het zwaartepunt ligt bij software op maat.",
   },
   {
     q: "Wat als ik al een administratiepakket heb?",
@@ -65,6 +74,18 @@ const SOFTWARE_CASES = ["facturatie-app", "voorraad-app", "financieel-dashboard"
 
 const DIENSTEN_KORT = [
   {
+    href: "/diensten/maatwerk-software",
+    t: "Software op maat",
+    d: "Urenregistratie, werkbonnen, voorraad, dashboards of een klantportaal. Eerst een prototype, dan een vaste prijs per fase.",
+    icon: <><path d="M8 7l-5 5 5 5" /><path d="M16 7l5 5-5 5" /></>,
+  },
+  {
+    href: "/software-laten-maken/koppeling",
+    t: "Koppelingen",
+    d: "Je ERP, boekhouding en planning aan elkaar, zodat niemand meer gegevens overtypt.",
+    icon: <><path d="M9 15l6-6" /><path d="M11 6l1-1a4 4 0 0 1 6 6l-1 1" /><path d="M13 18l-1 1a4 4 0 0 1-6-6l1-1" /></>,
+  },
+  {
     href: "/diensten/websites",
     t: "Websites",
     d: "Snel, mobiel-first en gebouwd rond één doel: dat een klant belt of een offerte aanvraagt.",
@@ -73,28 +94,16 @@ const DIENSTEN_KORT = [
   {
     href: "/diensten/onderhoud",
     t: "Hosting & onderhoud",
-    d: "Hosting, updates, beveiliging en kleine wijzigingen. Eén vast aanspreekpunt, reactie binnen één werkdag.",
+    d: "Servers, back-ups, updates en kleine aanpassingen. Eén vast aanspreekpunt, reactie binnen één werkdag.",
     icon: <><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z" /><path d="M9 12l2 2 4-4" /></>,
-  },
-  {
-    href: "/diensten/seo-en-google-ads",
-    t: "Online marketing",
-    d: "Lokale SEO, Google Ads en je Google Bedrijfsprofiel op orde, zodat klanten in je werkgebied je vinden.",
-    icon: <><circle cx="11" cy="11" r="7" /><path d="M21 21l-4.5-4.5" /></>,
-  },
-  {
-    href: "/diensten/maatwerk-software",
-    t: "Software op maat",
-    d: "Urenregistratie, voorraad, dashboards of een koppeling met je administratie. Vaste prijs per fase.",
-    icon: <><path d="M8 7l-5 5 5 5" /><path d="M16 7l5 5-5 5" /></>,
   },
 ];
 
 const STAPPEN = [
-  { n: "01 · 30 minuten", t: "Kennismaking", d: "Vrijblijvend. Wat loopt er vast en wat moet de site of software voor je opleveren?" },
-  { n: "02 · binnen 3 werkdagen", t: "Vast bod", d: "Prijs, planning en wat er wel en niet in zit, op papier." },
-  { n: "03 · 3–4 weken", t: "Bouw met weekdemo", d: "Elke week zie je de vooruitgang en stuur je bij." },
-  { n: "04 · doorlopend", t: "Live & meten", d: "Live, Google op orde, en je ziet wat je site oplevert." },
+  { n: "01 · 30 minuten", t: "Kennismaking", d: "Vrijblijvend. Waar gaat nu tijd verloren en wat moet de software daaraan veranderen?" },
+  { n: "02 · 1–2 weken", t: "Klikbaar prototype", d: "Alle schermen om te proberen met voorbeelddata, plus een vaste prijs per fase op papier." },
+  { n: "03 · 4–8 weken", t: "Eerste fase live", d: "Eén module met login en database. Elke week een demo, zodat je bijstuurt." },
+  { n: "04 · doorlopend", t: "Onderhoud & uitbreiden", d: "Hosting, back-ups en updates. Uitbreidingen schatten we altijd vooraf." },
 ];
 
 function Check({ color = "var(--ok)" }: { color?: string }) {
@@ -122,44 +131,45 @@ export default function HomePage() {
         <div className="wrap v4-hero-grid">
           <div className="v4-hero-copy">
             <span className="v4-pill">
-              <span className="dot" /> Websites &amp; software voor het MKB · Midden-Nederland
+              <span className="dot" /> Software op maat voor het MKB · Midden-Nederland
             </span>
             <h1>
-              <small style={{ display: 'block', fontSize: '0.36em', lineHeight: 1.2, letterSpacing: '0', color: 'var(--p1)', marginBottom: '0.5em' }}>Website laten maken in Baarn en omgeving</small>
-              Een website die de telefoon laat <span>rinkelen</span>.
+              <small style={{ display: 'block', fontSize: '0.36em', lineHeight: 1.2, letterSpacing: '0', color: 'var(--p1)', marginBottom: '0.5em' }}>Software laten maken op maat</small>
+              Software die het overtypen <span>overbodig</span> maakt.
             </h1>
             <p className="v4-hero-sub">
-              AK Web Solutions is een webbureau uit Baarn dat websites, webshops
-              en software op maat bouwt voor het MKB, van kapper tot installateur.
+              AK Web Solutions bouwt software op maat voor het MKB: uren,
+              werkbonnen, voorraad en cijfers in één systeem, gekoppeld aan de
+              administratie die je al hebt.
             </p>
             <HeroCta secundair={{ href: '/cases', label: 'Bekijk ons werk →' }} />
             <div className="v4-checks">
-              <span><Check />Vaste prijs vooraf</span>
-              <span><Check />Live in 3–4 weken</span>
-              <span><Check />Eén vast aanspreekpunt</span>
+              <span><Check />Eerst een klikbaar prototype</span>
+              <span><Check />Vaste prijs per fase</span>
+              <span><Check />Koppelt met je administratie</span>
             </div>
           </div>
 
-          <div className="v4-hero-visual" aria-label="Websites van klanten">
+          <div className="v4-hero-visual" aria-label="Software die we bouwden">
             <div className="v4-browser v4-b1">
-              <div className="v4-browser-bar"><i /><i /><i /><span>zandotransport.nl</span></div>
-              <Image src="/zando-transport/screen-home.jpg" alt="Website van Zando Transport" width={1280} height={800} sizes="(max-width: 900px) 70vw, 420px" />
+              <div className="v4-browser-bar"><i /><i /><i /><span>Voorraadbeheer</span></div>
+              <Image src="/voorraad-app/dashboard.jpg" alt="Scherm van een voorraadapp op maat" width={1440} height={900} sizes="(max-width: 900px) 70vw, 420px" />
             </div>
             <div className="v4-browser v4-b2">
-              <div className="v4-browser-bar"><i /><i /><i /><span>mkhbouw.nl</span></div>
-              <Image src="/mkh-bouw/home-v2.jpg" alt="Website van MKH Bouw" width={1424} height={890} sizes="(max-width: 900px) 70vw, 420px" />
+              <div className="v4-browser-bar"><i /><i /><i /><span>Financieel dashboard</span></div>
+              <Image src="/financieel-dashboard/dashboard.jpg" alt="Scherm van een financieel dashboard op een ERP" width={1440} height={900} sizes="(max-width: 900px) 70vw, 420px" />
             </div>
             <div className="v4-browser v4-b3">
-              <div className="v4-browser-bar"><i /><i /><i /><span>adloodgietersbedrijf.nl</span></div>
-              <Image src="/ad-loodgietersbedrijf/home-v4.jpg" alt="Website van AD Loodgietersbedrijf" width={1440} height={900} sizes="(max-width: 900px) 70vw, 420px" priority />
+              <div className="v4-browser-bar"><i /><i /><i /><span>Tickets, voorraad en assets</span></div>
+              <Image src="/itflow/itflow-1.png" alt="Scherm van een ticketsysteem op maat" width={1440} height={900} sizes="(max-width: 900px) 70vw, 420px" priority />
             </div>
             <div className="v4-stat-float">
-              <span className="k">AD Loodgieters · Google</span>
+              <span className="k">ITflow · IT-dienstverlener</span>
               <span className="v">
-                Pagina 1
-                <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--ok)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M4 17l6-6 4 4 6-7" /><path d="M14 8h6v6" /></svg>
+                1 systeem
+                <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--ok)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12l5 5L20 7" /></svg>
               </span>
-              <span className="d">op &ldquo;loodgieter Maarssen&rdquo;</span>
+              <span className="d">verving het bestaande ticketpakket</span>
             </div>
           </div>
         </div>
@@ -169,14 +179,14 @@ export default function HomePage() {
       <section className="v4-proof" aria-label="Resultaten">
         <div className="wrap v4-proof-grid">
           <div className="v4-proof-item">
-            <span className="k">13×</span>
-            <span className="t">meer vertoningen in Google</span>
-            <span className="s">AD Loodgieters · ~100 → 1.311 per dag (nov 2026)</span>
+            <span className="k">4 lagen</span>
+            <span className="t">van omzet tot factuurregel</span>
+            <span className="s">Financieel dashboard · live uit het ERP</span>
           </div>
           <div className="v4-proof-item">
-            <span className="k">70</span>
-            <span className="t">lokale dienstpagina&apos;s live</span>
-            <span className="s">MKH Bouw · 10 diensten × 7 plaatsen</span>
+            <span className="k">Live</span>
+            <span className="t">uren direct in het ERP</span>
+            <span className="s">Clockd · vervangt de Excel-export</span>
           </div>
           <div className="v4-proof-item">
             <span className="k">1</span>
@@ -185,8 +195,8 @@ export default function HomePage() {
           </div>
           <div className="v4-proof-item">
             <span className="k">{CASES.length}</span>
-            <span className="t">websites en apps gebouwd</span>
-            <span className="s">Van loodgieter tot spoedkoerier</span>
+            <span className="t">systemen, apps en sites gebouwd</span>
+            <span className="s">Van installatiebedrijf tot IT-dienstverlener</span>
           </div>
         </div>
       </section>
@@ -206,47 +216,17 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Websites */}
+      {/* Software */}
       <section className="v4-sec">
         <div className="wrap">
           <div className="v4-sec-head">
             <div className="l">
-              <span className="v4-kicker">Websites</span>
-              <h2 className="v4-h2">Echte sites voor echte ondernemers.</h2>
-            </div>
-            <Link href="/cases" className="v4-more">Alle cases →</Link>
-          </div>
-          <div className="v4-work">
-            {websites.map((c) => {
-              const d = detail(c.slug);
-              return (
-                <Link href={`/cases/${c.slug}`} className="v4-work-card" key={c.slug}>
-                  <div className="v4-work-img">
-                    {d?.images?.cover && (
-                      <Image src={d.images.cover} alt={`Website van ${c.naam}`} width={1440} height={1080} sizes="(max-width: 900px) 100vw, 400px" />
-                    )}
-                  </div>
-                  <span className="v4-work-meta">{d?.sector ?? c.branche} · {c.locatie} · {c.meta}</span>
-                  <span className="v4-work-title">{c.naam}</span>
-                  <span className="v4-work-res">{c.excerpt}</span>
-                  <span className="v4-work-link">Bekijk case →</span>
-                </Link>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
-      {/* Software */}
-      <section className="v4-sec alt">
-        <div className="wrap">
-          <div className="v4-sec-head">
-            <div className="l">
               <span className="v4-kicker">Maatwerk software</span>
-              <h2 className="v4-h2">Software die het werk achter de website regelt.</h2>
+              <h2 className="v4-h2">Gebouwd op hoe een bedrijf echt werkt.</h2>
               <p className="v4-lead">
-                Facturatie, voorraad, uren en cijfers: gebouwd op hoe een bedrijf
-                werkt, gekoppeld aan wat er al is.
+                Geen pakket waar je je werkwijze op moet aanpassen. Wel uren,
+                voorraad, tickets en cijfers in één systeem, gekoppeld aan wat er
+                al is.
               </p>
             </div>
             <Link href="/diensten/maatwerk-software" className="v4-more">Meer over maatwerk →</Link>
@@ -264,6 +244,62 @@ export default function HomePage() {
                     <span className="d">{c.excerpt}</span>
                     {d?.demoNote && <span className="demo">Voorbeelddata</span>}
                   </div>
+                </Link>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* Wat we bouwen */}
+      <section className="v4-sec alt">
+        <div className="wrap">
+          <div className="v4-sec-head">
+            <div className="l">
+              <span className="v4-kicker">Wat we bouwen</span>
+              <h2 className="v4-h2">Van één koppeling tot een compleet systeem.</h2>
+              <p className="v4-lead">
+                Je begint klein, met het onderdeel waar nu de meeste tijd in
+                gaat zitten. Daarna bouw je uit als het werkt.
+              </p>
+            </div>
+            <Link href="/diensten/maatwerk-software" className="v4-more">Zo werkt maatwerk →</Link>
+          </div>
+          <div className="v4-cards4">
+            {SOFTWARE_SOORTEN.map((x) => (
+              <Link href={`/software-laten-maken/${x.slug}`} className="v4-card" key={x.slug}>
+                <span className="t">{x.naam}</span>
+                <span className="d">{x.subtitel}</span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Websites */}
+      <section className="v4-sec">
+        <div className="wrap">
+          <div className="v4-sec-head">
+            <div className="l">
+              <span className="v4-kicker">Ook: websites</span>
+              <h2 className="v4-h2">Een site die bij je software past.</h2>
+            </div>
+            <Link href="/cases" className="v4-more">Alle cases →</Link>
+          </div>
+          <div className="v4-work">
+            {websites.map((c) => {
+              const d = detail(c.slug);
+              return (
+                <Link href={`/cases/${c.slug}`} className="v4-work-card" key={c.slug}>
+                  <div className="v4-work-img">
+                    {d?.images?.cover && (
+                      <Image src={d.images.cover} alt={`Website van ${c.naam}`} width={1440} height={1080} sizes="(max-width: 900px) 100vw, 400px" />
+                    )}
+                  </div>
+                  <span className="v4-work-meta">{d?.sector ?? c.branche} · {c.locatie} · {c.meta}</span>
+                  <span className="v4-work-title">{c.naam}</span>
+                  <span className="v4-work-res">{c.excerpt}</span>
+                  <span className="v4-work-link">Bekijk case →</span>
                 </Link>
               );
             })}
@@ -326,7 +362,7 @@ export default function HomePage() {
           <div className="v4-sec-head">
             <div className="l">
               <span className="v4-kicker">Diensten</span>
-              <h2 className="v4-h2">Alles wat je online nodig hebt, onder één dak.</h2>
+              <h2 className="v4-h2">Bouwen, koppelen en onderhouden onder één dak.</h2>
             </div>
             <Link href="/diensten" className="v4-more">Alle diensten →</Link>
           </div>
@@ -350,17 +386,17 @@ export default function HomePage() {
           <div className="v4-sec-head">
             <div className="l">
               <span className="v4-kicker">Voor wie</span>
-              <h2 className="v4-h2">Elke branche een eigen aanpak.</h2>
+              <h2 className="v4-h2">Software per vak.</h2>
               <p className="v4-lead">
-                Een kapper wil online boekingen, een loodgieter belletjes, een
-                praktijk aanmeldingen en een IT-bedrijf vertrouwen. Daarom heeft
-                elke branche hier een eigen pagina met wat er voor jullie werkt.
+                Een installatiebedrijf loopt vast op werkbonnen en uren, een
+                transportbedrijf op planning, een administratiekantoor op
+                aanleveren. Per vak staat hier wat we daarvoor bouwen.
               </p>
             </div>
           </div>
           <div className="v4-branches">
-            {BRANCHES.map((b) => (
-              <Link href={`/voor-wie/${b.slug}`} key={b.slug}>{b.naam}</Link>
+            {Object.entries(SOFTWARE_VAKKEN).map(([slug, v]) => (
+              <Link href={`/software-voor/${slug}`} key={slug}>{v.meervoud.charAt(0).toUpperCase() + v.meervoud.slice(1)}</Link>
             ))}
           </div>
         </div>
@@ -375,8 +411,8 @@ export default function HomePage() {
               <h2 className="v4-h2">Duidelijke afspraken. Geen uurtje-factuurtje.</h2>
               <p className="v4-lead">
                 Elk bedrijf is anders. Na een gratis kennismaking van 30 minuten
-                krijg je binnen drie werkdagen een vast bod op papier. Dat is wat
-                je betaalt, zonder verrassingen achteraf.
+                en een korte analyse krijg je een vaste prijs per fase op papier.
+                Dat is wat je betaalt, zonder verrassingen achteraf.
               </p>
             </div>
           </div>
@@ -392,7 +428,7 @@ export default function HomePage() {
           <div className="v4-sec-head">
             <div className="l">
               <span className="v4-kicker">Werkwijze</span>
-              <h2 className="v4-h2">Van eerste gesprek tot je eerste aanvraag.</h2>
+              <h2 className="v4-h2">Van eerste gesprek tot software die draait.</h2>
             </div>
             <Link href="/werkwijze" className="v4-more">Hoe we werken →</Link>
           </div>
@@ -416,11 +452,12 @@ export default function HomePage() {
           </div>
           <div className="v4-about-copy">
             <span className="v4-kicker">Over</span>
-            <h2 className="v4-h2">Je praat met degene die je site bouwt.</h2>
+            <h2 className="v4-h2">Je praat met degene die je software bouwt.</h2>
             <p className="v4-lead">
-              AK Web Solutions is een webbureau uit {BRAND.location}. We denken
-              eerst vanuit jouw klanten en bouwen daarna. Geen accountmanager
-              ertussen, niets uitbesteed: je spreekt direct met wie je site bouwt.
+              AK Web Solutions is een softwarebouwer uit {BRAND.location}. We
+              kijken eerst hoe het werk bij jou loopt en bouwen daarna. Geen
+              accountmanager ertussen, niets uitbesteed: je spreekt direct met
+              wie de software bouwt.
             </p>
             <div className="v4-contacts">
               <a href={`tel:${BRAND.phoneRaw}`}>{BRAND.phone.replace(/ — /g, " ")}</a>
@@ -492,7 +529,7 @@ export default function HomePage() {
         />
       </section>
 
-      <Cta title="Benieuwd wat jouw website kan opleveren?" subtitle="30 minuten, vrijblijvend" variant="form" />
+      <Cta title="Benieuwd wat software op maat jou oplevert?" subtitle="30 minuten, vrijblijvend" variant="form" />
 
       <SiteFooter />
     </>
